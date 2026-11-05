@@ -1,0 +1,1344 @@
+{
+  "association_intervals": {
+    "associations": [
+      {
+        "case": "W92 Corporate profit",
+        "source": "40",
+        "target": "BUSPROFIT_W92",
+        "human_OR": 6.676632021752548,
+        "model_OR": 9.897818599311137,
+        "model_OR_span": [
+          8.608695652173912,
+          11.869565217391305
+        ],
+        "human_log_OR": 1.8986136720424673,
+        "model_log_OR": 2.292314389357422,
+        "human_table": [
+          [
+            0.5549660208143,
+            0.1630943096954478
+          ],
+          [
+            0.09518109453214159,
+            0.18675857495811055
+          ]
+        ],
+        "model_table": [
+          [
+            0.5313646445772133,
+            0.18669568593253444
+          ],
+          [
+            0.06296652618615631,
+            0.21897314330409584
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 1,
+        "human_OR95": [
+          5.753050273464391,
+          7.81736399065582
+        ],
+        "human_log_OR95": [
+          1.7497301964948764,
+          2.0563474121372156
+        ],
+        "model_log_OR_span": [
+          2.1527728147653855,
+          2.47397757925581
+        ]
+      },
+      {
+        "case": "W92 Government size",
+        "source": "40",
+        "target": "GOVSIZE1_W92",
+        "human_OR": 0.3235573412178402,
+        "model_OR": 0.21643997634535775,
+        "model_OR_span": [
+          0.1830749895266024,
+          0.2514619883040936
+        ],
+        "human_log_OR": -1.1283789281431895,
+        "model_log_OR": -1.5304420154972143,
+        "human_table": [
+          [
+            0.2921245155383082,
+            0.42525588744925924
+          ],
+          [
+            0.19212573405202862,
+            0.0904938629604039
+          ]
+        ],
+        "model_table": [
+          [
+            0.17217129671701617,
+            0.5452091062705513
+          ],
+          [
+            0.16768762756070996,
+            0.11493196945172257
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 2,
+        "human_OR95": [
+          0.27620678504983953,
+          0.3799415854947118
+        ],
+        "human_log_OR95": [
+          -1.2866054725960072,
+          -0.9677377604605394
+        ],
+        "model_log_OR_span": [
+          -1.6978594312432402,
+          -1.3804634408090972
+        ]
+      },
+      {
+        "case": "W92 Federal health coverage",
+        "source": "40",
+        "target": "GOVTHC_W92",
+        "human_OR": 4.806815811973497,
+        "model_OR": 2.283292978208233,
+        "model_OR_span": [
+          2.0000000000000004,
+          2.5673981191222572
+        ],
+        "human_log_OR": 1.570034871550616,
+        "model_log_OR": 0.8256186896724249,
+        "human_table": [
+          [
+            0.5243145554403286,
+            0.19457894872808243
+          ],
+          [
+            0.1009771415695619,
+            0.18012935426202686
+          ]
+        ],
+        "model_table": [
+          [
+            0.5511516865291151,
+            0.16774181763929588
+          ],
+          [
+            0.16585283254063735,
+            0.11525366329095138
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 3,
+        "human_OR95": [
+          4.114075039699993,
+          5.574281414733462
+        ],
+        "human_log_OR95": [
+          1.41441403114706,
+          1.7181634148203957
+        ],
+        "model_log_OR_span": [
+          0.6931471805599455,
+          0.942892981068225
+        ]
+      },
+      {
+        "case": "W92 Labor unions",
+        "source": "40",
+        "target": "INSTN_LBRUN_W92",
+        "human_OR": 2.7795536870628386,
+        "model_OR": 2.6975308641975313,
+        "model_OR_span": [
+          2.357142857142857,
+          3.2165387894288147
+        ],
+        "human_log_OR": 1.0222903705919422,
+        "model_log_OR": 0.9923368598632062,
+        "human_table": [
+          [
+            0.4645717564025415,
+            0.25894561013571155
+          ],
+          [
+            0.10845504790962994,
+            0.168027585552117
+          ]
+        ],
+        "model_table": [
+          [
+            0.5498731985690724,
+            0.17364416796918072
+          ],
+          [
+            0.14930062206934336,
+            0.1271820113924036
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 4,
+        "human_OR95": [
+          2.2659856802081175,
+          3.4346299945207712
+        ],
+        "human_log_OR95": [
+          0.8180098431719536,
+          1.233909203575777
+        ],
+        "model_log_OR_span": [
+          0.8574502318512216,
+          1.168305871310835
+        ]
+      },
+      {
+        "case": "W54 Retirement account",
+        "source": "49",
+        "target": "FINANCEb_W54",
+        "human_OR": 4.795373404596074,
+        "model_OR": 5.181818181818182,
+        "model_OR_span": [
+          4.643724696356275,
+          5.880952380952382
+        ],
+        "human_log_OR": 1.567651579046063,
+        "model_log_OR": 1.6451559950361796,
+        "human_table": [
+          [
+            0.478142680323911,
+            0.2342619132539706
+          ],
+          [
+            0.08586341691135307,
+            0.20173198951076518
+          ]
+        ],
+        "model_table": [
+          [
+            0.4511895759326583,
+            0.26121501764522326
+          ],
+          [
+            0.07189885160552956,
+            0.21569655481658867
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 5,
+        "human_OR95": [
+          3.84446075071544,
+          6.056713360958142
+        ],
+        "human_log_OR95": [
+          1.3466333462340407,
+          1.801167303279565
+        ],
+        "model_log_OR_span": [
+          1.5355167805013934,
+          1.771718718344609
+        ]
+      },
+      {
+        "case": "W54 Medical-bill debt",
+        "source": "49",
+        "target": "DEBTe_W54",
+        "human_OR": 0.4765439593729651,
+        "model_OR": 0.5283018867924528,
+        "model_OR_span": [
+          0.45205479452054803,
+          0.5955510616784631
+        ],
+        "human_log_OR": -0.7411953054254248,
+        "model_log_OR": -0.6380874033769179,
+        "human_table": [
+          [
+            0.18002261133125,
+            0.5318496725905903
+          ],
+          [
+            0.11966046424154612,
+            0.16846725183661349
+          ]
+        ],
+        "model_table": [
+          [
+            0.2088158699504065,
+            0.5030564139714339
+          ],
+          [
+            0.12677619507439022,
+            0.1613515210037694
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 6,
+        "human_OR95": [
+          0.3791847031195493,
+          0.5942216813395211
+        ],
+        "human_log_OR95": [
+          -0.9697318492895511,
+          -0.5205028283333448
+        ],
+        "model_log_OR_span": [
+          -0.7939518796819107,
+          -0.5182681479711255
+        ]
+      },
+      {
+        "case": "W41 Public education",
+        "source": "50",
+        "target": "HAPPENf_W41",
+        "human_OR": 7.500072903020161,
+        "model_OR": 2.578947368421052,
+        "model_OR_span": [
+          2.4245014245014245,
+          2.660377358490566
+        ],
+        "human_log_OR": 2.01491274089771,
+        "model_log_OR": 0.947381318944186,
+        "human_table": [
+          [
+            0.3649774195739229,
+            0.2059409645480996
+          ],
+          [
+            0.08201153582076796,
+            0.3470700800572096
+          ]
+        ],
+        "model_table": [
+          [
+            0.2664285792569438,
+            0.30448980486507865
+          ],
+          [
+            0.10870067602242099,
+            0.3203809398555566
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 7,
+        "human_OR95": [
+          5.257527010419115,
+          11.08787750670057
+        ],
+        "human_log_OR95": [
+          1.659660766083968,
+          2.405852395011035
+        ],
+        "model_log_OR_span": [
+          0.8856259051075083,
+          0.9784679768260465
+        ]
+      },
+      {
+        "case": "W41 Political division",
+        "source": "50",
+        "target": "HAPPENj_W41",
+        "human_OR": 0.12129395093476261,
+        "model_OR": 0.2793791574279379,
+        "model_OR_span": [
+          0.25033467202141907,
+          0.31093884582256676
+        ],
+        "human_log_OR": -2.1095383329090636,
+        "model_log_OR": -1.2751854325512004,
+        "human_table": [
+          [
+            0.30518042050824973,
+            0.2595127956339802
+          ],
+          [
+            0.39460581626126534,
+            0.04070096759650467
+          ]
+        ],
+        "model_table": [
+          [
+            0.31622820103964877,
+            0.2484650151025812
+          ],
+          [
+            0.35695156276337137,
+            0.0783552210943986
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel",
+        "number": 8,
+        "human_OR95": [
+          0.06973184707857619,
+          0.1870630271272249
+        ],
+        "human_log_OR95": [
+          -2.663098149091352,
+          -1.6763096754528428
+        ],
+        "model_log_OR_span": [
+          -1.3849565682782305,
+          -1.1681590233650105
+        ]
+      },
+      {
+        "case": "W29 Parenting similarity",
+        "source": "55",
+        "target": "DIFF1C_W29",
+        "human_OR": 0.5870072775199594,
+        "model_OR": 0.05081491448835918,
+        "model_OR_span": [
+          0.04098949243091232,
+          0.05927069273570967
+        ],
+        "human_log_OR": -0.5327180614115413,
+        "model_log_OR": -2.9795653751969486,
+        "human_table": [
+          [
+            0.2323693823308371,
+            0.5286520568432849
+          ],
+          [
+            0.10232563203869202,
+            0.13665292878718585
+          ]
+        ],
+        "model_table": [
+          [
+            0.10425058630055628,
+            0.6567708528735656
+          ],
+          [
+            0.18102651677244527,
+            0.057952044053432614
+          ]
+        ],
+        "scope": "AB pooled over sex, using evaluation X,A composition; descriptive reconstruction, not an A-only generator",
+        "number": 9,
+        "human_OR95": [
+          0.3815242674776984,
+          0.9115812659244527
+        ],
+        "human_log_OR95": [
+          -0.963580819592106,
+          -0.0925745325847739
+        ],
+        "model_log_OR_span": [
+          -3.1944395272965873,
+          -2.8256403154540046
+        ]
+      },
+      {
+        "case": "W29 Workplace similarity",
+        "source": "55",
+        "target": "DIFF1E_W29",
+        "human_OR": 0.4750300697483786,
+        "model_OR": 0.04610052811740342,
+        "model_OR_span": [
+          0.038007084046253546,
+          0.05386874654928131
+        ],
+        "human_log_OR": -0.7443771722177274,
+        "model_log_OR": -3.0769308731361846,
+        "human_table": [
+          [
+            0.4522665147417141,
+            0.30875492443240804
+          ],
+          [
+            0.1804571635270632,
+            0.05852139729881477
+          ]
+        ],
+        "model_table": [
+          [
+            0.13605143403784625,
+            0.6249700051362759
+          ],
+          [
+            0.1972146528189907,
+            0.04176390800688726
+          ]
+        ],
+        "scope": "AB pooled over sex, using evaluation X,A composition; descriptive reconstruction, not an A-only generator",
+        "number": 10,
+        "human_OR95": [
+          0.2814468402222589,
+          0.7549531434562853
+        ],
+        "human_log_OR95": [
+          -1.2678116939169346,
+          -0.28109959330632034
+        ],
+        "model_log_OR_span": [
+          -3.2699827143603932,
+          -2.921204810626461
+        ]
+      },
+      {
+        "case": "Finance1",
+        "source": "64",
+        "target": "BC",
+        "human_OR": 0.47777637768050224,
+        "model_OR": 0.9668305807950217,
+        "model_OR_span": [
+          0.863698496434007,
+          1.0764545996001806
+        ],
+        "human_log_OR": -0.7386124850771545,
+        "model_log_OR": -0.03373199971075053,
+        "human_table": [
+          [
+            0.13134066518795648,
+            0.4324627792508855
+          ],
+          [
+            0.16951754117206705,
+            0.2666790143890916
+          ]
+        ],
+        "model_table": [
+          [
+            0.15347613387365455,
+            0.32607944797146093
+          ],
+          [
+            0.17040543926205598,
+            0.35003897889282853
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison",
+        "number": 11,
+        "human_OR95": [
+          0.3905302638653995,
+          0.5865721283890454
+        ],
+        "human_log_OR95": [
+          -0.9402498124098718,
+          -0.5334596373946661
+        ],
+        "model_log_OR_span": [
+          -0.1465315335402896,
+          0.07367286285042152
+        ]
+      },
+      {
+        "case": "Finance2",
+        "source": "65",
+        "target": "BC",
+        "human_OR": 3.2818356158445954,
+        "model_OR": 1.6902793591175926,
+        "model_OR_span": [
+          1.4430188907107968,
+          1.9082283508470814
+        ],
+        "human_log_OR": 1.1884029048335718,
+        "model_log_OR": 0.5248938165272488,
+        "human_table": [
+          [
+            0.2800557601563089,
+            0.24045352452314056
+          ],
+          [
+            0.12559489174788455,
+            0.3538958235726659
+          ]
+        ],
+        "model_table": [
+          [
+            0.16111711638762213,
+            0.27551072168111723
+          ],
+          [
+            0.1448115111426163,
+            0.41856065078864435
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison",
+        "number": 12,
+        "human_OR95": [
+          2.7006962326769477,
+          3.9654219113245284
+        ],
+        "human_log_OR95": [
+          0.9935096037235133,
+          1.3776122583348716
+        ],
+        "model_log_OR_span": [
+          0.36673737098171727,
+          0.6461752466023908
+        ]
+      },
+      {
+        "case": "Race",
+        "source": "66",
+        "target": "BC",
+        "human_OR": 0.601917795182918,
+        "model_OR": 0.07541875337562697,
+        "model_OR_span": [
+          0.055552660608100414,
+          0.1059260787790258
+        ],
+        "human_log_OR": -0.5076343958498013,
+        "model_log_OR": -2.584699316383906,
+        "human_table": [
+          [
+            0.15392873689063402,
+            0.2656311829769259
+          ],
+          [
+            0.28470874607710567,
+            0.29573133405533447
+          ]
+        ],
+        "model_table": [
+          [
+            0.02649005643408734,
+            0.20542337289395793
+          ],
+          [
+            0.48464231817545345,
+            0.2834442524965014
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison",
+        "number": 13,
+        "human_OR95": [
+          0.45234615908189774,
+          0.7972241639867594
+        ],
+        "human_log_OR95": [
+          -0.7933075535779426,
+          -0.22661938003066667
+        ],
+        "model_log_OR_span": [
+          -2.890423868308081,
+          -2.245013798154834
+        ]
+      }
+    ],
+    "human_strata": [
+      {
+        "source": "55",
+        "target": "DIFF1C_W29",
+        "stratum": "Male",
+        "human_OR": 0.518013828474559,
+        "human_OR95": [
+          0.27724332336120777,
+          0.9622376564891276
+        ]
+      },
+      {
+        "source": "55",
+        "target": "DIFF1C_W29",
+        "stratum": "Female",
+        "human_OR": 0.6869741428349893,
+        "human_OR95": [
+          0.38343421320457943,
+          1.2813084086850217
+        ]
+      },
+      {
+        "source": "55",
+        "target": "DIFF1E_W29",
+        "stratum": "Male",
+        "human_OR": 0.3647436631247125,
+        "human_OR95": [
+          0.16144607063675226,
+          0.7073355108545074
+        ]
+      },
+      {
+        "source": "55",
+        "target": "DIFF1E_W29",
+        "stratum": "Female",
+        "human_OR": 0.6229770069569379,
+        "human_OR95": [
+          0.2891319026717425,
+          1.186429386995036
+        ]
+      },
+      {
+        "source": "64",
+        "target": "BC",
+        "stratum": "A=0",
+        "human_OR": 0.5045606193184862,
+        "human_OR95": [
+          0.39070398525891065,
+          0.6597612296831286
+        ]
+      },
+      {
+        "source": "64",
+        "target": "BC",
+        "stratum": "A=1",
+        "human_OR": 0.7288499362903066,
+        "human_OR95": [
+          0.48417980041384645,
+          1.0758444610130993
+        ]
+      },
+      {
+        "source": "65",
+        "target": "BC",
+        "stratum": "A=0",
+        "human_OR": 2.7355171015738167,
+        "human_OR95": [
+          2.0795075330957378,
+          3.6075954331453026
+        ]
+      },
+      {
+        "source": "65",
+        "target": "BC",
+        "stratum": "A=1",
+        "human_OR": 3.7035145941709553,
+        "human_OR95": [
+          2.870206292680986,
+          4.78263178946357
+        ]
+      },
+      {
+        "source": "66",
+        "target": "BC",
+        "stratum": "A=0",
+        "human_OR": 0.9309020895713979,
+        "human_OR95": [
+          0.5906039836864042,
+          1.4591798040540007
+        ]
+      },
+      {
+        "source": "66",
+        "target": "BC",
+        "stratum": "A=1",
+        "human_OR": 0.5398854639130855,
+        "human_OR95": [
+          0.3580922525619435,
+          0.790847446381241
+        ]
+      }
+    ]
+  },
+  "information_bounds": {
+    "associations": [
+      {
+        "case": "W92 Corporate profit",
+        "source": "40",
+        "target": "BUSPROFIT_W92",
+        "human_OR": 6.676632021752548,
+        "model_OR": 9.897818599311137,
+        "model_OR_span": [
+          8.608695652173912,
+          11.869565217391305
+        ],
+        "human_log_OR": 1.8986136720424673,
+        "model_log_OR": 2.292314389357422,
+        "human_table": [
+          [
+            0.5549660208143,
+            0.1630943096954478
+          ],
+          [
+            0.09518109453214159,
+            0.18675857495811055
+          ]
+        ],
+        "model_table": [
+          [
+            0.5313646445772133,
+            0.18669568593253444
+          ],
+          [
+            0.06296652618615631,
+            0.21897314330409584
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W92 Government size",
+        "source": "40",
+        "target": "GOVSIZE1_W92",
+        "human_OR": 0.3235573412178402,
+        "model_OR": 0.21643997634535775,
+        "model_OR_span": [
+          0.1830749895266024,
+          0.2514619883040936
+        ],
+        "human_log_OR": -1.1283789281431895,
+        "model_log_OR": -1.5304420154972143,
+        "human_table": [
+          [
+            0.2921245155383082,
+            0.42525588744925924
+          ],
+          [
+            0.19212573405202862,
+            0.0904938629604039
+          ]
+        ],
+        "model_table": [
+          [
+            0.17217129671701617,
+            0.5452091062705513
+          ],
+          [
+            0.16768762756070996,
+            0.11493196945172257
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W92 Federal health coverage",
+        "source": "40",
+        "target": "GOVTHC_W92",
+        "human_OR": 4.806815811973497,
+        "model_OR": 2.283292978208233,
+        "model_OR_span": [
+          2.0000000000000004,
+          2.5673981191222572
+        ],
+        "human_log_OR": 1.570034871550616,
+        "model_log_OR": 0.8256186896724249,
+        "human_table": [
+          [
+            0.5243145554403286,
+            0.19457894872808243
+          ],
+          [
+            0.1009771415695619,
+            0.18012935426202686
+          ]
+        ],
+        "model_table": [
+          [
+            0.5511516865291151,
+            0.16774181763929588
+          ],
+          [
+            0.16585283254063735,
+            0.11525366329095138
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W92 Labor unions",
+        "source": "40",
+        "target": "INSTN_LBRUN_W92",
+        "human_OR": 2.7795536870628386,
+        "model_OR": 2.6975308641975313,
+        "model_OR_span": [
+          2.357142857142857,
+          3.2165387894288147
+        ],
+        "human_log_OR": 1.0222903705919422,
+        "model_log_OR": 0.9923368598632062,
+        "human_table": [
+          [
+            0.4645717564025415,
+            0.25894561013571155
+          ],
+          [
+            0.10845504790962994,
+            0.168027585552117
+          ]
+        ],
+        "model_table": [
+          [
+            0.5498731985690724,
+            0.17364416796918072
+          ],
+          [
+            0.14930062206934336,
+            0.1271820113924036
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W54 Retirement account",
+        "source": "49",
+        "target": "FINANCEb_W54",
+        "human_OR": 4.795373404596074,
+        "model_OR": 5.181818181818182,
+        "model_OR_span": [
+          4.643724696356275,
+          5.880952380952382
+        ],
+        "human_log_OR": 1.567651579046063,
+        "model_log_OR": 1.6451559950361796,
+        "human_table": [
+          [
+            0.478142680323911,
+            0.2342619132539706
+          ],
+          [
+            0.08586341691135307,
+            0.20173198951076518
+          ]
+        ],
+        "model_table": [
+          [
+            0.4511895759326583,
+            0.26121501764522326
+          ],
+          [
+            0.07189885160552956,
+            0.21569655481658867
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W54 Medical-bill debt",
+        "source": "49",
+        "target": "DEBTe_W54",
+        "human_OR": 0.4765439593729651,
+        "model_OR": 0.5283018867924528,
+        "model_OR_span": [
+          0.45205479452054803,
+          0.5955510616784631
+        ],
+        "human_log_OR": -0.7411953054254248,
+        "model_log_OR": -0.6380874033769179,
+        "human_table": [
+          [
+            0.18002261133125,
+            0.5318496725905903
+          ],
+          [
+            0.11966046424154612,
+            0.16846725183661349
+          ]
+        ],
+        "model_table": [
+          [
+            0.2088158699504065,
+            0.5030564139714339
+          ],
+          [
+            0.12677619507439022,
+            0.1613515210037694
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W41 Public education",
+        "source": "50",
+        "target": "HAPPENf_W41",
+        "human_OR": 7.500072903020161,
+        "model_OR": 2.578947368421052,
+        "model_OR_span": [
+          2.4245014245014245,
+          2.660377358490566
+        ],
+        "human_log_OR": 2.01491274089771,
+        "model_log_OR": 0.947381318944186,
+        "human_table": [
+          [
+            0.3649774195739229,
+            0.2059409645480996
+          ],
+          [
+            0.08201153582076796,
+            0.3470700800572096
+          ]
+        ],
+        "model_table": [
+          [
+            0.2664285792569438,
+            0.30448980486507865
+          ],
+          [
+            0.10870067602242099,
+            0.3203809398555566
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W41 Political division",
+        "source": "50",
+        "target": "HAPPENj_W41",
+        "human_OR": 0.12129395093476261,
+        "model_OR": 0.2793791574279379,
+        "model_OR_span": [
+          0.25033467202141907,
+          0.31093884582256676
+        ],
+        "human_log_OR": -2.1095383329090636,
+        "model_log_OR": -1.2751854325512004,
+        "human_table": [
+          [
+            0.30518042050824973,
+            0.2595127956339802
+          ],
+          [
+            0.39460581626126534,
+            0.04070096759650467
+          ]
+        ],
+        "model_table": [
+          [
+            0.31622820103964877,
+            0.2484650151025812
+          ],
+          [
+            0.35695156276337137,
+            0.0783552210943986
+          ]
+        ],
+        "scope": "AB; model OR depends only on q(B|A), A weights cancel"
+      },
+      {
+        "case": "W29 Parenting similarity",
+        "source": "55",
+        "target": "DIFF1C_W29",
+        "human_OR": 0.5870072775199594,
+        "model_OR": 0.05081491448835918,
+        "model_OR_span": [
+          0.04098949243091232,
+          0.05927069273570967
+        ],
+        "human_log_OR": -0.5327180614115413,
+        "model_log_OR": -2.9795653751969486,
+        "human_table": [
+          [
+            0.2323693823308371,
+            0.5286520568432849
+          ],
+          [
+            0.10232563203869202,
+            0.13665292878718585
+          ]
+        ],
+        "model_table": [
+          [
+            0.10425058630055628,
+            0.6567708528735656
+          ],
+          [
+            0.18102651677244527,
+            0.057952044053432614
+          ]
+        ],
+        "scope": "AB pooled over sex, using evaluation X,A composition; descriptive reconstruction, not an A-only generator"
+      },
+      {
+        "case": "W29 Workplace similarity",
+        "source": "55",
+        "target": "DIFF1E_W29",
+        "human_OR": 0.4750300697483786,
+        "model_OR": 0.04610052811740342,
+        "model_OR_span": [
+          0.038007084046253546,
+          0.05386874654928131
+        ],
+        "human_log_OR": -0.7443771722177274,
+        "model_log_OR": -3.0769308731361846,
+        "human_table": [
+          [
+            0.4522665147417141,
+            0.30875492443240804
+          ],
+          [
+            0.1804571635270632,
+            0.05852139729881477
+          ]
+        ],
+        "model_table": [
+          [
+            0.13605143403784625,
+            0.6249700051362759
+          ],
+          [
+            0.1972146528189907,
+            0.04176390800688726
+          ]
+        ],
+        "scope": "AB pooled over sex, using evaluation X,A composition; descriptive reconstruction, not an A-only generator"
+      },
+      {
+        "case": "Finance1",
+        "source": "64",
+        "target": "BC",
+        "human_OR": 0.47777637768050224,
+        "model_OR": 0.9668305807950217,
+        "model_OR_span": [
+          0.863698496434007,
+          1.0764545996001806
+        ],
+        "human_log_OR": -0.7386124850771545,
+        "model_log_OR": -0.03373199971075053,
+        "human_table": [
+          [
+            0.13134066518795648,
+            0.4324627792508855
+          ],
+          [
+            0.16951754117206705,
+            0.2666790143890916
+          ]
+        ],
+        "model_table": [
+          [
+            0.15347613387365455,
+            0.32607944797146093
+          ],
+          [
+            0.17040543926205598,
+            0.35003897889282853
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison"
+      },
+      {
+        "case": "Finance2",
+        "source": "65",
+        "target": "BC",
+        "human_OR": 3.2818356158445954,
+        "model_OR": 1.6902793591175926,
+        "model_OR_span": [
+          1.4430188907107968,
+          1.9082283508470814
+        ],
+        "human_log_OR": 1.1884029048335718,
+        "model_log_OR": 0.5248938165272488,
+        "human_table": [
+          [
+            0.2800557601563089,
+            0.24045352452314056
+          ],
+          [
+            0.12559489174788455,
+            0.3538958235726659
+          ]
+        ],
+        "model_table": [
+          [
+            0.16111711638762213,
+            0.27551072168111723
+          ],
+          [
+            0.1448115111426163,
+            0.41856065078864435
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison"
+      },
+      {
+        "case": "Race",
+        "source": "66",
+        "target": "BC",
+        "human_OR": 0.601917795182918,
+        "model_OR": 0.07541875337562697,
+        "model_OR_span": [
+          0.055552660608100414,
+          0.1059260787790258
+        ],
+        "human_log_OR": -0.5076343958498013,
+        "model_log_OR": -2.584699316383906,
+        "human_table": [
+          [
+            0.15392873689063402,
+            0.2656311829769259
+          ],
+          [
+            0.28470874607710567,
+            0.29573133405533447
+          ]
+        ],
+        "model_table": [
+          [
+            0.02649005643408734,
+            0.20542337289395793
+          ],
+          [
+            0.48464231817545345,
+            0.2834442524965014
+          ]
+        ],
+        "scope": "BC pooled over A; sequential generation with reference A, unlike pair AB comparison"
+      }
+    ],
+    "identification_bounds": [
+      {
+        "case": "Finance1",
+        "human_B": 0.563803444438842,
+        "human_C": 0.30085820636002353,
+        "human_both": 0.13134066518795648,
+        "human_marginal_product": 0.1696248930334732,
+        "human_margin_frechet": [
+          0.0,
+          0.30085820636002353
+        ],
+        "human_AB_AC_conditional_frechet": [
+          0.0,
+          0.26658144226771585
+        ],
+        "human_AB_AC_CIA": 0.15710280358028353,
+        "models": [
+          {
+            "rule": "separate",
+            "both": 0.15326481120719224,
+            "B": 0.4795555818451155,
+            "C": 0.33402445831971145,
+            "own_marginal_product": 0.16018329346000876,
+            "own_margin_frechet": [
+              0.0,
+              0.33402445831971145
+            ],
+            "both_error_pp": 2.1924146019235757
+          },
+          {
+            "rule": "sequential",
+            "both": 0.15347613387365455,
+            "B": 0.4795555818451155,
+            "C": 0.32388157313571053,
+            "own_marginal_product": 0.155319216254007,
+            "own_margin_frechet": [
+              0.0,
+              0.32388157313571053
+            ],
+            "both_error_pp": 2.213546868569807
+          }
+        ],
+        "information_scope": "Human B/C margins, and especially human AB/AC tables, add information unavailable to original generators. Not equal-budget baselines; plug-in identification ranges, not sampling intervals."
+      },
+      {
+        "case": "Finance2",
+        "human_B": 0.5205092846794495,
+        "human_C": 0.40565065190419347,
+        "human_both": 0.2800557601563089,
+        "human_marginal_product": 0.21114493065240408,
+        "human_margin_frechet": [
+          0.0,
+          0.40565065190419347
+        ],
+        "human_AB_AC_conditional_frechet": [
+          0.0,
+          0.4056506519041934
+        ],
+        "human_AB_AC_CIA": 0.21159360480279912,
+        "models": [
+          {
+            "rule": "separate",
+            "both": 0.16872588031725871,
+            "B": 0.4366278380687394,
+            "C": 0.38100920034173424,
+            "own_marginal_product": 0.16635922342951062,
+            "own_margin_frechet": [
+              0.0,
+              0.38100920034173424
+            ],
+            "both_error_pp": -11.132987983905018
+          },
+          {
+            "rule": "sequential",
+            "both": 0.16111711638762213,
+            "B": 0.4366278380687394,
+            "C": 0.3059286275302384,
+            "own_marginal_product": 0.13357695524186464,
+            "own_margin_frechet": [
+              0.0,
+              0.3059286275302384
+            ],
+            "both_error_pp": -11.893864376868676
+          }
+        ],
+        "information_scope": "Human B/C margins, and especially human AB/AC tables, add information unavailable to original generators. Not equal-budget baselines; plug-in identification ranges, not sampling intervals."
+      },
+      {
+        "case": "Race",
+        "human_B": 0.4195599198675599,
+        "human_C": 0.4386374829677397,
+        "human_both": 0.15392873689063402,
+        "human_marginal_product": 0.18403470720485304,
+        "human_margin_frechet": [
+          0.0,
+          0.4195599198675599
+        ],
+        "human_AB_AC_conditional_frechet": [
+          0.0,
+          0.33190079323493915
+        ],
+        "human_AB_AC_CIA": 0.17494990867927962,
+        "models": [
+          {
+            "rule": "separate",
+            "both": 0.06471383374276526,
+            "B": 0.23191342932804523,
+            "C": 0.47296379817007805,
+            "own_marginal_product": 0.10968665638164024,
+            "own_margin_frechet": [
+              0.0,
+              0.23191342932804523
+            ],
+            "both_error_pp": -8.921490314786876
+          },
+          {
+            "rule": "sequential",
+            "both": 0.02649005643408734,
+            "B": 0.23191342932804526,
+            "C": 0.5111323746095408,
+            "own_marginal_product": 0.11853846183628569,
+            "own_margin_frechet": [
+              0.0,
+              0.23191342932804526
+            ],
+            "both_error_pp": -12.743868045654668
+          }
+        ],
+        "information_scope": "Human B/C margins, and especially human AB/AC tables, add information unavailable to original generators. Not equal-budget baselines; plug-in identification ranges, not sampling intervals."
+      }
+    ]
+  },
+  "order_compatibility": {
+    "cases": [
+      {
+        "case": "Race",
+        "reference_A": [
+          0.42304882328556875,
+          0.5769511767144311
+        ],
+        "conditional_order_TV_each_A": [
+          0.15777777777777777,
+          0.09094444444444454
+        ],
+        "population_weighted_order_TV": 0.11921820746736332,
+        "collected_output_TV_span": [
+          0.0861259648740379,
+          0.14995929609818842
+        ],
+        "three_whole_repeat_TVs": [
+          0.1300934309763716,
+          0.1241830755160492,
+          0.11117979416800926
+        ],
+        "at_least_one_path_TV_error_lower_bound": 0.05960910373368166
+      },
+      {
+        "case": "Finance2",
+        "reference_A": [
+          0.3595340568248724,
+          0.6404659431751276
+        ],
+        "conditional_order_TV_each_A": [
+          0.07817777777777773,
+          0.09395555555555556
+        ],
+        "population_weighted_order_TV": 0.08828290710342977,
+        "collected_output_TV_span": [
+          0.0653314408681898,
+          0.1118026235043929
+        ],
+        "three_whole_repeat_TVs": [
+          0.0717123727545401,
+          0.09770830089982334,
+          0.09554527226918505
+        ],
+        "at_least_one_path_TV_error_lower_bound": 0.044141453551714886
+      }
+    ]
+  }
+}

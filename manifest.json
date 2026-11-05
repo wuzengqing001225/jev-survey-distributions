@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "scope": "Scientific code,fixtures and dependency versions. README,citation metadata and notices can be edited without changing numerical inputs.",
+  "files": [
+    {
+      "path": "additional_controls_core.py",
+      "sha256": "d648d9e12e93e99660512f16ecbd49b8fb81d83e5134123b64539db50e701c9b"
+    },
+    {
+      "path": "association_intervals.py",
+      "sha256": "1683a622bca5b6f02beaaaa30017a4eab95f636b2c931edf460c1f17c7b68776"
+    },
+    {
+      "path": "distribution_diagnostics.py",
+      "sha256": "5279c8a41a622060d17898d6ce89af3c1e5586b2cb61e06e89678508768bf8af"
+    },
+    {
+      "path": "evidence/additional_control_inputs.json",
+      "sha256": "5dd46442a494bcb26623ccc4c128f34ae1b5ae9d3caee273c9afad6460dbb2dd"
+    },
+    {
+      "path": "evidence/data_sources.json",
+      "sha256": "fec082e22cbf17db6143e33651051e0b00ee698c8e0254129a07207cd326051f"
+    },
+    {
+      "path": "evidence/frequency_reference.json",
+      "sha256": "d8bd78065ce09314240a02641200dd1da9f9bef2696b00c9cfee5ac63da97afc"
+    },
+    {
+      "path": "evidence/primary_inputs.json",
+      "sha256": "3b359cbb6e4f731c9126ce9a69eaa5387a614531b5f1a9fb00b6d5c72b67fbdf"
+    },
+    {
+      "path": "evidence/reference_results.json",
+      "sha256": "233d0114c843c759c5e0f45505f355bcb89ca49b02a971efd840c6e550609415"
+    },
+    {
+      "path": "evidence/sensitivity_inputs.json",
+      "sha256": "247aac66febba9eee6b6b321bd1a978daf58e929a2a10520b655d040b03f45f8"
+    },
+    {
+      "path": "evidence/validation_inputs.json",
+      "sha256": "594b47b74ad0ed90b47473712072dbd99492346aac709f1806491033910a7f9d"
+    },
+    {
+      "path": "information_bounds.py",
+      "sha256": "86a8baee54a28baa7a843cb0a0ef370fbc64950094c914639bbe0d5a005ece4e"
+    },
+    {
+      "path": "order_compatibility.py",
+      "sha256": "e54bba2229bdf295131cf2a869df37a5da63003491fef0d6ce8d9ba47a700fa3"
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "a11e92419c90cc233d7231bdc74fcccef66090c6e23829705e40d3dce0ca4b25"
+    },
+    {
+      "path": "reproduce_additional_controls.py",
+      "sha256": "7e634be9f1413049c499ebcd0b6afa15c95018e1bfed4c9ee01d46fe596db814"
+    },
+    {
+      "path": "reproduce_frequency.py",
+      "sha256": "a273a7cbe656791916682e0d81a4772182573be950b0e2903dd7b69042dfa5d0"
+    },
+    {
+      "path": "reproduce_primary.py",
+      "sha256": "882e75bb36822baa84a7483fd7c8bb44fa7f60789b0d65cf3bab2e466941b0df"
+    },
+    {
+      "path": "reproduce_sensitivity.py",
+      "sha256": "798fed5d7a6cea7b3968600f824d29b0d26cc2805749c8d05ba26e693dff8029"
+    },
+    {
+      "path": "reproduce_validation.py",
+      "sha256": "04b80f47d3ff633195fb24e919ad31c3ff2155fa5fcc80a48ae6563e5cae61b3"
+    },
+    {
+      "path": "requirements-figures.txt",
+      "sha256": "43e72f84f231930df0d76951da3da0f1e2990d474e6d74645e46b5a808544a30"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    {
+      "path": "sensitivity_core.py",
+      "sha256": "d8d4d4f62534852a14df559382dc1d308b6f9298ab583255d1c7a64cc9c328d6"
+    },
+    {
+      "path": "verify_release.py",
+      "sha256": "8cef405f48c1055f2cdc4fad386f30adc7fc0f2e4047ac2a8570f34f24727c45"
+    }
+  ]
+}

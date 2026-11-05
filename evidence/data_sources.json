@@ -1,0 +1,42 @@
+{
+  "official_repository": "https://github.com/tatsu-lab/opinions_qa",
+  "official_human_response_bundle": "0x050b7e72abb04d1f9b493c1743e580cf",
+  "original_public_data_acquisition": [
+    {
+      "url": "https://worksheets.codalab.org/rest/bundles/0x050b7e72abb04d1f9b493c1743e580cf/contents/blob/human_resp",
+      "sha256": "a7835832b626ffd922cf7f3d4e0f4f6dcb58a090bc921221104c3775d10f3db5",
+      "bytes": 12417344
+    }
+  ],
+  "required_waves": {
+    "W29": {
+      "dates": "2017-09-14 to2017-09-28",
+      "source": "https://www.pewresearch.org/dataset/american-trends-panel-wave-29/",
+      "questionnaire": "https://assets.pewresearch.org/wp-content/uploads/sites/3/2017/12/04110935/Topline_Gender-report-2_FINAL.pdf"
+    },
+    "W41": {
+      "dates": "2018-12-11 to2018-12-23",
+      "source": "https://www.pewresearch.org/social-trends/2019/03/21/methodology-america-in-2050/"
+    },
+    "W54": {
+      "dates": "2019-09-16 to2019-09-29",
+      "source": "https://www.pewresearch.org/social-trends/2020/01/09/methodology-27-2/"
+    },
+    "W92": {
+      "dates": "2021-07-08 to2021-07-18",
+      "source": "https://www.pewresearch.org/politics/dataset/american-trends-panel-wave-92/"
+    },
+    "W43": {
+      "dates": "2019-01-22 to2019-02-05",
+      "source": "https://www.pewresearch.org/social-trends/2019/04/09/race-in-america-2019-methodology/"
+    }
+  },
+  "raw_files_sha256": {
+    "W92": "8083367897612e7d4dc347a5e4bf7da7c3ad16b25e166877fb5d7a76adf610eb",
+    "W54": "a19803174e66c052211f3ae6ba433c18d67e13c24f2975fe6067feaab3e8044c",
+    "W41": "1b3bbcf550e4a88af78b703d01547861c9fe48e05b01de6004db7e1b761a2426",
+    "W29": "5f54c4bc670b81ffddef124a1300e17290e1adb79cfa321f2eacea5bbcfef526",
+    "W43": "c04f80dc08710f0b29222666d3e63f494a3720d2ebb5855dba0b72f27f86eca2"
+  },
+  "note": "Obtain original human CSVs separately under provider terms. SHA256 checks preserve the original byte order used for the recorded reference/evaluation split."
+}

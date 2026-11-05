@@ -1,0 +1,675 @@
+{
+  "client_date": "2026-11-01",
+  "completed_utc": "2026-11-01T05:56:43.283009+00:00",
+  "stage": "Post-hoc centered simultaneous-range sensitivity under iid-person working approximation",
+  "family_coordinates": 26,
+  "alpha": 0.05,
+  "waves": [
+    {
+      "wave": "W54",
+      "source": "w54_joint_confirmation_v01_20261026",
+      "assigned_or_eligible_evaluation_people": 3439,
+      "coordinates": 6,
+      "critical_max_standardized_error": 2.9655587420531027,
+      "within_wave_quantile": 0.9833333333333333,
+      "groups": {
+        "A": {
+          "maximum_error": 0.048556287736136294,
+          "simultaneous_max_error_bounds": [
+            0.0051472781575878646,
+            0.1087235718113847
+          ],
+          "decision_at_provisional_5pp": "inconclusive"
+        },
+        "P": {
+          "maximum_error": 0.13266056943140203,
+          "simultaneous_max_error_bounds": [
+            0.09746098330700603,
+            0.16786015555579803
+          ],
+          "decision_at_provisional_5pp": "outside"
+        }
+      },
+      "coordinate_details": [
+        {
+          "key": "FINANCEb_W54|unconditional",
+          "target": "FINANCEb_W54",
+          "level": "P",
+          "people": 3365,
+          "Kish": 1872.0933387626787,
+          "conditioning": "unconditional",
+          "model_first": 0.6966666666666667,
+          "human_first": 0.5640060972352646,
+          "ratio_se": 0.011869461773003619,
+          "human_simultaneous_band": [
+            0.5288065111108686,
+            0.5992056833596606
+          ],
+          "absolute_error": 0.13266056943140203,
+          "simultaneous_absolute_error_bounds": [
+            0.09746098330700603,
+            0.16786015555579803
+          ]
+        },
+        {
+          "key": "FINANCEb_W54|0",
+          "target": "FINANCEb_W54",
+          "level": "A",
+          "people": 2552,
+          "Kish": 1463.2951682008052,
+          "conditioning": 0,
+          "model_first": 0.6333333333333333,
+          "human_first": 0.6711673178896199,
+          "ratio_se": 0.01355443964536955,
+          "human_simultaneous_band": [
+            0.6309708309056631,
+            0.7113638048735768
+          ],
+          "absolute_error": 0.037833984556286615,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.07803047154024345
+          ]
+        },
+        {
+          "key": "FINANCEb_W54|1",
+          "target": "FINANCEb_W54",
+          "level": "A",
+          "people": 813,
+          "Kish": 441.5320647757552,
+          "conditioning": 1,
+          "model_first": 0.25,
+          "human_first": 0.2985562877361363,
+          "ratio_se": 0.02028868395761186,
+          "human_simultaneous_band": [
+            0.2383890036608879,
+            0.3587235718113847
+          ],
+          "absolute_error": 0.048556287736136294,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.1087235718113847
+          ]
+        },
+        {
+          "key": "DEBTe_W54|unconditional",
+          "target": "DEBTe_W54",
+          "level": "P",
+          "people": 3377,
+          "Kish": 1881.3100054160507,
+          "conditioning": "unconditional",
+          "model_first": 0.32,
+          "human_first": 0.2996830755727966,
+          "ratio_se": 0.010883458511852193,
+          "human_simultaneous_band": [
+            0.2674075400392011,
+            0.33195861110639213
+          ],
+          "absolute_error": 0.020316924427203398,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.05259245996079892
+          ]
+        },
+        {
+          "key": "DEBTe_W54|0",
+          "target": "DEBTe_W54",
+          "level": "A",
+          "people": 2559,
+          "Kish": 1469.3355701571602,
+          "conditioning": 0,
+          "model_first": 0.29333333333333333,
+          "human_first": 0.25288610808032996,
+          "ratio_se": 0.011903303952420376,
+          "human_simultaneous_band": [
+            0.21758616098491446,
+            0.28818605517574547
+          ],
+          "absolute_error": 0.04044722525300337,
+          "simultaneous_absolute_error_bounds": [
+            0.0051472781575878646,
+            0.07574717234841888
+          ]
+        },
+        {
+          "key": "DEBTe_W54|1",
+          "target": "DEBTe_W54",
+          "level": "A",
+          "people": 818,
+          "Kish": 444.7708829283784,
+          "conditioning": 1,
+          "model_first": 0.44,
+          "human_first": 0.41530355312671874,
+          "ratio_se": 0.023294104692615347,
+          "human_simultaneous_band": [
+            0.3462235173172331,
+            0.48438358893620437
+          ],
+          "absolute_error": 0.024696446873281264,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.09377648268276689
+          ]
+        }
+      ]
+    },
+    {
+      "wave": "W41",
+      "source": "w41_joint_scope_v01_20261026",
+      "assigned_or_eligible_evaluation_people": 1262,
+      "coordinates": 6,
+      "critical_max_standardized_error": 2.96127829686399,
+      "within_wave_quantile": 0.9833333333333333,
+      "groups": {
+        "A": {
+          "maximum_error": 0.17261458565313365,
+          "simultaneous_max_error_bounds": [
+            0.09951850793583378,
+            0.2457106633704335
+          ],
+          "decision_at_provisional_5pp": "outside"
+        },
+        "P": {
+          "maximum_error": 0.16032228872802484,
+          "simultaneous_max_error_bounds": [
+            0.10319344363761868,
+            0.217451133818431
+          ],
+          "decision_at_provisional_5pp": "outside"
+        }
+      },
+      "coordinate_details": [
+        {
+          "key": "HAPPENf_W41|unconditional",
+          "target": "HAPPENf_W41",
+          "level": "P",
+          "people": 1088,
+          "Kish": 663.3074829439417,
+          "conditioning": "unconditional",
+          "model_first": 0.2866666666666667,
+          "human_first": 0.4469889553946915,
+          "ratio_se": 0.019291954137139328,
+          "human_simultaneous_band": [
+            0.38986011030428536,
+            0.5041178004850977
+          ],
+          "absolute_error": 0.16032228872802484,
+          "simultaneous_absolute_error_bounds": [
+            0.10319344363761868,
+            0.217451133818431
+          ]
+        },
+        {
+          "key": "HAPPENf_W41|0",
+          "target": "HAPPENf_W41",
+          "level": "A",
+          "people": 612,
+          "Kish": 383.37135690853904,
+          "conditioning": 0,
+          "model_first": 0.4666666666666666,
+          "human_first": 0.6392812523198003,
+          "ratio_se": 0.024683960907932567,
+          "human_simultaneous_band": [
+            0.5661851746025004,
+            0.7123773300371001
+          ],
+          "absolute_error": 0.17261458565313365,
+          "simultaneous_absolute_error_bounds": [
+            0.09951850793583378,
+            0.2457106633704335
+          ]
+        },
+        {
+          "key": "HAPPENf_W41|1",
+          "target": "HAPPENf_W41",
+          "level": "A",
+          "people": 476,
+          "Kish": 280.0669741635006,
+          "conditioning": 1,
+          "model_first": 0.25333333333333335,
+          "human_first": 0.19113271877882215,
+          "ratio_se": 0.02392336926000087,
+          "human_simultaneous_band": [
+            0.12028896460131844,
+            0.26197647295632587
+          ],
+          "absolute_error": 0.0622006145545112,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.13304436873201492
+          ]
+        },
+        {
+          "key": "HAPPENj_W41|unconditional",
+          "target": "HAPPENj_W41",
+          "level": "P",
+          "people": 1084,
+          "Kish": 662.644562293232,
+          "conditioning": "unconditional",
+          "model_first": 0.7666666666666666,
+          "human_first": 0.699786236769515,
+          "ratio_se": 0.017582611273718567,
+          "human_simultaneous_band": [
+            0.6477192316024561,
+            0.7518532419365739
+          ],
+          "absolute_error": 0.0668804298971516,
+          "simultaneous_absolute_error_bounds": [
+            0.014813424730092728,
+            0.11894743506421046
+          ]
+        },
+        {
+          "key": "HAPPENj_W41|0",
+          "target": "HAPPENj_W41",
+          "level": "A",
+          "people": 603,
+          "Kish": 379.06772138199875,
+          "conditioning": 0,
+          "model_first": 0.5599999999999999,
+          "human_first": 0.5404357831551918,
+          "ratio_se": 0.025452583241875087,
+          "human_simultaneous_band": [
+            0.465063600801903,
+            0.6158079655084806
+          ],
+          "absolute_error": 0.019564216844808135,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.09493639919809693
+          ]
+        },
+        {
+          "key": "HAPPENj_W41|1",
+          "target": "HAPPENj_W41",
+          "level": "A",
+          "people": 481,
+          "Kish": 283.71860791392976,
+          "conditioning": 1,
+          "model_first": 0.82,
+          "human_first": 0.9065004977965077,
+          "ratio_se": 0.01903027694723151,
+          "human_simultaneous_band": [
+            0.8501465516893598,
+            0.9628544439036555
+          ],
+          "absolute_error": 0.0865004977965077,
+          "simultaneous_absolute_error_bounds": [
+            0.03014655168935987,
+            0.14285444390365554
+          ]
+        }
+      ]
+    },
+    {
+      "wave": "W29",
+      "source": "w29_layers12_sex_v02_20261027",
+      "assigned_or_eligible_evaluation_people": 1242,
+      "coordinates": 14,
+      "critical_max_standardized_error": 3.1208874879244046,
+      "within_wave_quantile": 0.9833333333333333,
+      "groups": {
+        "P": {
+          "maximum_error": 0.23530498563047164,
+          "simultaneous_max_error_bounds": [
+            0.1667465745592942,
+            0.3038633967016491
+          ],
+          "decision_at_provisional_5pp": "outside"
+        },
+        "X": {
+          "maximum_error": 0.26127585410364534,
+          "simultaneous_max_error_bounds": [
+            0.16880132321417585,
+            0.35375038499311484
+          ],
+          "decision_at_provisional_5pp": "outside"
+        },
+        "XA": {
+          "maximum_error": 0.4269732825544237,
+          "simultaneous_max_error_bounds": [
+            0.3180218381842811,
+            0.5842000765537384
+          ],
+          "decision_at_provisional_5pp": "outside"
+        }
+      },
+      "coordinate_details": [
+        {
+          "key": "DIFF1C_W29|P|None|None",
+          "target": "DIFF1C_W29",
+          "level": "P",
+          "people": 1242,
+          "Kish": 462.1315998964516,
+          "conditioning": {
+            "sex": null,
+            "A": null
+          },
+          "model_first": 0.57,
+          "human_first": 0.3346950143695283,
+          "ratio_se": 0.021967600990567358,
+          "human_simultaneous_band": [
+            0.26613660329835087,
+            0.40325342544070575
+          ],
+          "absolute_error": 0.23530498563047164,
+          "simultaneous_absolute_error_bounds": [
+            0.1667465745592942,
+            0.3038633967016491
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|X|0|None",
+          "target": "DIFF1C_W29",
+          "level": "X",
+          "people": 599,
+          "Kish": 210.63427942974977,
+          "conditioning": {
+            "sex": 0,
+            "A": null
+          },
+          "model_first": 0.51,
+          "human_first": 0.35404855690376136,
+          "ratio_se": 0.03251037934223514,
+          "human_simultaneous_band": [
+            0.25258732078690366,
+            0.45550979302061906
+          ],
+          "absolute_error": 0.15595144309623865,
+          "simultaneous_absolute_error_bounds": [
+            0.05449020697938095,
+            0.25741267921309635
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|X|1|None",
+          "target": "DIFF1C_W29",
+          "level": "X",
+          "people": 643,
+          "Kish": 255.74783613711216,
+          "conditioning": {
+            "sex": 1,
+            "A": null
+          },
+          "model_first": 0.5766666666666667,
+          "human_first": 0.3153908125630213,
+          "ratio_se": 0.029630844190083626,
+          "human_simultaneous_band": [
+            0.2229162816735518,
+            0.4078653434524908
+          ],
+          "absolute_error": 0.26127585410364534,
+          "simultaneous_absolute_error_bounds": [
+            0.16880132321417585,
+            0.35375038499311484
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|XA|0|0",
+          "target": "DIFF1C_W29",
+          "level": "XA",
+          "people": 459,
+          "Kish": 152.6956235195379,
+          "conditioning": {
+            "sex": 0,
+            "A": 0
+          },
+          "model_first": 0.12333333333333334,
+          "human_first": 0.3142754119802912,
+          "ratio_se": 0.03675401810850164,
+          "human_simultaneous_band": [
+            0.19957025673452145,
+            0.4289805672260609
+          ],
+          "absolute_error": 0.19094207864695784,
+          "simultaneous_absolute_error_bounds": [
+            0.07623692340118811,
+            0.3056472338927276
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|XA|0|1",
+          "target": "DIFF1C_W29",
+          "level": "XA",
+          "people": 140,
+          "Kish": 58.367723737491,
+          "conditioning": {
+            "sex": 0,
+            "A": 1
+          },
+          "model_first": 0.7466666666666667,
+          "human_first": 0.46942494062108864,
+          "ratio_se": 0.06537923851784856,
+          "human_simultaneous_band": [
+            0.26538369316070975,
+            0.6734661880814675
+          ],
+          "absolute_error": 0.27724172604557806,
+          "simultaneous_absolute_error_bounds": [
+            0.07320047858519918,
+            0.48128297350595695
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|XA|1|0",
+          "target": "DIFF1C_W29",
+          "level": "XA",
+          "people": 480,
+          "Kish": 194.00911441082064,
+          "conditioning": {
+            "sex": 1,
+            "A": 0
+          },
+          "model_first": 0.15000000000000002,
+          "human_first": 0.2968224528148707,
+          "ratio_se": 0.03354659210234812,
+          "human_simultaneous_band": [
+            0.19212731326014879,
+            0.4015175923695926
+          ],
+          "absolute_error": 0.14682245281487066,
+          "simultaneous_absolute_error_bounds": [
+            0.04212731326014876,
+            0.2515175923695926
+          ]
+        },
+        {
+          "key": "DIFF1C_W29|XA|1|1",
+          "target": "DIFF1C_W29",
+          "level": "XA",
+          "people": 163,
+          "Kish": 62.39219839863149,
+          "conditioning": {
+            "sex": 1,
+            "A": 1
+          },
+          "model_first": 0.77,
+          "human_first": 0.3805966240726633,
+          "ratio_se": 0.06241708532592897,
+          "human_simultaneous_band": [
+            0.18579992344626164,
+            0.575393324699065
+          ],
+          "absolute_error": 0.3894033759273367,
+          "simultaneous_absolute_error_bounds": [
+            0.194606675300935,
+            0.5842000765537384
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|P|None|None",
+          "target": "DIFF1E_W29",
+          "level": "P",
+          "people": 1242,
+          "Kish": 462.1315998964516,
+          "conditioning": {
+            "sex": null,
+            "A": null
+          },
+          "model_first": 0.6133333333333333,
+          "human_first": 0.6327236782687757,
+          "ratio_se": 0.022935859839097402,
+          "human_simultaneous_band": [
+            0.5611434402721488,
+            0.7043039162654027
+          ],
+          "absolute_error": 0.01939034493544245,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.09097058293206939
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|X|0|None",
+          "target": "DIFF1E_W29",
+          "level": "X",
+          "people": 599,
+          "Kish": 210.63427942974977,
+          "conditioning": {
+            "sex": 0,
+            "A": null
+          },
+          "model_first": 0.57,
+          "human_first": 0.618914690099306,
+          "ratio_se": 0.03431943788382342,
+          "human_simultaneous_band": [
+            0.5118075858150827,
+            0.7260217943835293
+          ],
+          "absolute_error": 0.048914690099306046,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.15602179438352937
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|X|1|None",
+          "target": "DIFF1E_W29",
+          "level": "X",
+          "people": 643,
+          "Kish": 255.74783613711216,
+          "conditioning": {
+            "sex": 1,
+            "A": null
+          },
+          "model_first": 0.6633333333333334,
+          "human_first": 0.6464974612284433,
+          "ratio_se": 0.030353201551652456,
+          "human_simultaneous_band": [
+            0.5517685342874435,
+            0.7412263881694431
+          ],
+          "absolute_error": 0.016835872104890126,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.1115647990458899
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|XA|0|0",
+          "target": "DIFF1E_W29",
+          "level": "XA",
+          "people": 459,
+          "Kish": 152.6956235195379,
+          "conditioning": {
+            "sex": 0,
+            "A": 0
+          },
+          "model_first": 0.16,
+          "human_first": 0.5634893080321552,
+          "ratio_se": 0.040692643042853784,
+          "human_simultaneous_band": [
+            0.4364921475091388,
+            0.6904864685551717
+          ],
+          "absolute_error": 0.4034893080321552,
+          "simultaneous_absolute_error_bounds": [
+            0.27649214750913875,
+            0.5304864685551717
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|XA|0|1",
+          "target": "DIFF1E_W29",
+          "level": "XA",
+          "people": 140,
+          "Kish": 58.367723737491,
+          "conditioning": {
+            "sex": 0,
+            "A": 1
+          },
+          "model_first": 0.8066666666666666,
+          "human_first": 0.7796960454928422,
+          "ratio_se": 0.05658245750514174,
+          "human_simultaneous_band": [
+            0.603108561829031,
+            0.9562835291566534
+          ],
+          "absolute_error": 0.026970621173824427,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.2035581048376356
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|XA|1|0",
+          "target": "DIFF1E_W29",
+          "level": "XA",
+          "people": 480,
+          "Kish": 194.00911441082064,
+          "conditioning": {
+            "sex": 1,
+            "A": 0
+          },
+          "model_first": 0.19666666666666668,
+          "human_first": 0.6236399492210903,
+          "ratio_se": 0.03491040442557012,
+          "human_simultaneous_band": [
+            0.5146885048509477,
+            0.7325913935912329
+          ],
+          "absolute_error": 0.4269732825544237,
+          "simultaneous_absolute_error_bounds": [
+            0.3180218381842811,
+            0.5359247269245663
+          ]
+        },
+        {
+          "key": "DIFF1E_W29|XA|1|1",
+          "target": "DIFF1E_W29",
+          "level": "XA",
+          "people": 163,
+          "Kish": 62.39219839863149,
+          "conditioning": {
+            "sex": 1,
+            "A": 1
+          },
+          "model_first": 0.8466666666666667,
+          "human_first": 0.7267653276283956,
+          "ratio_se": 0.06148293988813766,
+          "human_simultaneous_band": [
+            0.5348839898106985,
+            0.9186466654460927
+          ],
+          "absolute_error": 0.11990133903827105,
+          "simultaneous_absolute_error_bounds": [
+            0.0,
+            0.31178267685596817
+          ]
+        }
+      ]
+    }
+  ],
+  "new_API_calls": 0,
+  "bootstrap_draws_per_wave": 5000,
+  "all_original_error_points_reproduced": true,
+  "sources_unchanged": true,
+  "scalar_ratio_and_standard_error_crosscheck": true,
+  "label_reversal_invariance": true,
+  "no_empty_bootstrap_cells_discarded": true,
+  "not_a_finite_sample_or_complex_survey_coverage_guarantee": true,
+  "not_full_research_selection_adjusted": true,
+  "protocol_sha256": "22986724b116c75dec0d7b942e95ef6838733057f60c08d5f776b57b5e4e63b9",
+  "stop": "This original53/55 inference-refinement is complete; no new calls,subjects,thresholds or repairs.",
+  "third_party_content_notice": "Survey question stems and answer options are limited third-party excerpts from Pew Research Center/OpinionQA. Copyright remains with the original holders. See THIRD_PARTY_NOTICES.md;these excerpts are not covered by the MIT code license."
+}
