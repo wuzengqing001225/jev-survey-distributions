@@ -1,0 +1,52 @@
+{
+ "_note": "One entry per probability source; the entry name is the <model> argument of s2_run.py and s2_analyze.py. 'revision' and 'runtime' are copied into every stored response. Replace each FILL_IN with the value printed on this machine (see MODELS_SETUP.md) before the freeze. Settings for the two local models follow their public documentation as read on 2026-12-05; jev, openjev-27b and kev-27b passed `python3 s2_run.py probe <name>` on that day (records in runs/<name>/probe.json). kev-9b has not been run.",
+ "jev": {
+   "backend": "systemone",
+   "base_url": "https://api.typesafe.ai",
+   "model": "jev-1.14.0",
+   "require_model_echo": true,
+   "key_env": "TYPESAFE_API_KEY",
+   "key_file": "~/Downloads/typesafe.key",
+   "criteria_style": "null_dict",
+   "state_style": "json",
+   "deterministic": false,
+   "pause_seconds": 0.0
+ },
+ "kev-27b": {
+   "backend": "systemone",
+   "base_url": "http://127.0.0.1:8008",
+   "model": "kev-latest",
+   "revision": "jaredpalmer/kev-27b@v1.0 (Hub tag; resolved commit af0e6d551bdc2cc724f3e9d7a8bee1cd4fb8f7bf); base model reported by the server: Qwen/Qwen3.8-27B",
+   "runtime": "kev.serve from github.com/jaredpalmer/kev at git commit 0588f85f17efe63b02b759afce26e2a40e5fad52; bf16 through MLX on Apple Silicon, 128 GB; calibration temperature as stored in the checkpoint (model card: 1.32); KEV_TEMPERATURE and KEV_DTYPE not set",
+   "criteria_style": "null_dict",
+   "state_style": "json",
+   "deterministic": true,
+   "timeout_seconds": 600,
+   "info_paths": ["/v1/models"]
+ },
+ "openjev-27b": {
+   "backend": "systemone",
+   "base_url": "http://127.0.0.1:3000",
+   "model": "openjev",
+   "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)",
+   "runtime": "helper/shim_mlx.py and helper/shim.py from openjev/openjev@1c341f65bfe5d50fdb935c71e9739c9e0938d6c4; mlx==0.32.2, mlx-lm==0.31.3, transformers==5.17.0; READOUT_T=0.85 READOUT_NOUL_T=1.829074 READOUT_NOUL_BIAS=0 READOUT_TARGETED=1 READOUT_INSTR_STYLE=pyrepr SHIM_STAGGER=1 (the constants published with this build)",
+   "criteria_style": "null_dict",
+   "state_style": "string",
+   "deterministic": true,
+   "timeout_seconds": 600,
+   "info_paths": ["/v1/version"]
+ },
+ "kev-9b": {
+   "_role": "Pre-specified substitute for kev-27b, used only under the rule in PROTOCOL.md Section 4.",
+   "backend": "systemone",
+   "base_url": "http://127.0.0.1:8008",
+   "model": "kev-latest",
+   "revision": "jaredpalmer/kev-9b@v1.0 (Hub tag; resolved commit FILL_IN)",
+   "runtime": "kev.serve from github.com/jaredpalmer/kev at git commit FILL_IN; bf16 through MLX on Apple Silicon; calibration temperature as stored in the checkpoint (model card: 2.19); KEV_TEMPERATURE and KEV_DTYPE not set",
+   "criteria_style": "null_dict",
+   "state_style": "json",
+   "deterministic": true,
+   "timeout_seconds": 600,
+   "info_paths": ["/v1/models"]
+ }
+}

@@ -1,0 +1,9203 @@
+{
+ "rules": {
+  "seed": 20261207,
+  "binary": {
+   "n_options": 2,
+   "min_answered": 1000,
+   "min_option_share": 0.1
+  },
+  "multicategory": {
+   "min_options": 3,
+   "max_options": 5,
+   "min_answered": 1000,
+   "min_option_share": 0.05
+  },
+  "pair": {
+   "min_complete": 1000,
+   "min_cell_count_binary": 25
+  },
+  "triple": {
+   "min_complete": 1000,
+   "min_pairwise_cell_count": 25
+  },
+  "per_wave_quota": {
+   "triples": 3,
+   "binary_pairs": 8,
+   "multicategory_pairs": 3
+  },
+  "targets": {
+   "triples": 36,
+   "binary_pairs": 100,
+   "multicategory_pairs": 30
+  },
+  "disjoint_items": true,
+  "substudy": {
+   "prompt_variant_pairs": 24,
+   "repeat_pairs": 12
+  }
+ },
+ "excluded_items_sha256": "a928f865090d27d623cb7e3b8cc57cfad327a5347b602f08fb88f44bfb9ac48d",
+ "raw_sha256": {
+  "W26": "45c546cc5c0d5fe73a20a1e7f46c762ab3275f4ed0b5a10fa3a119e6cbb85e21",
+  "W27": "1930388984ec383f4626fc89d0d2e3108f23fae5eb2a0f9aeda1203d32889af6",
+  "W29": "5f54c4bc670b81ffddef124a1300e17290e1adb79cfa321f2eacea5bbcfef526",
+  "W32": "6256719882de7941ef4544c8509ed494edab45ef4098469b17403e34379a3e70",
+  "W34": "1dec09570eb4192129b571a20979d662c5c5d5ec8e40497e7795d5e6ebd18dfc",
+  "W36": "cbef5f483cbdc8b063c892196f9bca97e76afd335e460a5e798e4d8c044fd15a",
+  "W41": "1b3bbcf550e4a88af78b703d01547861c9fe48e05b01de6004db7e1b761a2426",
+  "W42": "5f80341bdee0c69661d91e0d8ef15306b3766ad47dc0bfb3915de7335c5f2fc5",
+  "W43": "c04f80dc08710f0b29222666d3e63f494a3720d2ebb5855dba0b72f27f86eca2",
+  "W45": "2849bee17247a82555a21eee15baf390f2f362f45919537091d6dbe29b597b14",
+  "W49": "49731db446853e94e2bdff1ac3f0ebfeaf1ae66823629c630f9941eb06ab6b5a",
+  "W50": "a62015bbfe3117ba7b60b1c378c05663fcb6add714fb521a8c5d86a9229db92a",
+  "W54": "a19803174e66c052211f3ae6ba433c18d67e13c24f2975fe6067feaab3e8044c",
+  "W82": "4360708a0fdc1927bc767680d59ed547e8c2df9a3fe616f1062f0b35a6f685dc",
+  "W92": "8083367897612e7d4dc347a5e4bf7da7c3ad16b25e166877fb5d7a76adf610eb"
+ },
+ "items": {
+  "W26": {
+   "WORLDDANGER_W26": {
+    "kind": "multi",
+    "n_answered": 4157,
+    "weighted_shares": [
+     0.094,
+     0.6938,
+     0.2122
+    ]
+   },
+   "WORRYA_W26": {
+    "kind": "multi",
+    "n_answered": 2067,
+    "weighted_shares": [
+     0.1952,
+     0.5413,
+     0.2635
+    ]
+   },
+   "WORRYB_W26": {
+    "kind": "multi",
+    "n_answered": 2065,
+    "weighted_shares": [
+     0.1545,
+     0.4259,
+     0.4197
+    ]
+   },
+   "WORRYC_W26": {
+    "kind": "multi",
+    "n_answered": 1315,
+    "weighted_shares": [
+     0.1815,
+     0.4325,
+     0.386
+    ]
+   },
+   "WORRYD_W26": {
+    "kind": "multi",
+    "n_answered": 2087,
+    "weighted_shares": [
+     0.3381,
+     0.4057,
+     0.2562
+    ]
+   },
+   "WORRYE_W26": {
+    "kind": "multi",
+    "n_answered": 2095,
+    "weighted_shares": [
+     0.1274,
+     0.5423,
+     0.3303
+    ]
+   },
+   "WORRYF_W26": {
+    "kind": "multi",
+    "n_answered": 2092,
+    "weighted_shares": [
+     0.1153,
+     0.3759,
+     0.5088
+    ]
+   },
+   "WORRYG_W26": {
+    "kind": "multi",
+    "n_answered": 4157,
+    "weighted_shares": [
+     0.2904,
+     0.5352,
+     0.1745
+    ]
+   },
+   "GUN_W26": {
+    "kind": "binary",
+    "n_answered": 4112,
+    "weighted_shares": [
+     0.3061,
+     0.6939
+    ]
+   },
+   "GUN1_W26": {
+    "kind": "binary",
+    "n_answered": 4106,
+    "weighted_shares": [
+     0.282,
+     0.718
+    ]
+   },
+   "EVEROWN_W26": {
+    "kind": "binary",
+    "n_answered": 2787,
+    "weighted_shares": [
+     0.1504,
+     0.8496
+    ]
+   },
+   "NEVEROWN_W26": {
+    "kind": "binary",
+    "n_answered": 1320,
+    "weighted_shares": [
+     0.7403,
+     0.2597
+    ]
+   },
+   "GUNTYPEOWNC_W26": {
+    "kind": "multi",
+    "n_answered": 1734,
+    "weighted_shares": [
+     0.4182,
+     0.2045,
+     0.3773
+    ]
+   },
+   "EVERSHOT_W26": {
+    "kind": "binary",
+    "n_answered": 4156,
+    "weighted_shares": [
+     0.7269,
+     0.2731
+    ]
+   },
+   "REASONGUNA_W26": {
+    "kind": "multi",
+    "n_answered": 1327,
+    "weighted_shares": [
+     0.6811,
+     0.2406,
+     0.0783
+    ]
+   },
+   "REASONGUNB_W26": {
+    "kind": "multi",
+    "n_answered": 1326,
+    "weighted_shares": [
+     0.3804,
+     0.2287,
+     0.3909
+    ]
+   },
+   "REASONGUNC_W26": {
+    "kind": "multi",
+    "n_answered": 1323,
+    "weighted_shares": [
+     0.3056,
+     0.382,
+     0.3124
+    ]
+   },
+   "REASONGUND_W26": {
+    "kind": "multi",
+    "n_answered": 1321,
+    "weighted_shares": [
+     0.1274,
+     0.2885,
+     0.5841
+    ]
+   },
+   "REASONGUNE_W26": {
+    "kind": "multi",
+    "n_answered": 1324,
+    "weighted_shares": [
+     0.0815,
+     0.0973,
+     0.8212
+    ]
+   },
+   "GUNIDENTITY_W26": {
+    "kind": "multi",
+    "n_answered": 1328,
+    "weighted_shares": [
+     0.2465,
+     0.2408,
+     0.3067,
+     0.206
+    ]
+   },
+   "GUNFRIEND_W26": {
+    "kind": "multi",
+    "n_answered": 4144,
+    "weighted_shares": [
+     0.218,
+     0.3804,
+     0.2596,
+     0.142
+    ]
+   },
+   "GUNSOCIETY_W26": {
+    "kind": "binary",
+    "n_answered": 4096,
+    "weighted_shares": [
+     0.4061,
+     0.5939
+    ]
+   },
+   "GUNCOMMUNITY_W26": {
+    "kind": "binary",
+    "n_answered": 4083,
+    "weighted_shares": [
+     0.6265,
+     0.3735
+    ]
+   },
+   "SHOOTFREQ_W26": {
+    "kind": "multi",
+    "n_answered": 3222,
+    "weighted_shares": [
+     0.0502,
+     0.2008,
+     0.2945,
+     0.4546
+    ]
+   },
+   "GUNSAFE2_W26": {
+    "kind": "multi",
+    "n_answered": 2292,
+    "weighted_shares": [
+     0.2886,
+     0.1964,
+     0.515
+    ]
+   },
+   "GUNCOURSES_W26": {
+    "kind": "binary",
+    "n_answered": 4146,
+    "weighted_shares": [
+     0.3486,
+     0.6514
+    ]
+   },
+   "GUNACCESS_W26": {
+    "kind": "multi",
+    "n_answered": 1323,
+    "weighted_shares": [
+     0.387,
+     0.1705,
+     0.124,
+     0.3185
+    ]
+   },
+   "GUNLOCKED1_W26": {
+    "kind": "multi",
+    "n_answered": 1532,
+    "weighted_shares": [
+     0.4205,
+     0.2689,
+     0.3106
+    ]
+   },
+   "GUNLOADED1_W26": {
+    "kind": "multi",
+    "n_answered": 1526,
+    "weighted_shares": [
+     0.1448,
+     0.3823,
+     0.4729
+    ]
+   },
+   "GUNCONTRIBA_W26": {
+    "kind": "multi",
+    "n_answered": 4149,
+    "weighted_shares": [
+     0.3008,
+     0.2917,
+     0.2734,
+     0.134
+    ]
+   },
+   "GUNCONTRIBC_W26": {
+    "kind": "multi",
+    "n_answered": 2061,
+    "weighted_shares": [
+     0.255,
+     0.3032,
+     0.3453,
+     0.0965
+    ]
+   },
+   "GUNCONTRIBD_W26": {
+    "kind": "multi",
+    "n_answered": 2058,
+    "weighted_shares": [
+     0.2423,
+     0.4259,
+     0.2513,
+     0.0805
+    ]
+   },
+   "GUNCONTRIBE_W26": {
+    "kind": "multi",
+    "n_answered": 2084,
+    "weighted_shares": [
+     0.2769,
+     0.3201,
+     0.2731,
+     0.1298
+    ]
+   },
+   "GROWUPGUN1_W26": {
+    "kind": "multi",
+    "n_answered": 4151,
+    "weighted_shares": [
+     0.4883,
+     0.4201,
+     0.0915
+    ]
+   },
+   "GROWUPGUN2A_W26": {
+    "kind": "binary",
+    "n_answered": 2139,
+    "weighted_shares": [
+     0.6048,
+     0.3952
+    ]
+   },
+   "GROWUPGUN2B_W26": {
+    "kind": "binary",
+    "n_answered": 2140,
+    "weighted_shares": [
+     0.6672,
+     0.3328
+    ]
+   },
+   "GROWUPGUN2C_W26": {
+    "kind": "binary",
+    "n_answered": 2136,
+    "weighted_shares": [
+     0.4601,
+     0.5399
+    ]
+   },
+   "GROWUPGUN4_W26": {
+    "kind": "multi",
+    "n_answered": 4126,
+    "weighted_shares": [
+     0.2016,
+     0.3969,
+     0.2807,
+     0.1209
+    ]
+   },
+   "GROWUPGUN6_W26": {
+    "kind": "multi",
+    "n_answered": 3187,
+    "weighted_shares": [
+     0.0636,
+     0.1959,
+     0.2388,
+     0.5017
+    ]
+   },
+   "GROWUPGUN7_W26": {
+    "kind": "multi",
+    "n_answered": 4154,
+    "weighted_shares": [
+     0.1556,
+     0.2267,
+     0.2225,
+     0.3953
+    ]
+   },
+   "GUNRESPNOKIDSB_W26": {
+    "kind": "multi",
+    "n_answered": 2053,
+    "weighted_shares": [
+     0.4777,
+     0.2815,
+     0.149,
+     0.0918
+    ]
+   },
+   "GUNRESPNOKIDSD_W26": {
+    "kind": "multi",
+    "n_answered": 1021,
+    "weighted_shares": [
+     0.1737,
+     0.2099,
+     0.4292,
+     0.1871
+    ]
+   },
+   "GUNRESPNOKIDSE_W26": {
+    "kind": "multi",
+    "n_answered": 1028,
+    "weighted_shares": [
+     0.5007,
+     0.2073,
+     0.1919,
+     0.1001
+    ]
+   },
+   "GUNRESPNOKIDSF_W26": {
+    "kind": "multi",
+    "n_answered": 2055,
+    "weighted_shares": [
+     0.4249,
+     0.3161,
+     0.1774,
+     0.0816
+    ]
+   },
+   "GUNRESPKIDSE_W26": {
+    "kind": "multi",
+    "n_answered": 1099,
+    "weighted_shares": [
+     0.4211,
+     0.3098,
+     0.2006,
+     0.0685
+    ]
+   },
+   "CARRYGUN_W26": {
+    "kind": "multi",
+    "n_answered": 1014,
+    "weighted_shares": [
+     0.1224,
+     0.1503,
+     0.314,
+     0.4133
+    ]
+   },
+   "GUNKILLF1_W26": {
+    "kind": "binary",
+    "n_answered": 2049,
+    "weighted_shares": [
+     0.7434,
+     0.2566
+    ]
+   },
+   "GUNKILLF2_W26": {
+    "kind": "binary",
+    "n_answered": 2087,
+    "weighted_shares": [
+     0.7491,
+     0.2509
+    ]
+   },
+   "GUNTHREAT_W26": {
+    "kind": "binary",
+    "n_answered": 4153,
+    "weighted_shares": [
+     0.2268,
+     0.7732
+    ]
+   },
+   "CRIMEVICTIM_W26": {
+    "kind": "binary",
+    "n_answered": 4151,
+    "weighted_shares": [
+     0.2071,
+     0.7929
+    ]
+   },
+   "GUNASSOCIATIONA_W26": {
+    "kind": "binary",
+    "n_answered": 1327,
+    "weighted_shares": [
+     0.1173,
+     0.8827
+    ]
+   },
+   "GUNACTIVITYB_W26": {
+    "kind": "multi",
+    "n_answered": 4150,
+    "weighted_shares": [
+     0.0551,
+     0.2273,
+     0.245,
+     0.4727
+    ]
+   }
+  },
+  "W27": {
+   "CAREREL_W27": {
+    "kind": "multi",
+    "n_answered": 4124,
+    "weighted_shares": [
+     0.4021,
+     0.2785,
+     0.124,
+     0.1071,
+     0.0882
+    ]
+   },
+   "PREDICTD_W27": {
+    "kind": "multi",
+    "n_answered": 4104,
+    "weighted_shares": [
+     0.0689,
+     0.3645,
+     0.4994,
+     0.0672
+    ]
+   },
+   "CARS1_W27": {
+    "kind": "multi",
+    "n_answered": 4126,
+    "weighted_shares": [
+     0.3472,
+     0.5947,
+     0.058
+    ]
+   },
+   "CARS2_W27": {
+    "kind": "multi",
+    "n_answered": 3952,
+    "weighted_shares": [
+     0.2238,
+     0.1171,
+     0.6591
+    ]
+   },
+   "CARS3A_W27": {
+    "kind": "multi",
+    "n_answered": 4126,
+    "weighted_shares": [
+     0.1147,
+     0.2832,
+     0.3847,
+     0.2174
+    ]
+   },
+   "CARS3B_W27": {
+    "kind": "multi",
+    "n_answered": 4131,
+    "weighted_shares": [
+     0.1426,
+     0.3948,
+     0.3517,
+     0.1109
+    ]
+   },
+   "CARS7A_W27": {
+    "kind": "multi",
+    "n_answered": 4128,
+    "weighted_shares": [
+     0.1108,
+     0.371,
+     0.3505,
+     0.1677
+    ]
+   },
+   "CARS7B_W27": {
+    "kind": "multi",
+    "n_answered": 4126,
+    "weighted_shares": [
+     0.0846,
+     0.2619,
+     0.3332,
+     0.3203
+    ]
+   },
+   "CARS8_W27": {
+    "kind": "multi",
+    "n_answered": 4107,
+    "weighted_shares": [
+     0.3012,
+     0.3917,
+     0.307
+    ]
+   },
+   "CARS9A_W27": {
+    "kind": "multi",
+    "n_answered": 4114,
+    "weighted_shares": [
+     0.4684,
+     0.3628,
+     0.1178,
+     0.051
+    ]
+   },
+   "CARS9B_W27": {
+    "kind": "multi",
+    "n_answered": 4100,
+    "weighted_shares": [
+     0.34,
+     0.3482,
+     0.2444,
+     0.0673
+    ]
+   },
+   "CARS10C_W27": {
+    "kind": "binary",
+    "n_answered": 4107,
+    "weighted_shares": [
+     0.4374,
+     0.5626
+    ]
+   },
+   "CARS10D_W27": {
+    "kind": "binary",
+    "n_answered": 4119,
+    "weighted_shares": [
+     0.6977,
+     0.3023
+    ]
+   },
+   "CARS10E_W27": {
+    "kind": "binary",
+    "n_answered": 4116,
+    "weighted_shares": [
+     0.2803,
+     0.7197
+    ]
+   },
+   "WORK2_W27": {
+    "kind": "multi",
+    "n_answered": 4120,
+    "weighted_shares": [
+     0.1872,
+     0.5017,
+     0.3111
+    ]
+   },
+   "WORK3A_W27": {
+    "kind": "multi",
+    "n_answered": 2500,
+    "weighted_shares": [
+     0.2767,
+     0.143,
+     0.5803
+    ]
+   },
+   "WORK3C_W27": {
+    "kind": "multi",
+    "n_answered": 2499,
+    "weighted_shares": [
+     0.601,
+     0.1625,
+     0.2365
+    ]
+   },
+   "WORK3D_W27": {
+    "kind": "multi",
+    "n_answered": 2498,
+    "weighted_shares": [
+     0.5465,
+     0.0885,
+     0.365
+    ]
+   },
+   "WORK3E_W27": {
+    "kind": "multi",
+    "n_answered": 2503,
+    "weighted_shares": [
+     0.675,
+     0.1254,
+     0.1995
+    ]
+   },
+   "WORK3F_W27": {
+    "kind": "multi",
+    "n_answered": 2498,
+    "weighted_shares": [
+     0.4795,
+     0.1194,
+     0.4011
+    ]
+   },
+   "WORK4A_W27": {
+    "kind": "multi",
+    "n_answered": 2506,
+    "weighted_shares": [
+     0.3878,
+     0.2928,
+     0.3193
+    ]
+   },
+   "WORK4B_W27": {
+    "kind": "multi",
+    "n_answered": 2502,
+    "weighted_shares": [
+     0.5348,
+     0.1229,
+     0.3423
+    ]
+   },
+   "WORK4C_W27": {
+    "kind": "multi",
+    "n_answered": 2507,
+    "weighted_shares": [
+     0.4639,
+     0.1316,
+     0.4045
+    ]
+   },
+   "ROBJOB1_W27": {
+    "kind": "multi",
+    "n_answered": 4120,
+    "weighted_shares": [
+     0.2419,
+     0.6128,
+     0.1453
+    ]
+   },
+   "ROBJOB3A_W27": {
+    "kind": "multi",
+    "n_answered": 4113,
+    "weighted_shares": [
+     0.0572,
+     0.2692,
+     0.4703,
+     0.2033
+    ]
+   },
+   "ROBJOB4A_W27": {
+    "kind": "binary",
+    "n_answered": 4102,
+    "weighted_shares": [
+     0.7713,
+     0.2287
+    ]
+   },
+   "ROBJOB4B_W27": {
+    "kind": "binary",
+    "n_answered": 4116,
+    "weighted_shares": [
+     0.6397,
+     0.3603
+    ]
+   },
+   "ROBJOB4C_W27": {
+    "kind": "binary",
+    "n_answered": 4100,
+    "weighted_shares": [
+     0.4264,
+     0.5736
+    ]
+   },
+   "ROBJOB4D_W27": {
+    "kind": "binary",
+    "n_answered": 4095,
+    "weighted_shares": [
+     0.4337,
+     0.5663
+    ]
+   },
+   "ROBJOB4E_W27": {
+    "kind": "binary",
+    "n_answered": 4096,
+    "weighted_shares": [
+     0.2477,
+     0.7523
+    ]
+   },
+   "ROBJOB4F_W27": {
+    "kind": "binary",
+    "n_answered": 4107,
+    "weighted_shares": [
+     0.4047,
+     0.5953
+    ]
+   },
+   "ROBJOB5C_W27": {
+    "kind": "multi",
+    "n_answered": 4099,
+    "weighted_shares": [
+     0.2167,
+     0.4094,
+     0.2446,
+     0.1293
+    ]
+   },
+   "ROBJOB5D_W27": {
+    "kind": "multi",
+    "n_answered": 4072,
+    "weighted_shares": [
+     0.2122,
+     0.373,
+     0.2929,
+     0.122
+    ]
+   },
+   "ROBJOB6_W27": {
+    "kind": "binary",
+    "n_answered": 4081,
+    "weighted_shares": [
+     0.5048,
+     0.4952
+    ]
+   },
+   "ROBJOB7_W27": {
+    "kind": "binary",
+    "n_answered": 4092,
+    "weighted_shares": [
+     0.4146,
+     0.5854
+    ]
+   },
+   "ROBJOB8A_W27": {
+    "kind": "multi",
+    "n_answered": 4104,
+    "weighted_shares": [
+     0.1518,
+     0.3806,
+     0.349,
+     0.1186
+    ]
+   },
+   "ROBJOB8B_W27": {
+    "kind": "multi",
+    "n_answered": 4113,
+    "weighted_shares": [
+     0.1326,
+     0.3666,
+     0.3776,
+     0.1232
+    ]
+   },
+   "ROBJOB8D_W27": {
+    "kind": "multi",
+    "n_answered": 4121,
+    "weighted_shares": [
+     0.0995,
+     0.3177,
+     0.3893,
+     0.1935
+    ]
+   },
+   "ROBJOB8E_W27": {
+    "kind": "multi",
+    "n_answered": 4115,
+    "weighted_shares": [
+     0.3855,
+     0.3876,
+     0.167,
+     0.0599
+    ]
+   },
+   "ROBJOB8F_W27": {
+    "kind": "multi",
+    "n_answered": 4117,
+    "weighted_shares": [
+     0.1014,
+     0.2612,
+     0.3805,
+     0.2569
+    ]
+   },
+   "ROBJOB8G_W27": {
+    "kind": "multi",
+    "n_answered": 4119,
+    "weighted_shares": [
+     0.2166,
+     0.4385,
+     0.272,
+     0.0729
+    ]
+   },
+   "ROBJOB9_W27": {
+    "kind": "multi",
+    "n_answered": 2508,
+    "weighted_shares": [
+     0.066,
+     0.2322,
+     0.4026,
+     0.2992
+    ]
+   },
+   "WORK7_W27": {
+    "kind": "binary",
+    "n_answered": 4121,
+    "weighted_shares": [
+     0.1808,
+     0.8192
+    ]
+   },
+   "CAREGIV2_W27": {
+    "kind": "multi",
+    "n_answered": 2040,
+    "weighted_shares": [
+     0.1028,
+     0.4906,
+     0.2914,
+     0.1152
+    ]
+   },
+   "CAREGIV3A_W27": {
+    "kind": "multi",
+    "n_answered": 2043,
+    "weighted_shares": [
+     0.0918,
+     0.3495,
+     0.3791,
+     0.1795
+    ]
+   },
+   "CAREGIV3B_W27": {
+    "kind": "multi",
+    "n_answered": 2040,
+    "weighted_shares": [
+     0.1416,
+     0.3319,
+     0.4287,
+     0.0977
+    ]
+   },
+   "CAREGIV6A_W27": {
+    "kind": "binary",
+    "n_answered": 2030,
+    "weighted_shares": [
+     0.6991,
+     0.3009
+    ]
+   },
+   "CAREGIV6B_W27": {
+    "kind": "binary",
+    "n_answered": 2022,
+    "weighted_shares": [
+     0.52,
+     0.48
+    ]
+   },
+   "CAREGIV6C_W27": {
+    "kind": "binary",
+    "n_answered": 2032,
+    "weighted_shares": [
+     0.5669,
+     0.4331
+    ]
+   },
+   "CAREGIV6D_W27": {
+    "kind": "binary",
+    "n_answered": 2031,
+    "weighted_shares": [
+     0.6432,
+     0.3568
+    ]
+   },
+   "CAREGIV6E_W27": {
+    "kind": "binary",
+    "n_answered": 2029,
+    "weighted_shares": [
+     0.5958,
+     0.4042
+    ]
+   },
+   "CAREGIV6F_W27": {
+    "kind": "binary",
+    "n_answered": 2018,
+    "weighted_shares": [
+     0.4324,
+     0.5676
+    ]
+   },
+   "CAREGIV7_W27": {
+    "kind": "multi",
+    "n_answered": 2038,
+    "weighted_shares": [
+     0.4828,
+     0.1963,
+     0.3209
+    ]
+   },
+   "HIRING2_W27": {
+    "kind": "multi",
+    "n_answered": 2088,
+    "weighted_shares": [
+     0.1165,
+     0.475,
+     0.2807,
+     0.1278
+    ]
+   },
+   "HIRING3B_W27": {
+    "kind": "multi",
+    "n_answered": 2082,
+    "weighted_shares": [
+     0.2128,
+     0.4617,
+     0.2546,
+     0.0709
+    ]
+   },
+   "HIRING6A_W27": {
+    "kind": "multi",
+    "n_answered": 2078,
+    "weighted_shares": [
+     0.2483,
+     0.4257,
+     0.326
+    ]
+   },
+   "HIRING6B_W27": {
+    "kind": "multi",
+    "n_answered": 2080,
+    "weighted_shares": [
+     0.1204,
+     0.6007,
+     0.2789
+    ]
+   },
+   "HIRING6C_W27": {
+    "kind": "multi",
+    "n_answered": 2079,
+    "weighted_shares": [
+     0.2731,
+     0.4187,
+     0.3082
+    ]
+   },
+   "HIRING6D_W27": {
+    "kind": "multi",
+    "n_answered": 2075,
+    "weighted_shares": [
+     0.127,
+     0.5894,
+     0.2836
+    ]
+   },
+   "HIRING7A_W27": {
+    "kind": "multi",
+    "n_answered": 2077,
+    "weighted_shares": [
+     0.1969,
+     0.5078,
+     0.2953
+    ]
+   },
+   "HIRING7B_W27": {
+    "kind": "multi",
+    "n_answered": 2082,
+    "weighted_shares": [
+     0.5737,
+     0.175,
+     0.2513
+    ]
+   },
+   "VOICE1_W27": {
+    "kind": "binary",
+    "n_answered": 2040,
+    "weighted_shares": [
+     0.4642,
+     0.5358
+    ]
+   },
+   "VOICE3_W27": {
+    "kind": "binary",
+    "n_answered": 1053,
+    "weighted_shares": [
+     0.2644,
+     0.7356
+    ]
+   },
+   "VOICE4_W27": {
+    "kind": "multi",
+    "n_answered": 1010,
+    "weighted_shares": [
+     0.4002,
+     0.4342,
+     0.1656
+    ]
+   },
+   "VOICE5A_W27": {
+    "kind": "multi",
+    "n_answered": 1048,
+    "weighted_shares": [
+     0.5548,
+     0.2836,
+     0.1616
+    ]
+   },
+   "VOICE5B_W27": {
+    "kind": "multi",
+    "n_answered": 1052,
+    "weighted_shares": [
+     0.224,
+     0.3759,
+     0.4001
+    ]
+   },
+   "VOICE5C_W27": {
+    "kind": "multi",
+    "n_answered": 1044,
+    "weighted_shares": [
+     0.138,
+     0.2019,
+     0.66
+    ]
+   },
+   "VOICE5D_W27": {
+    "kind": "multi",
+    "n_answered": 1053,
+    "weighted_shares": [
+     0.2267,
+     0.3918,
+     0.3814
+    ]
+   },
+   "DRONE2_W27": {
+    "kind": "binary",
+    "n_answered": 2087,
+    "weighted_shares": [
+     0.5903,
+     0.4097
+    ]
+   },
+   "DRONE4A_W27": {
+    "kind": "multi",
+    "n_answered": 2085,
+    "weighted_shares": [
+     0.1142,
+     0.5447,
+     0.341
+    ]
+   },
+   "DRONE4B_W27": {
+    "kind": "multi",
+    "n_answered": 2080,
+    "weighted_shares": [
+     0.2033,
+     0.5366,
+     0.2601
+    ]
+   },
+   "DRONE4C_W27": {
+    "kind": "multi",
+    "n_answered": 2081,
+    "weighted_shares": [
+     0.3546,
+     0.3218,
+     0.3236
+    ]
+   },
+   "DRONE4D_W27": {
+    "kind": "multi",
+    "n_answered": 2084,
+    "weighted_shares": [
+     0.4402,
+     0.2477,
+     0.3121
+    ]
+   },
+   "DRONE4E_W27": {
+    "kind": "multi",
+    "n_answered": 2085,
+    "weighted_shares": [
+     0.24,
+     0.4485,
+     0.3115
+    ]
+   }
+  },
+  "W29": {
+   "NOWSMK_NHIS_W29": {
+    "kind": "multi",
+    "n_answered": 2078,
+    "weighted_shares": [
+     0.3237,
+     0.1353,
+     0.541
+    ]
+   },
+   "BLOODPR_W29": {
+    "kind": "binary",
+    "n_answered": 4858,
+    "weighted_shares": [
+     0.3584,
+     0.6416
+    ]
+   },
+   "MASC1F1_W29": {
+    "kind": "multi",
+    "n_answered": 2428,
+    "weighted_shares": [
+     0.5332,
+     0.079,
+     0.3878
+    ]
+   },
+   "MASC2AF1_W29": {
+    "kind": "binary",
+    "n_answered": 1207,
+    "weighted_shares": [
+     0.6195,
+     0.3805
+    ]
+   },
+   "FEM1F2_W29": {
+    "kind": "multi",
+    "n_answered": 2416,
+    "weighted_shares": [
+     0.3084,
+     0.1113,
+     0.5803
+    ]
+   },
+   "GOODJOBS_W29": {
+    "kind": "binary",
+    "n_answered": 4803,
+    "weighted_shares": [
+     0.3816,
+     0.6184
+    ]
+   },
+   "HELPHURTA_W29": {
+    "kind": "multi",
+    "n_answered": 3261,
+    "weighted_shares": [
+     0.147,
+     0.2196,
+     0.6335
+    ]
+   },
+   "HELPHURTB_W29": {
+    "kind": "multi",
+    "n_answered": 3268,
+    "weighted_shares": [
+     0.3031,
+     0.0524,
+     0.6446
+    ]
+   },
+   "HELPHURTC_W29": {
+    "kind": "multi",
+    "n_answered": 3267,
+    "weighted_shares": [
+     0.3021,
+     0.1063,
+     0.5916
+    ]
+   },
+   "HELPHURTD_W29": {
+    "kind": "multi",
+    "n_answered": 3262,
+    "weighted_shares": [
+     0.0655,
+     0.3126,
+     0.622
+    ]
+   },
+   "HELPHURTE_W29": {
+    "kind": "multi",
+    "n_answered": 3264,
+    "weighted_shares": [
+     0.2392,
+     0.1854,
+     0.5754
+    ]
+   },
+   "HELPHURTF_W29": {
+    "kind": "multi",
+    "n_answered": 3263,
+    "weighted_shares": [
+     0.1009,
+     0.2095,
+     0.6896
+    ]
+   },
+   "HELPHURTG_W29": {
+    "kind": "multi",
+    "n_answered": 3260,
+    "weighted_shares": [
+     0.236,
+     0.0521,
+     0.712
+    ]
+   },
+   "TRANSGEND1_W29": {
+    "kind": "binary",
+    "n_answered": 4795,
+    "weighted_shares": [
+     0.5515,
+     0.4485
+    ]
+   },
+   "SEENMASC_W29": {
+    "kind": "multi",
+    "n_answered": 2415,
+    "weighted_shares": [
+     0.0921,
+     0.3547,
+     0.3751,
+     0.1781
+    ]
+   },
+   "SEENFEM_W29": {
+    "kind": "multi",
+    "n_answered": 2441,
+    "weighted_shares": [
+     0.1812,
+     0.3354,
+     0.3221,
+     0.1613
+    ]
+   },
+   "MAN1B_W29": {
+    "kind": "multi",
+    "n_answered": 2410,
+    "weighted_shares": [
+     0.1105,
+     0.2932,
+     0.3406,
+     0.2558
+    ]
+   },
+   "MAN1C_W29": {
+    "kind": "multi",
+    "n_answered": 2412,
+    "weighted_shares": [
+     0.0974,
+     0.3614,
+     0.3543,
+     0.187
+    ]
+   },
+   "MAN1D_W29": {
+    "kind": "multi",
+    "n_answered": 2411,
+    "weighted_shares": [
+     0.1472,
+     0.4222,
+     0.3107,
+     0.1198
+    ]
+   },
+   "MESUM1_FA_W29": {
+    "kind": "binary",
+    "n_answered": 2526,
+    "weighted_shares": [
+     0.7906,
+     0.2094
+    ]
+   },
+   "MESUM1_FB_W29": {
+    "kind": "binary",
+    "n_answered": 2530,
+    "weighted_shares": [
+     0.8731,
+     0.1269
+    ]
+   },
+   "MESUM1_FC_W29": {
+    "kind": "binary",
+    "n_answered": 2520,
+    "weighted_shares": [
+     0.7715,
+     0.2285
+    ]
+   },
+   "MESUM1_FD_W29": {
+    "kind": "binary",
+    "n_answered": 2517,
+    "weighted_shares": [
+     0.4397,
+     0.5603
+    ]
+   },
+   "MESUM1_FE_W29": {
+    "kind": "binary",
+    "n_answered": 2515,
+    "weighted_shares": [
+     0.5779,
+     0.4221
+    ]
+   },
+   "MESUM1_FF_W29": {
+    "kind": "binary",
+    "n_answered": 2523,
+    "weighted_shares": [
+     0.649,
+     0.351
+    ]
+   },
+   "MESUM2_FA_W29": {
+    "kind": "binary",
+    "n_answered": 2510,
+    "weighted_shares": [
+     0.5943,
+     0.4057
+    ]
+   },
+   "MESUM2_FC_W29": {
+    "kind": "binary",
+    "n_answered": 2507,
+    "weighted_shares": [
+     0.4473,
+     0.5527
+    ]
+   },
+   "MESUM2_FD_W29": {
+    "kind": "binary",
+    "n_answered": 2484,
+    "weighted_shares": [
+     0.4182,
+     0.5818
+    ]
+   },
+   "MESUM2_FE_W29": {
+    "kind": "binary",
+    "n_answered": 2487,
+    "weighted_shares": [
+     0.5653,
+     0.4347
+    ]
+   },
+   "MESUM2_FF_W29": {
+    "kind": "binary",
+    "n_answered": 2498,
+    "weighted_shares": [
+     0.3131,
+     0.6869
+    ]
+   },
+   "TRANSGEND2_W29": {
+    "kind": "binary",
+    "n_answered": 4850,
+    "weighted_shares": [
+     0.366,
+     0.634
+    ]
+   },
+   "TRANSGEND3_W29": {
+    "kind": "multi",
+    "n_answered": 4781,
+    "weighted_shares": [
+     0.3316,
+     0.391,
+     0.2775
+    ]
+   },
+   "TRAITSE_W29": {
+    "kind": "multi",
+    "n_answered": 4841,
+    "weighted_shares": [
+     0.1686,
+     0.53,
+     0.2414,
+     0.06
+    ]
+   },
+   "BOYSF1A_W29": {
+    "kind": "multi",
+    "n_answered": 2414,
+    "weighted_shares": [
+     0.1463,
+     0.4135,
+     0.4402
+    ]
+   },
+   "BOYSF1B_W29": {
+    "kind": "multi",
+    "n_answered": 2411,
+    "weighted_shares": [
+     0.1089,
+     0.5965,
+     0.2946
+    ]
+   },
+   "BOYSF1C_W29": {
+    "kind": "multi",
+    "n_answered": 2409,
+    "weighted_shares": [
+     0.1394,
+     0.3952,
+     0.4655
+    ]
+   },
+   "BOYSF1D_W29": {
+    "kind": "multi",
+    "n_answered": 2417,
+    "weighted_shares": [
+     0.0654,
+     0.5211,
+     0.4135
+    ]
+   },
+   "GIRLSF2A_W29": {
+    "kind": "multi",
+    "n_answered": 2398,
+    "weighted_shares": [
+     0.0906,
+     0.5258,
+     0.3836
+    ]
+   },
+   "GIRLSF2B_W29": {
+    "kind": "multi",
+    "n_answered": 2396,
+    "weighted_shares": [
+     0.11,
+     0.3652,
+     0.5248
+    ]
+   },
+   "GIRLSF2C_W29": {
+    "kind": "multi",
+    "n_answered": 2400,
+    "weighted_shares": [
+     0.0643,
+     0.5306,
+     0.4051
+    ]
+   },
+   "GIRLSF2D_W29": {
+    "kind": "multi",
+    "n_answered": 2398,
+    "weighted_shares": [
+     0.0737,
+     0.4173,
+     0.509
+    ]
+   },
+   "HOOD_NHISA_W29": {
+    "kind": "multi",
+    "n_answered": 4842,
+    "weighted_shares": [
+     0.3473,
+     0.4045,
+     0.1455,
+     0.1028
+    ]
+   },
+   "HOOD_NHISB_W29": {
+    "kind": "multi",
+    "n_answered": 4836,
+    "weighted_shares": [
+     0.2908,
+     0.479,
+     0.145,
+     0.0852
+    ]
+   },
+   "HOOD_NHISC_W29": {
+    "kind": "multi",
+    "n_answered": 4839,
+    "weighted_shares": [
+     0.1377,
+     0.4142,
+     0.2767,
+     0.1714
+    ]
+   },
+   "LOCALELECT_W29": {
+    "kind": "multi",
+    "n_answered": 4849,
+    "weighted_shares": [
+     0.3321,
+     0.2805,
+     0.1434,
+     0.244
+    ]
+   },
+   "PARTICIPATEA_W29": {
+    "kind": "binary",
+    "n_answered": 4843,
+    "weighted_shares": [
+     0.1442,
+     0.8558
+    ]
+   },
+   "PARTICIPATEC_W29": {
+    "kind": "binary",
+    "n_answered": 4836,
+    "weighted_shares": [
+     0.1296,
+     0.8704
+    ]
+   },
+   "S7_W29": {
+    "kind": "binary",
+    "n_answered": 4853,
+    "weighted_shares": [
+     0.1376,
+     0.8624
+    ]
+   },
+   "WORRYRET_W29": {
+    "kind": "multi",
+    "n_answered": 4852,
+    "weighted_shares": [
+     0.3015,
+     0.3199,
+     0.242,
+     0.1365
+    ]
+   },
+   "WORRYBILL_W29": {
+    "kind": "multi",
+    "n_answered": 4844,
+    "weighted_shares": [
+     0.2185,
+     0.279,
+     0.2747,
+     0.2277
+    ]
+   },
+   "GOPDIRCT_W29": {
+    "kind": "multi",
+    "n_answered": 2031,
+    "weighted_shares": [
+     0.1253,
+     0.4766,
+     0.2985,
+     0.0996
+    ]
+   },
+   "DEMDIRCT_W29": {
+    "kind": "multi",
+    "n_answered": 2684,
+    "weighted_shares": [
+     0.1352,
+     0.5142,
+     0.2861,
+     0.0645
+    ]
+   }
+  },
+  "W32": {
+   "SATLIFEB_W32": {
+    "kind": "multi",
+    "n_answered": 6239,
+    "weighted_shares": [
+     0.2735,
+     0.4608,
+     0.1895,
+     0.0761
+    ]
+   },
+   "SATLIFEC_W32": {
+    "kind": "multi",
+    "n_answered": 6241,
+    "weighted_shares": [
+     0.1656,
+     0.4221,
+     0.2496,
+     0.1627
+    ]
+   },
+   "SATLIFED_W32": {
+    "kind": "multi",
+    "n_answered": 3851,
+    "weighted_shares": [
+     0.2911,
+     0.4591,
+     0.1662,
+     0.0835
+    ]
+   },
+   "SOCTRUST_W32": {
+    "kind": "binary",
+    "n_answered": 1303,
+    "weighted_shares": [
+     0.3624,
+     0.6376
+    ]
+   },
+   "SOCTRUST2_W32": {
+    "kind": "binary",
+    "n_answered": 1184,
+    "weighted_shares": [
+     0.569,
+     0.431
+    ]
+   },
+   "SOCTRUST4_W32": {
+    "kind": "multi",
+    "n_answered": 1225,
+    "weighted_shares": [
+     0.0617,
+     0.559,
+     0.3191,
+     0.0602
+    ]
+   },
+   "SOCTRUST5_W32": {
+    "kind": "binary",
+    "n_answered": 1257,
+    "weighted_shares": [
+     0.5734,
+     0.4266
+    ]
+   },
+   "COMMYRS_W32": {
+    "kind": "multi",
+    "n_answered": 6247,
+    "weighted_shares": [
+     0.0662,
+     0.2538,
+     0.1414,
+     0.1943,
+     0.3443
+    ]
+   },
+   "COMATTACH_W32": {
+    "kind": "multi",
+    "n_answered": 6236,
+    "weighted_shares": [
+     0.1616,
+     0.4298,
+     0.3005,
+     0.1081
+    ]
+   },
+   "FEELA_W32": {
+    "kind": "multi",
+    "n_answered": 6238,
+    "weighted_shares": [
+     0.1023,
+     0.4209,
+     0.3122,
+     0.1646
+    ]
+   },
+   "FEELD_W32": {
+    "kind": "multi",
+    "n_answered": 6240,
+    "weighted_shares": [
+     0.1246,
+     0.4794,
+     0.274,
+     0.1219
+    ]
+   },
+   "INC_W32": {
+    "kind": "binary",
+    "n_answered": 6233,
+    "weighted_shares": [
+     0.376,
+     0.624
+    ]
+   },
+   "INCFUTURE_W32": {
+    "kind": "binary",
+    "n_answered": 3080,
+    "weighted_shares": [
+     0.443,
+     0.557
+    ]
+   },
+   "COMMIMPA_W32": {
+    "kind": "multi",
+    "n_answered": 6231,
+    "weighted_shares": [
+     0.2553,
+     0.395,
+     0.2482,
+     0.1015
+    ]
+   },
+   "COMMIMPB_W32": {
+    "kind": "multi",
+    "n_answered": 6231,
+    "weighted_shares": [
+     0.6065,
+     0.2322,
+     0.0892,
+     0.0721
+    ]
+   },
+   "COMMIMPC_W32": {
+    "kind": "multi",
+    "n_answered": 6223,
+    "weighted_shares": [
+     0.2249,
+     0.3736,
+     0.267,
+     0.1345
+    ]
+   },
+   "COMMIMPD_W32": {
+    "kind": "multi",
+    "n_answered": 6229,
+    "weighted_shares": [
+     0.0791,
+     0.3444,
+     0.3892,
+     0.1874
+    ]
+   },
+   "COMMIMPF_W32": {
+    "kind": "multi",
+    "n_answered": 6237,
+    "weighted_shares": [
+     0.3804,
+     0.369,
+     0.1838,
+     0.0668
+    ]
+   },
+   "COMMIMPH_W32": {
+    "kind": "multi",
+    "n_answered": 6237,
+    "weighted_shares": [
+     0.1112,
+     0.2598,
+     0.3525,
+     0.2765
+    ]
+   },
+   "SUCCESSIMPA_W32": {
+    "kind": "multi",
+    "n_answered": 6235,
+    "weighted_shares": [
+     0.3102,
+     0.603,
+     0.0869
+    ]
+   },
+   "FEDSHAREA_W32": {
+    "kind": "multi",
+    "n_answered": 6092,
+    "weighted_shares": [
+     0.3271,
+     0.3967,
+     0.2762
+    ]
+   },
+   "FEDSHAREB_W32": {
+    "kind": "multi",
+    "n_answered": 6073,
+    "weighted_shares": [
+     0.2877,
+     0.3035,
+     0.4087
+    ]
+   },
+   "FEDSHAREC_W32": {
+    "kind": "multi",
+    "n_answered": 6079,
+    "weighted_shares": [
+     0.1075,
+     0.6481,
+     0.2444
+    ]
+   },
+   "LOCALPROBA_W32": {
+    "kind": "multi",
+    "n_answered": 6195,
+    "weighted_shares": [
+     0.315,
+     0.4518,
+     0.2332
+    ]
+   },
+   "LOCALPROBB_W32": {
+    "kind": "multi",
+    "n_answered": 6174,
+    "weighted_shares": [
+     0.4239,
+     0.4603,
+     0.1158
+    ]
+   },
+   "LOCALPROBC_W32": {
+    "kind": "multi",
+    "n_answered": 6220,
+    "weighted_shares": [
+     0.0793,
+     0.2228,
+     0.6979
+    ]
+   },
+   "LOCALPROBD_W32": {
+    "kind": "multi",
+    "n_answered": 6211,
+    "weighted_shares": [
+     0.1585,
+     0.3337,
+     0.5078
+    ]
+   },
+   "LOCALPROBE_W32": {
+    "kind": "multi",
+    "n_answered": 6211,
+    "weighted_shares": [
+     0.1456,
+     0.3038,
+     0.5506
+    ]
+   },
+   "LOCALPROBF_W32": {
+    "kind": "multi",
+    "n_answered": 6200,
+    "weighted_shares": [
+     0.2921,
+     0.3463,
+     0.3616
+    ]
+   },
+   "LOCALPROBG_W32": {
+    "kind": "multi",
+    "n_answered": 6179,
+    "weighted_shares": [
+     0.1627,
+     0.5077,
+     0.3296
+    ]
+   },
+   "LOCALPROBH_W32": {
+    "kind": "multi",
+    "n_answered": 6198,
+    "weighted_shares": [
+     0.3978,
+     0.411,
+     0.1911
+    ]
+   },
+   "LOCALPROBI_W32": {
+    "kind": "multi",
+    "n_answered": 6200,
+    "weighted_shares": [
+     0.2962,
+     0.5314,
+     0.1724
+    ]
+   },
+   "LOCALPROBJ_W32": {
+    "kind": "multi",
+    "n_answered": 6205,
+    "weighted_shares": [
+     0.2249,
+     0.5895,
+     0.1856
+    ]
+   },
+   "LOCALPROBK_W32": {
+    "kind": "multi",
+    "n_answered": 6170,
+    "weighted_shares": [
+     0.2191,
+     0.3606,
+     0.4203
+    ]
+   },
+   "LOCALPROBL_F1_W32": {
+    "kind": "multi",
+    "n_answered": 3085,
+    "weighted_shares": [
+     0.3101,
+     0.4774,
+     0.2125
+    ]
+   },
+   "LOCALPROBM_F2_W32": {
+    "kind": "multi",
+    "n_answered": 3137,
+    "weighted_shares": [
+     0.2615,
+     0.431,
+     0.3075
+    ]
+   },
+   "JOBSFUTURE_W32": {
+    "kind": "multi",
+    "n_answered": 6220,
+    "weighted_shares": [
+     0.3396,
+     0.2062,
+     0.4542
+    ]
+   },
+   "HARASS1A_W32": {
+    "kind": "multi",
+    "n_answered": 6123,
+    "weighted_shares": [
+     0.318,
+     0.4587,
+     0.2233
+    ]
+   },
+   "HARASS1B_W32": {
+    "kind": "multi",
+    "n_answered": 6114,
+    "weighted_shares": [
+     0.3443,
+     0.3949,
+     0.2608
+    ]
+   },
+   "HARASS1C_W32": {
+    "kind": "multi",
+    "n_answered": 6140,
+    "weighted_shares": [
+     0.5038,
+     0.3578,
+     0.1384
+    ]
+   },
+   "HARASS1D_W32": {
+    "kind": "multi",
+    "n_answered": 6136,
+    "weighted_shares": [
+     0.4667,
+     0.3493,
+     0.184
+    ]
+   },
+   "HARASS2F1_W32": {
+    "kind": "multi",
+    "n_answered": 3072,
+    "weighted_shares": [
+     0.2854,
+     0.2029,
+     0.5118
+    ]
+   },
+   "HARASS3F2_W32": {
+    "kind": "multi",
+    "n_answered": 3107,
+    "weighted_shares": [
+     0.1209,
+     0.5174,
+     0.3617
+    ]
+   },
+   "HARASS4_W32": {
+    "kind": "binary",
+    "n_answered": 6215,
+    "weighted_shares": [
+     0.4396,
+     0.5604
+    ]
+   },
+   "HARASS5_W32": {
+    "kind": "multi",
+    "n_answered": 2895,
+    "weighted_shares": [
+     0.1541,
+     0.3274,
+     0.5185
+    ]
+   },
+   "GROWUPNEAR_W32": {
+    "kind": "binary",
+    "n_answered": 6236,
+    "weighted_shares": [
+     0.4193,
+     0.5807
+    ]
+   },
+   "LIFELOC_W32": {
+    "kind": "binary",
+    "n_answered": 2421,
+    "weighted_shares": [
+     0.5161,
+     0.4839
+    ]
+   },
+   "VALUEURBAN_W32": {
+    "kind": "multi",
+    "n_answered": 6170,
+    "weighted_shares": [
+     0.1312,
+     0.3873,
+     0.3389,
+     0.1426
+    ]
+   },
+   "VALUESUBURB_W32": {
+    "kind": "multi",
+    "n_answered": 6172,
+    "weighted_shares": [
+     0.1284,
+     0.4853,
+     0.2887,
+     0.0976
+    ]
+   },
+   "VALUERURAL_W32": {
+    "kind": "multi",
+    "n_answered": 6179,
+    "weighted_shares": [
+     0.1963,
+     0.402,
+     0.2821,
+     0.1196
+    ]
+   },
+   "NEIGHKEYS_W32": {
+    "kind": "binary",
+    "n_answered": 5706,
+    "weighted_shares": [
+     0.6635,
+     0.3365
+    ]
+   },
+   "NEIGHKIDS_W32": {
+    "kind": "multi",
+    "n_answered": 5702,
+    "weighted_shares": [
+     0.3686,
+     0.1569,
+     0.4745
+    ]
+   },
+   "NEIGHSAMEA_W32": {
+    "kind": "multi",
+    "n_answered": 6210,
+    "weighted_shares": [
+     0.1424,
+     0.4119,
+     0.1655,
+     0.2072,
+     0.0729
+    ]
+   },
+   "NEIGHSAMEB_W32": {
+    "kind": "multi",
+    "n_answered": 6150,
+    "weighted_shares": [
+     0.0688,
+     0.4336,
+     0.1921,
+     0.2388,
+     0.0667
+    ]
+   },
+   "IMMCOMM_W32": {
+    "kind": "multi",
+    "n_answered": 6161,
+    "weighted_shares": [
+     0.2671,
+     0.3457,
+     0.2528,
+     0.1344
+    ]
+   },
+   "IMMIMPACT_W32": {
+    "kind": "multi",
+    "n_answered": 5419,
+    "weighted_shares": [
+     0.4226,
+     0.083,
+     0.4944
+    ]
+   },
+   "GROWUPUSR_W32": {
+    "kind": "multi",
+    "n_answered": 6203,
+    "weighted_shares": [
+     0.2542,
+     0.4107,
+     0.335
+    ]
+   },
+   "COMTYPE2_W32": {
+    "kind": "multi",
+    "n_answered": 6204,
+    "weighted_shares": [
+     0.2553,
+     0.4363,
+     0.3084
+    ]
+   },
+   "CITYSIZE_W32": {
+    "kind": "multi",
+    "n_answered": 1235,
+    "weighted_shares": [
+     0.4249,
+     0.3536,
+     0.2214
+    ]
+   },
+   "SUBURBNEAR_W32": {
+    "kind": "multi",
+    "n_answered": 2870,
+    "weighted_shares": [
+     0.4045,
+     0.4608,
+     0.1347
+    ]
+   },
+   "PROBURBAN_W32": {
+    "kind": "multi",
+    "n_answered": 4926,
+    "weighted_shares": [
+     0.1368,
+     0.5168,
+     0.2847,
+     0.0617
+    ]
+   },
+   "PROBSUBURB_W32": {
+    "kind": "multi",
+    "n_answered": 3286,
+    "weighted_shares": [
+     0.1484,
+     0.5168,
+     0.2679,
+     0.0669
+    ]
+   },
+   "PROBRURAL_W32": {
+    "kind": "multi",
+    "n_answered": 4088,
+    "weighted_shares": [
+     0.1458,
+     0.4478,
+     0.3298,
+     0.0766
+    ]
+   },
+   "WANTMOVE_W32": {
+    "kind": "multi",
+    "n_answered": 6215,
+    "weighted_shares": [
+     0.3215,
+     0.3694,
+     0.3091
+    ]
+   },
+   "WILLMOVE_W32": {
+    "kind": "multi",
+    "n_answered": 6222,
+    "weighted_shares": [
+     0.2547,
+     0.3017,
+     0.2649,
+     0.1787
+    ]
+   },
+   "ETHNCMAJ_W32": {
+    "kind": "multi",
+    "n_answered": 6197,
+    "weighted_shares": [
+     0.2401,
+     0.1677,
+     0.5922
+    ]
+   },
+   "IMMCULT2_W32": {
+    "kind": "binary",
+    "n_answered": 6122,
+    "weighted_shares": [
+     0.4607,
+     0.5393
+    ]
+   },
+   "MARRFAM2_W32": {
+    "kind": "binary",
+    "n_answered": 6119,
+    "weighted_shares": [
+     0.4108,
+     0.5892
+    ]
+   },
+   "ECONFAIR2_W32": {
+    "kind": "binary",
+    "n_answered": 6149,
+    "weighted_shares": [
+     0.7475,
+     0.2525
+    ]
+   },
+   "WOMENOPPS_W32": {
+    "kind": "binary",
+    "n_answered": 6167,
+    "weighted_shares": [
+     0.433,
+     0.567
+    ]
+   },
+   "GOVT_ROLE_W32": {
+    "kind": "binary",
+    "n_answered": 6137,
+    "weighted_shares": [
+     0.5646,
+     0.4354
+    ]
+   },
+   "WHADVANT_W32": {
+    "kind": "multi",
+    "n_answered": 6180,
+    "weighted_shares": [
+     0.3,
+     0.2859,
+     0.2508,
+     0.1633
+    ]
+   },
+   "GAYMARR2_W32": {
+    "kind": "multi",
+    "n_answered": 6123,
+    "weighted_shares": [
+     0.3202,
+     0.251,
+     0.1853,
+     0.2434
+    ]
+   },
+   "ABORTION_W32": {
+    "kind": "binary",
+    "n_answered": 6102,
+    "weighted_shares": [
+     0.5661,
+     0.4339
+    ]
+   },
+   "ABORTIONRESTR_W32": {
+    "kind": "binary",
+    "n_answered": 3412,
+    "weighted_shares": [
+     0.5751,
+     0.4249
+    ]
+   },
+   "ABORTIONALLOW_W32": {
+    "kind": "binary",
+    "n_answered": 2637,
+    "weighted_shares": [
+     0.6624,
+     0.3376
+    ]
+   },
+   "MISINFG_W32": {
+    "kind": "binary",
+    "n_answered": 2318,
+    "weighted_shares": [
+     0.3866,
+     0.6134
+    ]
+   },
+   "MISINFT_W32": {
+    "kind": "binary",
+    "n_answered": 2321,
+    "weighted_shares": [
+     0.5616,
+     0.4384
+    ]
+   }
+  },
+  "W34": {
+   "SCI2A_W34": {
+    "kind": "binary",
+    "n_answered": 2523,
+    "weighted_shares": [
+     0.7089,
+     0.2911
+    ]
+   },
+   "SCI2C_W34": {
+    "kind": "binary",
+    "n_answered": 2520,
+    "weighted_shares": [
+     0.7638,
+     0.2362
+    ]
+   },
+   "SCI3A_W34": {
+    "kind": "binary",
+    "n_answered": 2513,
+    "weighted_shares": [
+     0.778,
+     0.222
+    ]
+   },
+   "SCI3B_W34": {
+    "kind": "binary",
+    "n_answered": 2507,
+    "weighted_shares": [
+     0.8072,
+     0.1928
+    ]
+   },
+   "SCI3C_W34": {
+    "kind": "binary",
+    "n_answered": 1269,
+    "weighted_shares": [
+     0.808,
+     0.192
+    ]
+   },
+   "SCI4_W34": {
+    "kind": "binary",
+    "n_answered": 2507,
+    "weighted_shares": [
+     0.5743,
+     0.4257
+    ]
+   },
+   "EAT3E_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.7571,
+     0.2429
+    ]
+   },
+   "EAT3F_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.6194,
+     0.3806
+    ]
+   },
+   "EAT3G_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.6667,
+     0.3333
+    ]
+   },
+   "EAT3H_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.7216,
+     0.2784
+    ]
+   },
+   "EAT3I_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.5608,
+     0.4392
+    ]
+   },
+   "EAT3J_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.8843,
+     0.1157
+    ]
+   },
+   "EAT3K_W34": {
+    "kind": "binary",
+    "n_answered": 2537,
+    "weighted_shares": [
+     0.7622,
+     0.2378
+    ]
+   },
+   "FUD22_W34": {
+    "kind": "multi",
+    "n_answered": 2525,
+    "weighted_shares": [
+     0.0662,
+     0.3218,
+     0.4308,
+     0.1811
+    ]
+   },
+   "EAT5C_W34": {
+    "kind": "multi",
+    "n_answered": 2526,
+    "weighted_shares": [
+     0.207,
+     0.4848,
+     0.2506,
+     0.0576
+    ]
+   },
+   "EAT6_W34": {
+    "kind": "binary",
+    "n_answered": 2499,
+    "weighted_shares": [
+     0.5145,
+     0.4855
+    ]
+   },
+   "FUD32_W34": {
+    "kind": "multi",
+    "n_answered": 2530,
+    "weighted_shares": [
+     0.2885,
+     0.5816,
+     0.13
+    ]
+   },
+   "FUD35_W34": {
+    "kind": "multi",
+    "n_answered": 2530,
+    "weighted_shares": [
+     0.2185,
+     0.3938,
+     0.2843,
+     0.1033
+    ]
+   },
+   "FUD37A_W34": {
+    "kind": "multi",
+    "n_answered": 2515,
+    "weighted_shares": [
+     0.2526,
+     0.3824,
+     0.3039,
+     0.0611
+    ]
+   },
+   "FUD37B_W34": {
+    "kind": "multi",
+    "n_answered": 2505,
+    "weighted_shares": [
+     0.242,
+     0.3572,
+     0.3286,
+     0.0722
+    ]
+   },
+   "FUD37C_W34": {
+    "kind": "multi",
+    "n_answered": 2508,
+    "weighted_shares": [
+     0.2179,
+     0.3562,
+     0.3651,
+     0.0608
+    ]
+   },
+   "MED1_W34": {
+    "kind": "binary",
+    "n_answered": 2503,
+    "weighted_shares": [
+     0.4872,
+     0.5128
+    ]
+   },
+   "MED2A_W34": {
+    "kind": "multi",
+    "n_answered": 2525,
+    "weighted_shares": [
+     0.4576,
+     0.4229,
+     0.1195
+    ]
+   },
+   "MED2C_W34": {
+    "kind": "multi",
+    "n_answered": 2524,
+    "weighted_shares": [
+     0.4458,
+     0.4629,
+     0.0913
+    ]
+   },
+   "MED2E_W34": {
+    "kind": "multi",
+    "n_answered": 2517,
+    "weighted_shares": [
+     0.4271,
+     0.4835,
+     0.0894
+    ]
+   },
+   "MED2G_W34": {
+    "kind": "multi",
+    "n_answered": 2519,
+    "weighted_shares": [
+     0.4934,
+     0.4011,
+     0.1055
+    ]
+   },
+   "MED3_W34": {
+    "kind": "multi",
+    "n_answered": 2528,
+    "weighted_shares": [
+     0.1191,
+     0.5597,
+     0.3213
+    ]
+   },
+   "MED4B_W34": {
+    "kind": "binary",
+    "n_answered": 2511,
+    "weighted_shares": [
+     0.7272,
+     0.2728
+    ]
+   },
+   "MED4C_W34": {
+    "kind": "binary",
+    "n_answered": 2504,
+    "weighted_shares": [
+     0.6079,
+     0.3921
+    ]
+   },
+   "MED5_W34": {
+    "kind": "multi",
+    "n_answered": 2504,
+    "weighted_shares": [
+     0.0737,
+     0.2936,
+     0.4572,
+     0.1755
+    ]
+   },
+   "MED6B_W34": {
+    "kind": "multi",
+    "n_answered": 2505,
+    "weighted_shares": [
+     0.1618,
+     0.4899,
+     0.2718,
+     0.0765
+    ]
+   },
+   "MED6E_W34": {
+    "kind": "multi",
+    "n_answered": 2512,
+    "weighted_shares": [
+     0.1866,
+     0.4301,
+     0.3014,
+     0.0819
+    ]
+   },
+   "MED7_W34": {
+    "kind": "binary",
+    "n_answered": 2495,
+    "weighted_shares": [
+     0.3392,
+     0.6608
+    ]
+   },
+   "BIOTECHA_W34": {
+    "kind": "binary",
+    "n_answered": 2500,
+    "weighted_shares": [
+     0.4414,
+     0.5586
+    ]
+   },
+   "BIOTECHB_W34": {
+    "kind": "binary",
+    "n_answered": 2510,
+    "weighted_shares": [
+     0.3236,
+     0.6764
+    ]
+   },
+   "BIOTECHD_W34": {
+    "kind": "binary",
+    "n_answered": 2499,
+    "weighted_shares": [
+     0.5789,
+     0.4211
+    ]
+   },
+   "BIOTECHE_W34": {
+    "kind": "binary",
+    "n_answered": 2509,
+    "weighted_shares": [
+     0.215,
+     0.785
+    ]
+   },
+   "EVOONE_W34": {
+    "kind": "binary",
+    "n_answered": 1234,
+    "weighted_shares": [
+     0.6926,
+     0.3074
+    ]
+   },
+   "EVOPERS3_W34": {
+    "kind": "multi",
+    "n_answered": 1261,
+    "weighted_shares": [
+     0.3344,
+     0.4851,
+     0.1805
+    ]
+   },
+   "EVOBIOA_W34": {
+    "kind": "multi",
+    "n_answered": 2523,
+    "weighted_shares": [
+     0.6541,
+     0.1581,
+     0.1877
+    ]
+   },
+   "BIO15_W34": {
+    "kind": "binary",
+    "n_answered": 2525,
+    "weighted_shares": [
+     0.6421,
+     0.3579
+    ]
+   },
+   "G1_W34": {
+    "kind": "multi",
+    "n_answered": 2526,
+    "weighted_shares": [
+     0.2594,
+     0.3998,
+     0.3408
+    ]
+   },
+   "G2_W34": {
+    "kind": "multi",
+    "n_answered": 2526,
+    "weighted_shares": [
+     0.1444,
+     0.6561,
+     0.1994
+    ]
+   }
+  },
+  "W36": {
+   "ESSENPOLF1B_W36": {
+    "kind": "multi",
+    "n_answered": 1102,
+    "weighted_shares": [
+     0.6648,
+     0.273,
+     0.0622
+    ]
+   },
+   "ESSENPOLF1H_W36": {
+    "kind": "multi",
+    "n_answered": 1101,
+    "weighted_shares": [
+     0.6853,
+     0.2616,
+     0.0532
+    ]
+   },
+   "ESSENPOLF1I_W36": {
+    "kind": "multi",
+    "n_answered": 1194,
+    "weighted_shares": [
+     0.6525,
+     0.2874,
+     0.0601
+    ]
+   },
+   "WHYNOTPOLF1A_W36": {
+    "kind": "multi",
+    "n_answered": 1103,
+    "weighted_shares": [
+     0.4476,
+     0.3126,
+     0.2398
+    ]
+   },
+   "WHYNOTPOLF1B_W36": {
+    "kind": "multi",
+    "n_answered": 1193,
+    "weighted_shares": [
+     0.4884,
+     0.3219,
+     0.1897
+    ]
+   },
+   "WHYNOTPOLF1C_W36": {
+    "kind": "multi",
+    "n_answered": 2294,
+    "weighted_shares": [
+     0.3645,
+     0.445,
+     0.1904
+    ]
+   },
+   "WHYNOTPOLF1D_W36": {
+    "kind": "multi",
+    "n_answered": 1102,
+    "weighted_shares": [
+     0.0786,
+     0.2861,
+     0.6353
+    ]
+   },
+   "WHYNOTPOLF1E_W36": {
+    "kind": "multi",
+    "n_answered": 1100,
+    "weighted_shares": [
+     0.2027,
+     0.4468,
+     0.3505
+    ]
+   },
+   "WHYNOTPOLF1F_W36": {
+    "kind": "multi",
+    "n_answered": 1184,
+    "weighted_shares": [
+     0.5268,
+     0.3015,
+     0.1717
+    ]
+   },
+   "WHYNOTPOLF1G_W36": {
+    "kind": "multi",
+    "n_answered": 1098,
+    "weighted_shares": [
+     0.3723,
+     0.3121,
+     0.3156
+    ]
+   },
+   "WHYNOTPOLF1H_W36": {
+    "kind": "multi",
+    "n_answered": 1191,
+    "weighted_shares": [
+     0.6118,
+     0.2488,
+     0.1393
+    ]
+   },
+   "WHYNOTPOLF1I_W36": {
+    "kind": "multi",
+    "n_answered": 2290,
+    "weighted_shares": [
+     0.2721,
+     0.4376,
+     0.2903
+    ]
+   },
+   "WHYNOTPOLF1J_W36": {
+    "kind": "multi",
+    "n_answered": 1099,
+    "weighted_shares": [
+     0.4239,
+     0.3693,
+     0.2068
+    ]
+   },
+   "WHYNOTPOLF1K_W36": {
+    "kind": "multi",
+    "n_answered": 1192,
+    "weighted_shares": [
+     0.1158,
+     0.3085,
+     0.5757
+    ]
+   },
+   "WHYNOTPOLF1L_W36": {
+    "kind": "multi",
+    "n_answered": 1192,
+    "weighted_shares": [
+     0.3766,
+     0.3975,
+     0.2259
+    ]
+   },
+   "WHYNOTBIZF2B_W36": {
+    "kind": "multi",
+    "n_answered": 1150,
+    "weighted_shares": [
+     0.5375,
+     0.3126,
+     0.1499
+    ]
+   },
+   "WHYNOTBIZF2D_W36": {
+    "kind": "multi",
+    "n_answered": 1125,
+    "weighted_shares": [
+     0.099,
+     0.2309,
+     0.6701
+    ]
+   },
+   "WHYNOTBIZF2F_W36": {
+    "kind": "multi",
+    "n_answered": 1129,
+    "weighted_shares": [
+     0.0905,
+     0.1879,
+     0.7215
+    ]
+   },
+   "WHYNOTBIZF2H_W36": {
+    "kind": "multi",
+    "n_answered": 1152,
+    "weighted_shares": [
+     0.6066,
+     0.2421,
+     0.1513
+    ]
+   },
+   "WHYNOTBIZF2I_W36": {
+    "kind": "multi",
+    "n_answered": 2280,
+    "weighted_shares": [
+     0.174,
+     0.3935,
+     0.4325
+    ]
+   },
+   "WHYNOTBIZF2J_W36": {
+    "kind": "multi",
+    "n_answered": 1151,
+    "weighted_shares": [
+     0.4344,
+     0.3487,
+     0.2169
+    ]
+   },
+   "WHYNOTBIZF2K_W36": {
+    "kind": "multi",
+    "n_answered": 1126,
+    "weighted_shares": [
+     0.1388,
+     0.333,
+     0.5282
+    ]
+   },
+   "WHYNOTBIZF2L_W36": {
+    "kind": "multi",
+    "n_answered": 1127,
+    "weighted_shares": [
+     0.2722,
+     0.319,
+     0.4088
+    ]
+   },
+   "WHYNOTBIZF2M_W36": {
+    "kind": "multi",
+    "n_answered": 1150,
+    "weighted_shares": [
+     0.2408,
+     0.4103,
+     0.3489
+    ]
+   },
+   "WHYNOTBIZF2N_W36": {
+    "kind": "multi",
+    "n_answered": 1150,
+    "weighted_shares": [
+     0.2426,
+     0.3964,
+     0.3609
+    ]
+   },
+   "WHYNOTBIZF2O_W36": {
+    "kind": "multi",
+    "n_answered": 1152,
+    "weighted_shares": [
+     0.4203,
+     0.385,
+     0.1946
+    ]
+   },
+   "HIGHEDWRNGB_W36": {
+    "kind": "multi",
+    "n_answered": 2824,
+    "weighted_shares": [
+     0.5023,
+     0.2625,
+     0.2352
+    ]
+   },
+   "HIGHEDWRNGC_W36": {
+    "kind": "multi",
+    "n_answered": 2818,
+    "weighted_shares": [
+     0.5424,
+     0.2742,
+     0.1834
+    ]
+   },
+   "HIGHEDWRNGD_W36": {
+    "kind": "multi",
+    "n_answered": 2819,
+    "weighted_shares": [
+     0.6541,
+     0.2652,
+     0.0806
+    ]
+   },
+   "BETTERPOL1F1C_W36": {
+    "kind": "multi",
+    "n_answered": 1191,
+    "weighted_shares": [
+     0.0812,
+     0.418,
+     0.5008
+    ]
+   },
+   "BETTERPOL1F1D_W36": {
+    "kind": "multi",
+    "n_answered": 1095,
+    "weighted_shares": [
+     0.1709,
+     0.1718,
+     0.6573
+    ]
+   },
+   "BETTERPOL1F1E_W36": {
+    "kind": "multi",
+    "n_answered": 1187,
+    "weighted_shares": [
+     0.371,
+     0.0876,
+     0.5414
+    ]
+   },
+   "BETTERPOL1F1F_W36": {
+    "kind": "multi",
+    "n_answered": 2289,
+    "weighted_shares": [
+     0.1145,
+     0.2976,
+     0.5878
+    ]
+   },
+   "BETTERPOL1F1G_W36": {
+    "kind": "multi",
+    "n_answered": 2283,
+    "weighted_shares": [
+     0.2031,
+     0.2067,
+     0.5902
+    ]
+   },
+   "BETTERPOL1F1H_W36": {
+    "kind": "multi",
+    "n_answered": 1100,
+    "weighted_shares": [
+     0.0939,
+     0.3458,
+     0.5603
+    ]
+   },
+   "BETTERPOL2F1A_W36": {
+    "kind": "multi",
+    "n_answered": 1098,
+    "weighted_shares": [
+     0.1338,
+     0.1731,
+     0.6931
+    ]
+   },
+   "BETTERPOL2F1C_W36": {
+    "kind": "multi",
+    "n_answered": 1186,
+    "weighted_shares": [
+     0.1297,
+     0.2559,
+     0.6144
+    ]
+   },
+   "BETTERPOL2F1D_W36": {
+    "kind": "multi",
+    "n_answered": 1188,
+    "weighted_shares": [
+     0.3498,
+     0.0575,
+     0.5927
+    ]
+   },
+   "BETTERPOL2F1E_W36": {
+    "kind": "multi",
+    "n_answered": 1185,
+    "weighted_shares": [
+     0.0809,
+     0.1711,
+     0.748
+    ]
+   },
+   "BETTERPOL2F1F_W36": {
+    "kind": "multi",
+    "n_answered": 1097,
+    "weighted_shares": [
+     0.226,
+     0.204,
+     0.57
+    ]
+   },
+   "BETTERBIZ1F2C_W36": {
+    "kind": "multi",
+    "n_answered": 1149,
+    "weighted_shares": [
+     0.115,
+     0.4204,
+     0.4646
+    ]
+   },
+   "BETTERBIZ1F2D_W36": {
+    "kind": "multi",
+    "n_answered": 1129,
+    "weighted_shares": [
+     0.2169,
+     0.1413,
+     0.6418
+    ]
+   },
+   "BETTERBIZ1F2E_W36": {
+    "kind": "multi",
+    "n_answered": 1145,
+    "weighted_shares": [
+     0.4202,
+     0.0835,
+     0.4964
+    ]
+   },
+   "BETTERBIZ1F2G_W36": {
+    "kind": "multi",
+    "n_answered": 1126,
+    "weighted_shares": [
+     0.054,
+     0.2826,
+     0.6634
+    ]
+   },
+   "BETTERBIZ1F2H_W36": {
+    "kind": "multi",
+    "n_answered": 1140,
+    "weighted_shares": [
+     0.2898,
+     0.0874,
+     0.6228
+    ]
+   },
+   "BETTERBIZ1F2J_W36": {
+    "kind": "multi",
+    "n_answered": 1149,
+    "weighted_shares": [
+     0.0936,
+     0.3368,
+     0.5696
+    ]
+   },
+   "BETTERBIZ1F2L_W36": {
+    "kind": "multi",
+    "n_answered": 2269,
+    "weighted_shares": [
+     0.1039,
+     0.3229,
+     0.5732
+    ]
+   },
+   "BETTERBIZ2F2A_W36": {
+    "kind": "multi",
+    "n_answered": 1127,
+    "weighted_shares": [
+     0.1943,
+     0.0997,
+     0.706
+    ]
+   },
+   "BETTERBIZ2F2C_W36": {
+    "kind": "multi",
+    "n_answered": 1147,
+    "weighted_shares": [
+     0.1427,
+     0.1333,
+     0.724
+    ]
+   },
+   "BETTERBIZ2F2E_W36": {
+    "kind": "multi",
+    "n_answered": 1148,
+    "weighted_shares": [
+     0.0836,
+     0.1932,
+     0.7232
+    ]
+   },
+   "TRAITPOLWF1A_W36": {
+    "kind": "multi",
+    "n_answered": 2286,
+    "weighted_shares": [
+     0.6352,
+     0.1189,
+     0.2459
+    ]
+   },
+   "TRAITPOLWF1B_W36": {
+    "kind": "multi",
+    "n_answered": 1098,
+    "weighted_shares": [
+     0.5789,
+     0.1733,
+     0.2478
+    ]
+   },
+   "TRAITPOLWF1C_W36": {
+    "kind": "multi",
+    "n_answered": 1100,
+    "weighted_shares": [
+     0.5253,
+     0.2331,
+     0.2416
+    ]
+   },
+   "TRAITPOLWF1D_W36": {
+    "kind": "multi",
+    "n_answered": 1098,
+    "weighted_shares": [
+     0.691,
+     0.0844,
+     0.2246
+    ]
+   },
+   "TRAITPOLWF1E_W36": {
+    "kind": "multi",
+    "n_answered": 1182,
+    "weighted_shares": [
+     0.5135,
+     0.2339,
+     0.2526
+    ]
+   },
+   "TRAITPOLWF1F_W36": {
+    "kind": "multi",
+    "n_answered": 1185,
+    "weighted_shares": [
+     0.1766,
+     0.527,
+     0.2963
+    ]
+   },
+   "TRAITPOLWF1G_W36": {
+    "kind": "multi",
+    "n_answered": 1189,
+    "weighted_shares": [
+     0.6067,
+     0.0587,
+     0.3346
+    ]
+   },
+   "TRAITPOLMF1A_W36": {
+    "kind": "multi",
+    "n_answered": 2280,
+    "weighted_shares": [
+     0.7288,
+     0.0539,
+     0.2173
+    ]
+   },
+   "TRAITPOLMF1B_W36": {
+    "kind": "multi",
+    "n_answered": 1096,
+    "weighted_shares": [
+     0.4687,
+     0.1448,
+     0.3865
+    ]
+   },
+   "TRAITPOLMF1C_W36": {
+    "kind": "multi",
+    "n_answered": 1094,
+    "weighted_shares": [
+     0.7023,
+     0.0647,
+     0.233
+    ]
+   },
+   "TRAITPOLMF1F_W36": {
+    "kind": "multi",
+    "n_answered": 1185,
+    "weighted_shares": [
+     0.2375,
+     0.3881,
+     0.3744
+    ]
+   },
+   "POLCHF1_W36": {
+    "kind": "multi",
+    "n_answered": 2189,
+    "weighted_shares": [
+     0.5276,
+     0.273,
+     0.1994
+    ]
+   },
+   "TRAITBIZWF2E_W36": {
+    "kind": "multi",
+    "n_answered": 1146,
+    "weighted_shares": [
+     0.5352,
+     0.2434,
+     0.2214
+    ]
+   },
+   "TRAITBIZWF2F_W36": {
+    "kind": "multi",
+    "n_answered": 1147,
+    "weighted_shares": [
+     0.1029,
+     0.656,
+     0.2411
+    ]
+   },
+   "TRAITBIZWF2G_W36": {
+    "kind": "multi",
+    "n_answered": 1145,
+    "weighted_shares": [
+     0.702,
+     0.0832,
+     0.2148
+    ]
+   },
+   "TRAITBIZMF2B_W36": {
+    "kind": "multi",
+    "n_answered": 1116,
+    "weighted_shares": [
+     0.298,
+     0.2266,
+     0.4754
+    ]
+   },
+   "TRAITBIZMF2F_W36": {
+    "kind": "multi",
+    "n_answered": 1147,
+    "weighted_shares": [
+     0.0823,
+     0.5876,
+     0.3301
+    ]
+   },
+   "MOREWMN1F2_W36": {
+    "kind": "multi",
+    "n_answered": 2276,
+    "weighted_shares": [
+     0.6162,
+     0.053,
+     0.3308
+    ]
+   },
+   "MOREWMN4F2_W36": {
+    "kind": "multi",
+    "n_answered": 2274,
+    "weighted_shares": [
+     0.3631,
+     0.0982,
+     0.5387
+    ]
+   }
+  },
+  "W41": {
+   "AVGFAM_W41": {
+    "kind": "multi",
+    "n_answered": 2514,
+    "weighted_shares": [
+     0.2043,
+     0.351,
+     0.4447
+    ]
+   },
+   "HAPPENa_W41": {
+    "kind": "binary",
+    "n_answered": 2319,
+    "weighted_shares": [
+     0.413,
+     0.587
+    ]
+   },
+   "HAPPENb_W41": {
+    "kind": "binary",
+    "n_answered": 2318,
+    "weighted_shares": [
+     0.3714,
+     0.6286
+    ]
+   },
+   "HAPPENd_W41": {
+    "kind": "binary",
+    "n_answered": 2296,
+    "weighted_shares": [
+     0.3429,
+     0.6571
+    ]
+   },
+   "HAPPENe_W41": {
+    "kind": "binary",
+    "n_answered": 2340,
+    "weighted_shares": [
+     0.7933,
+     0.2067
+    ]
+   },
+   "HAPPENg_W41": {
+    "kind": "binary",
+    "n_answered": 2309,
+    "weighted_shares": [
+     0.5431,
+     0.4569
+    ]
+   },
+   "HAPPENhF1_W41": {
+    "kind": "binary",
+    "n_answered": 1147,
+    "weighted_shares": [
+     0.3751,
+     0.6249
+    ]
+   },
+   "HAPPENiF2_W41": {
+    "kind": "binary",
+    "n_answered": 1168,
+    "weighted_shares": [
+     0.4566,
+     0.5434
+    ]
+   },
+   "HAPPEN2d_W41": {
+    "kind": "multi",
+    "n_answered": 2493,
+    "weighted_shares": [
+     0.1276,
+     0.4123,
+     0.3812,
+     0.0788
+    ]
+   },
+   "HAPPEN2f_W41": {
+    "kind": "multi",
+    "n_answered": 2502,
+    "weighted_shares": [
+     0.1269,
+     0.5322,
+     0.2818,
+     0.0591
+    ]
+   },
+   "HAPPEN2h_W41": {
+    "kind": "multi",
+    "n_answered": 2493,
+    "weighted_shares": [
+     0.0679,
+     0.3234,
+     0.519,
+     0.0897
+    ]
+   },
+   "ENVC_W41": {
+    "kind": "multi",
+    "n_answered": 2515,
+    "weighted_shares": [
+     0.1586,
+     0.5887,
+     0.2527
+    ]
+   },
+   "POPPROB_W41": {
+    "kind": "multi",
+    "n_answered": 2513,
+    "weighted_shares": [
+     0.4542,
+     0.3611,
+     0.1848
+    ]
+   },
+   "FTRWORRYf_W41": {
+    "kind": "multi",
+    "n_answered": 2515,
+    "weighted_shares": [
+     0.4153,
+     0.2796,
+     0.2059,
+     0.0992
+    ]
+   },
+   "ELDCARE_W41": {
+    "kind": "binary",
+    "n_answered": 2506,
+    "weighted_shares": [
+     0.2749,
+     0.7251
+    ]
+   },
+   "ELDFINANCEF1_W41": {
+    "kind": "multi",
+    "n_answered": 1238,
+    "weighted_shares": [
+     0.3558,
+     0.2815,
+     0.3627
+    ]
+   },
+   "ELDFINANCEF2_W41": {
+    "kind": "multi",
+    "n_answered": 1244,
+    "weighted_shares": [
+     0.1472,
+     0.5653,
+     0.2875
+    ]
+   },
+   "GOVPRIOe_W41": {
+    "kind": "multi",
+    "n_answered": 2509,
+    "weighted_shares": [
+     0.4373,
+     0.3656,
+     0.1425,
+     0.0547
+    ]
+   },
+   "GOVPRIOfF1_W41": {
+    "kind": "multi",
+    "n_answered": 1243,
+    "weighted_shares": [
+     0.2341,
+     0.3198,
+     0.2314,
+     0.2148
+    ]
+   },
+   "GOVPRIOgF1_W41": {
+    "kind": "multi",
+    "n_answered": 1244,
+    "weighted_shares": [
+     0.3767,
+     0.2893,
+     0.2364,
+     0.0977
+    ]
+   },
+   "GOVPRIOhF1_W41": {
+    "kind": "multi",
+    "n_answered": 1243,
+    "weighted_shares": [
+     0.2024,
+     0.2301,
+     0.1722,
+     0.3954
+    ]
+   },
+   "GOVPRIOjF1_W41": {
+    "kind": "multi",
+    "n_answered": 1249,
+    "weighted_shares": [
+     0.3915,
+     0.362,
+     0.1676,
+     0.0789
+    ]
+   },
+   "GOVPRIOkF2_W41": {
+    "kind": "multi",
+    "n_answered": 1266,
+    "weighted_shares": [
+     0.2299,
+     0.3978,
+     0.2044,
+     0.1679
+    ]
+   },
+   "GOVPRIOlF2_W41": {
+    "kind": "multi",
+    "n_answered": 1270,
+    "weighted_shares": [
+     0.1724,
+     0.3987,
+     0.3157,
+     0.1132
+    ]
+   },
+   "GOVPRIOnF2_W41": {
+    "kind": "multi",
+    "n_answered": 1267,
+    "weighted_shares": [
+     0.1454,
+     0.292,
+     0.1794,
+     0.3832
+    ]
+   },
+   "GOVPRIOoF2_W41": {
+    "kind": "multi",
+    "n_answered": 1271,
+    "weighted_shares": [
+     0.4836,
+     0.281,
+     0.1632,
+     0.0722
+    ]
+   },
+   "WRKTRN1F1_W41": {
+    "kind": "multi",
+    "n_answered": 1246,
+    "weighted_shares": [
+     0.1085,
+     0.1107,
+     0.3915,
+     0.3893
+    ]
+   },
+   "JOBSECURITY_W41": {
+    "kind": "multi",
+    "n_answered": 2502,
+    "weighted_shares": [
+     0.1386,
+     0.498,
+     0.3635
+    ]
+   },
+   "JOBBENEFITS_W41": {
+    "kind": "multi",
+    "n_answered": 2507,
+    "weighted_shares": [
+     0.2252,
+     0.4119,
+     0.3629
+    ]
+   },
+   "AUTOWKPLC_W41": {
+    "kind": "multi",
+    "n_answered": 2499,
+    "weighted_shares": [
+     0.2242,
+     0.4888,
+     0.287
+    ]
+   },
+   "ROBWRK2_W41": {
+    "kind": "multi",
+    "n_answered": 2068,
+    "weighted_shares": [
+     0.0664,
+     0.2441,
+     0.4033,
+     0.2863
+    ]
+   },
+   "AUTOLKLY_W41": {
+    "kind": "multi",
+    "n_answered": 1494,
+    "weighted_shares": [
+     0.115,
+     0.2545,
+     0.3845,
+     0.246
+    ]
+   },
+   "ROBIMPACTa_W41": {
+    "kind": "binary",
+    "n_answered": 2491,
+    "weighted_shares": [
+     0.7724,
+     0.2276
+    ]
+   },
+   "ROBIMPACTb_W41": {
+    "kind": "binary",
+    "n_answered": 2496,
+    "weighted_shares": [
+     0.3376,
+     0.6624
+    ]
+   },
+   "LEGALIMG_W41": {
+    "kind": "multi",
+    "n_answered": 2496,
+    "weighted_shares": [
+     0.2741,
+     0.5023,
+     0.2236
+    ]
+   },
+   "FUTRCLASSa_W41": {
+    "kind": "multi",
+    "n_answered": 2511,
+    "weighted_shares": [
+     0.3334,
+     0.2245,
+     0.442
+    ]
+   },
+   "FUTRCLASSb_W41": {
+    "kind": "multi",
+    "n_answered": 2508,
+    "weighted_shares": [
+     0.2767,
+     0.4609,
+     0.2624
+    ]
+   },
+   "FUTRCLASSc_W41": {
+    "kind": "multi",
+    "n_answered": 2510,
+    "weighted_shares": [
+     0.6261,
+     0.1799,
+     0.194
+    ]
+   },
+   "HARASS1F1a_W41": {
+    "kind": "multi",
+    "n_answered": 1242,
+    "weighted_shares": [
+     0.4644,
+     0.4114,
+     0.1242
+    ]
+   },
+   "HARASS1F1b_W41": {
+    "kind": "multi",
+    "n_answered": 1243,
+    "weighted_shares": [
+     0.5075,
+     0.3518,
+     0.1407
+    ]
+   },
+   "HARASS1F1c_W41": {
+    "kind": "multi",
+    "n_answered": 1244,
+    "weighted_shares": [
+     0.6405,
+     0.2993,
+     0.0602
+    ]
+   },
+   "HARASS1F1d_W41": {
+    "kind": "multi",
+    "n_answered": 1243,
+    "weighted_shares": [
+     0.6002,
+     0.3215,
+     0.0783
+    ]
+   },
+   "HARASS1NOWRKF2a_W41": {
+    "kind": "multi",
+    "n_answered": 1273,
+    "weighted_shares": [
+     0.4886,
+     0.4137,
+     0.0977
+    ]
+   },
+   "HARASS1NOWRKF2d_W41": {
+    "kind": "multi",
+    "n_answered": 1266,
+    "weighted_shares": [
+     0.6023,
+     0.3152,
+     0.0825
+    ]
+   },
+   "HARASS3F1_W41": {
+    "kind": "multi",
+    "n_answered": 1241,
+    "weighted_shares": [
+     0.1301,
+     0.5476,
+     0.3223
+    ]
+   },
+   "HARASS3NOWRKF2_W41": {
+    "kind": "multi",
+    "n_answered": 1266,
+    "weighted_shares": [
+     0.1254,
+     0.5498,
+     0.3247
+    ]
+   },
+   "HARASS4_W41": {
+    "kind": "binary",
+    "n_answered": 2511,
+    "weighted_shares": [
+     0.5185,
+     0.4815
+    ]
+   },
+   "HARASS5_W41": {
+    "kind": "multi",
+    "n_answered": 1344,
+    "weighted_shares": [
+     0.1391,
+     0.3629,
+     0.498
+    ]
+   },
+   "ETHNCMAJMOD_W41": {
+    "kind": "multi",
+    "n_answered": 2504,
+    "weighted_shares": [
+     0.168,
+     0.1828,
+     0.1524,
+     0.0773,
+     0.4195
+    ]
+   },
+   "SSMONEY_W41": {
+    "kind": "multi",
+    "n_answered": 1781,
+    "weighted_shares": [
+     0.1578,
+     0.4198,
+     0.4224
+    ]
+   },
+   "SSCUT_W41": {
+    "kind": "binary",
+    "n_answered": 2505,
+    "weighted_shares": [
+     0.2526,
+     0.7474
+    ]
+   },
+   "FUTR_ABR_W41": {
+    "kind": "multi",
+    "n_answered": 2489,
+    "weighted_shares": [
+     0.2198,
+     0.5601,
+     0.1666,
+     0.0535
+    ]
+   },
+   "FUTR_DIV_W41": {
+    "kind": "multi",
+    "n_answered": 2500,
+    "weighted_shares": [
+     0.2922,
+     0.1172,
+     0.5905
+    ]
+   },
+   "FUTR_M_W41": {
+    "kind": "multi",
+    "n_answered": 2506,
+    "weighted_shares": [
+     0.0715,
+     0.5302,
+     0.3983
+    ]
+   },
+   "FUTR_K_W41": {
+    "kind": "multi",
+    "n_answered": 2504,
+    "weighted_shares": [
+     0.0991,
+     0.4614,
+     0.4395
+    ]
+   },
+   "SOLVPROBb_W41": {
+    "kind": "multi",
+    "n_answered": 2488,
+    "weighted_shares": [
+     0.0923,
+     0.4212,
+     0.3267,
+     0.1599
+    ]
+   },
+   "SOLVPROBc_W41": {
+    "kind": "multi",
+    "n_answered": 2481,
+    "weighted_shares": [
+     0.1495,
+     0.4465,
+     0.2621,
+     0.1419
+    ]
+   },
+   "SOLVPROBdF1_W41": {
+    "kind": "multi",
+    "n_answered": 1237,
+    "weighted_shares": [
+     0.0723,
+     0.3698,
+     0.3617,
+     0.1962
+    ]
+   },
+   "SOLVPROBeF2_W41": {
+    "kind": "multi",
+    "n_answered": 1251,
+    "weighted_shares": [
+     0.1166,
+     0.5337,
+     0.2706,
+     0.0791
+    ]
+   },
+   "SOLVPROBf_W41": {
+    "kind": "multi",
+    "n_answered": 2492,
+    "weighted_shares": [
+     0.1097,
+     0.3183,
+     0.3119,
+     0.2601
+    ]
+   },
+   "SOLVPROBg_W41": {
+    "kind": "multi",
+    "n_answered": 2481,
+    "weighted_shares": [
+     0.2162,
+     0.513,
+     0.1897,
+     0.081
+    ]
+   },
+   "SOLVPROBh_W41": {
+    "kind": "multi",
+    "n_answered": 2489,
+    "weighted_shares": [
+     0.2408,
+     0.5103,
+     0.163,
+     0.0859
+    ]
+   }
+  },
+  "W42": {
+   "FUTURE_W42": {
+    "kind": "multi",
+    "n_answered": 2217,
+    "weighted_shares": [
+     0.8289,
+     0.0635,
+     0.1076
+    ]
+   },
+   "CONFb_W42": {
+    "kind": "multi",
+    "n_answered": 4455,
+    "weighted_shares": [
+     0.0907,
+     0.3841,
+     0.3387,
+     0.1865
+    ]
+   },
+   "CONFe_W42": {
+    "kind": "multi",
+    "n_answered": 4450,
+    "weighted_shares": [
+     0.1268,
+     0.4461,
+     0.3021,
+     0.1251
+    ]
+   },
+   "CONFg_W42": {
+    "kind": "multi",
+    "n_answered": 4454,
+    "weighted_shares": [
+     0.0606,
+     0.4047,
+     0.4291,
+     0.1056
+    ]
+   },
+   "POLICY1_W42": {
+    "kind": "binary",
+    "n_answered": 4411,
+    "weighted_shares": [
+     0.6068,
+     0.3932
+    ]
+   },
+   "POLICY2_W42": {
+    "kind": "binary",
+    "n_answered": 4404,
+    "weighted_shares": [
+     0.551,
+     0.449
+    ]
+   },
+   "RQ1_F1A_W42": {
+    "kind": "multi",
+    "n_answered": 2214,
+    "weighted_shares": [
+     0.6881,
+     0.066,
+     0.246
+    ]
+   },
+   "RQ2_F1A_W42": {
+    "kind": "multi",
+    "n_answered": 2219,
+    "weighted_shares": [
+     0.1616,
+     0.6689,
+     0.1695
+    ]
+   },
+   "RQ3_F1Aa_W42": {
+    "kind": "binary",
+    "n_answered": 1881,
+    "weighted_shares": [
+     0.3262,
+     0.6738
+    ]
+   },
+   "RQ3_F1Ab_W42": {
+    "kind": "binary",
+    "n_answered": 1870,
+    "weighted_shares": [
+     0.5056,
+     0.4944
+    ]
+   },
+   "RQ3_F1Ac_W42": {
+    "kind": "binary",
+    "n_answered": 1877,
+    "weighted_shares": [
+     0.2218,
+     0.7782
+    ]
+   },
+   "RQ3_F1Ad_W42": {
+    "kind": "binary",
+    "n_answered": 1888,
+    "weighted_shares": [
+     0.8506,
+     0.1494
+    ]
+   },
+   "RQ4_F1Ac_W42": {
+    "kind": "multi",
+    "n_answered": 2198,
+    "weighted_shares": [
+     0.1343,
+     0.4812,
+     0.2989,
+     0.0857
+    ]
+   },
+   "RQ4_F1Ad_W42": {
+    "kind": "multi",
+    "n_answered": 2189,
+    "weighted_shares": [
+     0.1473,
+     0.506,
+     0.2759,
+     0.0707
+    ]
+   },
+   "RQ5_F1A_W42": {
+    "kind": "multi",
+    "n_answered": 2196,
+    "weighted_shares": [
+     0.144,
+     0.3407,
+     0.4598,
+     0.0554
+    ]
+   },
+   "RQ6_F1A_W42": {
+    "kind": "binary",
+    "n_answered": 2198,
+    "weighted_shares": [
+     0.5738,
+     0.4262
+    ]
+   },
+   "RQ7_F1A_W42": {
+    "kind": "binary",
+    "n_answered": 2153,
+    "weighted_shares": [
+     0.6863,
+     0.3137
+    ]
+   },
+   "RQ8_F1A_W42": {
+    "kind": "multi",
+    "n_answered": 2202,
+    "weighted_shares": [
+     0.1296,
+     0.4133,
+     0.3883,
+     0.0688
+    ]
+   },
+   "RQ1_F1B_W42": {
+    "kind": "multi",
+    "n_answered": 2212,
+    "weighted_shares": [
+     0.5699,
+     0.1403,
+     0.2897
+    ]
+   },
+   "RQ2_F1B_W42": {
+    "kind": "multi",
+    "n_answered": 2217,
+    "weighted_shares": [
+     0.1599,
+     0.6518,
+     0.1882
+    ]
+   },
+   "RQ3_F1Ba_W42": {
+    "kind": "binary",
+    "n_answered": 1799,
+    "weighted_shares": [
+     0.2577,
+     0.7423
+    ]
+   },
+   "RQ3_F1Bb_W42": {
+    "kind": "binary",
+    "n_answered": 1794,
+    "weighted_shares": [
+     0.5163,
+     0.4837
+    ]
+   },
+   "RQ3_F1Bc_W42": {
+    "kind": "binary",
+    "n_answered": 1791,
+    "weighted_shares": [
+     0.1806,
+     0.8194
+    ]
+   },
+   "RQ3_F1Bd_W42": {
+    "kind": "binary",
+    "n_answered": 1807,
+    "weighted_shares": [
+     0.8482,
+     0.1518
+    ]
+   },
+   "RQ4_F1Bc_W42": {
+    "kind": "multi",
+    "n_answered": 2188,
+    "weighted_shares": [
+     0.1677,
+     0.4804,
+     0.2623,
+     0.0895
+    ]
+   },
+   "RQ4_F1Bd_W42": {
+    "kind": "multi",
+    "n_answered": 2183,
+    "weighted_shares": [
+     0.1772,
+     0.5038,
+     0.2438,
+     0.0752
+    ]
+   },
+   "RQ5_F1B_W42": {
+    "kind": "multi",
+    "n_answered": 2195,
+    "weighted_shares": [
+     0.1348,
+     0.2969,
+     0.4627,
+     0.1056
+    ]
+   },
+   "RQ6_F1B_W42": {
+    "kind": "binary",
+    "n_answered": 2187,
+    "weighted_shares": [
+     0.571,
+     0.429
+    ]
+   },
+   "RQ7_F1B_W42": {
+    "kind": "binary",
+    "n_answered": 2152,
+    "weighted_shares": [
+     0.6719,
+     0.3281
+    ]
+   },
+   "RQ8_F1B_W42": {
+    "kind": "multi",
+    "n_answered": 2187,
+    "weighted_shares": [
+     0.119,
+     0.3968,
+     0.3677,
+     0.1166
+    ]
+   },
+   "RQ1_F1C_W42": {
+    "kind": "multi",
+    "n_answered": 2217,
+    "weighted_shares": [
+     0.5101,
+     0.1096,
+     0.3803
+    ]
+   },
+   "RQ2_F1C_W42": {
+    "kind": "multi",
+    "n_answered": 2219,
+    "weighted_shares": [
+     0.1038,
+     0.6359,
+     0.2602
+    ]
+   },
+   "RQ3_F1Ca_W42": {
+    "kind": "binary",
+    "n_answered": 1680,
+    "weighted_shares": [
+     0.2227,
+     0.7773
+    ]
+   },
+   "RQ3_F1Cb_W42": {
+    "kind": "binary",
+    "n_answered": 1682,
+    "weighted_shares": [
+     0.4555,
+     0.5445
+    ]
+   },
+   "RQ3_F1Cc_W42": {
+    "kind": "binary",
+    "n_answered": 1677,
+    "weighted_shares": [
+     0.1601,
+     0.8399
+    ]
+   },
+   "RQ3_F1Cd_W42": {
+    "kind": "binary",
+    "n_answered": 1682,
+    "weighted_shares": [
+     0.7991,
+     0.2009
+    ]
+   },
+   "RQ4_F1Cc_W42": {
+    "kind": "multi",
+    "n_answered": 2175,
+    "weighted_shares": [
+     0.1127,
+     0.4708,
+     0.3086,
+     0.1079
+    ]
+   },
+   "RQ4_F1Cd_W42": {
+    "kind": "multi",
+    "n_answered": 2174,
+    "weighted_shares": [
+     0.1207,
+     0.5025,
+     0.2825,
+     0.0942
+    ]
+   },
+   "RQ4_F1Ce_W42": {
+    "kind": "multi",
+    "n_answered": 2186,
+    "weighted_shares": [
+     0.2966,
+     0.5166,
+     0.136,
+     0.0508
+    ]
+   },
+   "RQ5_F1C_W42": {
+    "kind": "multi",
+    "n_answered": 2186,
+    "weighted_shares": [
+     0.1261,
+     0.3167,
+     0.4577,
+     0.0995
+    ]
+   },
+   "RQ6_F1C_W42": {
+    "kind": "binary",
+    "n_answered": 2183,
+    "weighted_shares": [
+     0.5592,
+     0.4408
+    ]
+   },
+   "RQ7_F1C_W42": {
+    "kind": "binary",
+    "n_answered": 2130,
+    "weighted_shares": [
+     0.6962,
+     0.3038
+    ]
+   },
+   "RQ8_F1C_W42": {
+    "kind": "multi",
+    "n_answered": 2183,
+    "weighted_shares": [
+     0.0772,
+     0.3821,
+     0.413,
+     0.1278
+    ]
+   },
+   "PQ1_F2A_W42": {
+    "kind": "multi",
+    "n_answered": 2233,
+    "weighted_shares": [
+     0.7401,
+     0.0777,
+     0.1821
+    ]
+   },
+   "PQ2_F2A_W42": {
+    "kind": "multi",
+    "n_answered": 2231,
+    "weighted_shares": [
+     0.457,
+     0.4822,
+     0.0608
+    ]
+   },
+   "PQ3_F2Aa_W42": {
+    "kind": "binary",
+    "n_answered": 2105,
+    "weighted_shares": [
+     0.702,
+     0.298
+    ]
+   },
+   "PQ3_F2Ab_W42": {
+    "kind": "binary",
+    "n_answered": 2107,
+    "weighted_shares": [
+     0.5098,
+     0.4902
+    ]
+   },
+   "PQ3_F2Ac_W42": {
+    "kind": "binary",
+    "n_answered": 2101,
+    "weighted_shares": [
+     0.2692,
+     0.7308
+    ]
+   },
+   "PQ3_F2Ad_W42": {
+    "kind": "binary",
+    "n_answered": 2094,
+    "weighted_shares": [
+     0.7525,
+     0.2475
+    ]
+   },
+   "PQ4_F2Ac_W42": {
+    "kind": "multi",
+    "n_answered": 2221,
+    "weighted_shares": [
+     0.123,
+     0.4595,
+     0.3228,
+     0.0947
+    ]
+   },
+   "PQ4_F2Ad_W42": {
+    "kind": "multi",
+    "n_answered": 2196,
+    "weighted_shares": [
+     0.1529,
+     0.5101,
+     0.2466,
+     0.0904
+    ]
+   },
+   "PQ6_F2A_W42": {
+    "kind": "binary",
+    "n_answered": 2216,
+    "weighted_shares": [
+     0.6085,
+     0.3915
+    ]
+   },
+   "PQ7_F2A_W42": {
+    "kind": "binary",
+    "n_answered": 2197,
+    "weighted_shares": [
+     0.739,
+     0.261
+    ]
+   },
+   "PQ1_F2B_W42": {
+    "kind": "multi",
+    "n_answered": 2227,
+    "weighted_shares": [
+     0.6069,
+     0.1087,
+     0.2843
+    ]
+   },
+   "PQ2_F2B_W42": {
+    "kind": "multi",
+    "n_answered": 2231,
+    "weighted_shares": [
+     0.1184,
+     0.6269,
+     0.2547
+    ]
+   },
+   "PQ3_F2Ba_W42": {
+    "kind": "binary",
+    "n_answered": 1662,
+    "weighted_shares": [
+     0.2459,
+     0.7541
+    ]
+   },
+   "PQ3_F2Bb_W42": {
+    "kind": "binary",
+    "n_answered": 1667,
+    "weighted_shares": [
+     0.4454,
+     0.5546
+    ]
+   },
+   "PQ3_F2Bc_W42": {
+    "kind": "binary",
+    "n_answered": 1665,
+    "weighted_shares": [
+     0.2829,
+     0.7171
+    ]
+   },
+   "PQ3_F2Bd_W42": {
+    "kind": "binary",
+    "n_answered": 1674,
+    "weighted_shares": [
+     0.8112,
+     0.1888
+    ]
+   },
+   "PQ4_F2Bc_W42": {
+    "kind": "multi",
+    "n_answered": 2163,
+    "weighted_shares": [
+     0.1409,
+     0.5033,
+     0.2445,
+     0.1113
+    ]
+   },
+   "PQ4_F2Bd_W42": {
+    "kind": "multi",
+    "n_answered": 2169,
+    "weighted_shares": [
+     0.1736,
+     0.5168,
+     0.2234,
+     0.0862
+    ]
+   },
+   "PQ5_F2B_W42": {
+    "kind": "multi",
+    "n_answered": 2170,
+    "weighted_shares": [
+     0.1061,
+     0.2658,
+     0.4828,
+     0.1453
+    ]
+   },
+   "PQ6_F2B_W42": {
+    "kind": "binary",
+    "n_answered": 2168,
+    "weighted_shares": [
+     0.6362,
+     0.3638
+    ]
+   },
+   "PQ7_F2B_W42": {
+    "kind": "binary",
+    "n_answered": 2153,
+    "weighted_shares": [
+     0.7458,
+     0.2542
+    ]
+   },
+   "PQ8_F2B_W42": {
+    "kind": "multi",
+    "n_answered": 2165,
+    "weighted_shares": [
+     0.1127,
+     0.4527,
+     0.3302,
+     0.1044
+    ]
+   },
+   "PQ1_F2C_W42": {
+    "kind": "multi",
+    "n_answered": 2231,
+    "weighted_shares": [
+     0.605,
+     0.072,
+     0.3231
+    ]
+   },
+   "PQ2_F2C_W42": {
+    "kind": "multi",
+    "n_answered": 2236,
+    "weighted_shares": [
+     0.2473,
+     0.646,
+     0.1067
+    ]
+   },
+   "PQ3_F2Ca_W42": {
+    "kind": "binary",
+    "n_answered": 2023,
+    "weighted_shares": [
+     0.4666,
+     0.5334
+    ]
+   },
+   "PQ3_F2Cb_W42": {
+    "kind": "binary",
+    "n_answered": 2012,
+    "weighted_shares": [
+     0.4473,
+     0.5527
+    ]
+   },
+   "PQ3_F2Cc_W42": {
+    "kind": "binary",
+    "n_answered": 2018,
+    "weighted_shares": [
+     0.2175,
+     0.7825
+    ]
+   },
+   "PQ3_F2Cd_W42": {
+    "kind": "binary",
+    "n_answered": 2021,
+    "weighted_shares": [
+     0.6479,
+     0.3521
+    ]
+   },
+   "PQ4_F2Cc_W42": {
+    "kind": "multi",
+    "n_answered": 2163,
+    "weighted_shares": [
+     0.1828,
+     0.5179,
+     0.2171,
+     0.0822
+    ]
+   },
+   "PQ4_F2Cd_W42": {
+    "kind": "multi",
+    "n_answered": 2151,
+    "weighted_shares": [
+     0.1955,
+     0.5173,
+     0.2171,
+     0.0701
+    ]
+   },
+   "PQ5_F2C_W42": {
+    "kind": "multi",
+    "n_answered": 2199,
+    "weighted_shares": [
+     0.0585,
+     0.1793,
+     0.5227,
+     0.2396
+    ]
+   },
+   "PQ6_F2C_W42": {
+    "kind": "binary",
+    "n_answered": 2186,
+    "weighted_shares": [
+     0.7721,
+     0.2279
+    ]
+   },
+   "PQ7_F2C_W42": {
+    "kind": "binary",
+    "n_answered": 2160,
+    "weighted_shares": [
+     0.7448,
+     0.2552
+    ]
+   },
+   "PQ8_F2C_W42": {
+    "kind": "multi",
+    "n_answered": 2178,
+    "weighted_shares": [
+     0.1316,
+     0.3833,
+     0.3657,
+     0.1194
+    ]
+   },
+   "Q6F1_W42": {
+    "kind": "multi",
+    "n_answered": 2209,
+    "weighted_shares": [
+     0.5225,
+     0.1044,
+     0.3731
+    ]
+   },
+   "Q7F1_W42": {
+    "kind": "multi",
+    "n_answered": 2205,
+    "weighted_shares": [
+     0.5788,
+     0.0778,
+     0.3434
+    ]
+   },
+   "Q8F1_W42": {
+    "kind": "multi",
+    "n_answered": 2204,
+    "weighted_shares": [
+     0.2292,
+     0.281,
+     0.4897
+    ]
+   },
+   "Q9F1_W42": {
+    "kind": "multi",
+    "n_answered": 2212,
+    "weighted_shares": [
+     0.0999,
+     0.5814,
+     0.3187
+    ]
+   },
+   "Q6F2_W42": {
+    "kind": "multi",
+    "n_answered": 2213,
+    "weighted_shares": [
+     0.4391,
+     0.1756,
+     0.3853
+    ]
+   },
+   "Q7F2_W42": {
+    "kind": "multi",
+    "n_answered": 2217,
+    "weighted_shares": [
+     0.6903,
+     0.0746,
+     0.235
+    ]
+   },
+   "Q8F2_W42": {
+    "kind": "multi",
+    "n_answered": 2213,
+    "weighted_shares": [
+     0.1388,
+     0.3718,
+     0.4893
+    ]
+   },
+   "Q9F2_W42": {
+    "kind": "multi",
+    "n_answered": 2223,
+    "weighted_shares": [
+     0.1027,
+     0.6208,
+     0.2766
+    ]
+   },
+   "SCM5b_W42": {
+    "kind": "binary",
+    "n_answered": 4308,
+    "weighted_shares": [
+     0.5553,
+     0.4447
+    ]
+   },
+   "SCM5c_W42": {
+    "kind": "binary",
+    "n_answered": 4366,
+    "weighted_shares": [
+     0.7639,
+     0.2361
+    ]
+   },
+   "SCM5d_W42": {
+    "kind": "binary",
+    "n_answered": 4329,
+    "weighted_shares": [
+     0.2689,
+     0.7311
+    ]
+   },
+   "SCM5e_W42": {
+    "kind": "binary",
+    "n_answered": 4306,
+    "weighted_shares": [
+     0.3293,
+     0.6707
+    ]
+   },
+   "SCM5f_W42": {
+    "kind": "binary",
+    "n_answered": 4309,
+    "weighted_shares": [
+     0.7319,
+     0.2681
+    ]
+   },
+   "SCM5g_W42": {
+    "kind": "binary",
+    "n_answered": 4297,
+    "weighted_shares": [
+     0.7462,
+     0.2538
+    ]
+   },
+   "SCM5h_W42": {
+    "kind": "binary",
+    "n_answered": 4255,
+    "weighted_shares": [
+     0.3015,
+     0.6985
+    ]
+   },
+   "SCM5i_W42": {
+    "kind": "binary",
+    "n_answered": 4286,
+    "weighted_shares": [
+     0.4432,
+     0.5568
+    ]
+   },
+   "SCM5j_W42": {
+    "kind": "binary",
+    "n_answered": 4286,
+    "weighted_shares": [
+     0.451,
+     0.549
+    ]
+   },
+   "SCM2_W42": {
+    "kind": "binary",
+    "n_answered": 4404,
+    "weighted_shares": [
+     0.6411,
+     0.3589
+    ]
+   },
+   "SCM3_W42": {
+    "kind": "binary",
+    "n_answered": 4409,
+    "weighted_shares": [
+     0.5533,
+     0.4467
+    ]
+   },
+   "POP1_W42": {
+    "kind": "binary",
+    "n_answered": 4388,
+    "weighted_shares": [
+     0.5505,
+     0.4495
+    ]
+   },
+   "POP2_W42": {
+    "kind": "multi",
+    "n_answered": 4435,
+    "weighted_shares": [
+     0.1108,
+     0.3275,
+     0.3878,
+     0.1739
+    ]
+   },
+   "POP3_W42": {
+    "kind": "binary",
+    "n_answered": 4389,
+    "weighted_shares": [
+     0.3021,
+     0.6979
+    ]
+   }
+  },
+  "W43": {
+   "RACESURV1a_W43": {
+    "kind": "multi",
+    "n_answered": 6612,
+    "weighted_shares": [
+     0.2368,
+     0.2931,
+     0.4701
+    ]
+   },
+   "RACESURV1b_W43": {
+    "kind": "multi",
+    "n_answered": 4151,
+    "weighted_shares": [
+     0.3117,
+     0.2714,
+     0.4169
+    ]
+   },
+   "RACESURV1c_W43": {
+    "kind": "multi",
+    "n_answered": 6620,
+    "weighted_shares": [
+     0.2938,
+     0.1813,
+     0.5249
+    ]
+   },
+   "RACESURV1d_W43": {
+    "kind": "multi",
+    "n_answered": 6613,
+    "weighted_shares": [
+     0.276,
+     0.3815,
+     0.3426
+    ]
+   },
+   "ADMISSIONa_W43": {
+    "kind": "multi",
+    "n_answered": 6611,
+    "weighted_shares": [
+     0.0744,
+     0.1954,
+     0.7302
+    ]
+   },
+   "ADMISSIONc_W43": {
+    "kind": "multi",
+    "n_answered": 6614,
+    "weighted_shares": [
+     0.0765,
+     0.2398,
+     0.6836
+    ]
+   },
+   "ADMISSIONd_W43": {
+    "kind": "multi",
+    "n_answered": 6609,
+    "weighted_shares": [
+     0.0829,
+     0.3427,
+     0.5744
+    ]
+   },
+   "ADMISSIONe_W43": {
+    "kind": "multi",
+    "n_answered": 6613,
+    "weighted_shares": [
+     0.2144,
+     0.4863,
+     0.2994
+    ]
+   },
+   "ADMISSIONf_W43": {
+    "kind": "multi",
+    "n_answered": 6602,
+    "weighted_shares": [
+     0.4692,
+     0.4173,
+     0.1135
+    ]
+   },
+   "ADMISSIONg_W43": {
+    "kind": "multi",
+    "n_answered": 6613,
+    "weighted_shares": [
+     0.671,
+     0.2616,
+     0.0674
+    ]
+   },
+   "ADMISSIONh_W43": {
+    "kind": "multi",
+    "n_answered": 6610,
+    "weighted_shares": [
+     0.2054,
+     0.2664,
+     0.5282
+    ]
+   },
+   "RACESURV3_W43": {
+    "kind": "multi",
+    "n_answered": 3293,
+    "weighted_shares": [
+     0.0687,
+     0.4751,
+     0.4561
+    ]
+   },
+   "RACESURV4_W43": {
+    "kind": "multi",
+    "n_answered": 3292,
+    "weighted_shares": [
+     0.6476,
+     0.1237,
+     0.2287
+    ]
+   },
+   "RACESURV5b_W43": {
+    "kind": "multi",
+    "n_answered": 6566,
+    "weighted_shares": [
+     0.0732,
+     0.1012,
+     0.3075,
+     0.2563,
+     0.2617
+    ]
+   },
+   "RACESURV5c_W43": {
+    "kind": "multi",
+    "n_answered": 6572,
+    "weighted_shares": [
+     0.0648,
+     0.1148,
+     0.3512,
+     0.1676,
+     0.3015
+    ]
+   },
+   "RACESURV5e_W43": {
+    "kind": "multi",
+    "n_answered": 3285,
+    "weighted_shares": [
+     0.0722,
+     0.1648,
+     0.2266,
+     0.1606,
+     0.3758
+    ]
+   },
+   "RACESURV5h_W43": {
+    "kind": "multi",
+    "n_answered": 3283,
+    "weighted_shares": [
+     0.1086,
+     0.1953,
+     0.1016,
+     0.0515,
+     0.5429
+    ]
+   },
+   "RACESURV5j_W43": {
+    "kind": "multi",
+    "n_answered": 3289,
+    "weighted_shares": [
+     0.0784,
+     0.1515,
+     0.4155,
+     0.0996,
+     0.255
+    ]
+   },
+   "RACESURV7_W43": {
+    "kind": "multi",
+    "n_answered": 6620,
+    "weighted_shares": [
+     0.1431,
+     0.3816,
+     0.3468,
+     0.1285
+    ]
+   },
+   "RACESURV8_W43": {
+    "kind": "multi",
+    "n_answered": 5892,
+    "weighted_shares": [
+     0.3681,
+     0.3584,
+     0.222,
+     0.0515
+    ]
+   },
+   "RACESURV11_W43": {
+    "kind": "multi",
+    "n_answered": 3307,
+    "weighted_shares": [
+     0.1738,
+     0.5297,
+     0.2964
+    ]
+   },
+   "RACESURV12_W43": {
+    "kind": "multi",
+    "n_answered": 3269,
+    "weighted_shares": [
+     0.1534,
+     0.4546,
+     0.392
+    ]
+   },
+   "RACESURV13_W43": {
+    "kind": "multi",
+    "n_answered": 1753,
+    "weighted_shares": [
+     0.1861,
+     0.4596,
+     0.2805,
+     0.0738
+    ]
+   },
+   "RACATTN_W43": {
+    "kind": "multi",
+    "n_answered": 6570,
+    "weighted_shares": [
+     0.4115,
+     0.3789,
+     0.2097
+    ]
+   },
+   "RACESURV14_W43": {
+    "kind": "multi",
+    "n_answered": 6534,
+    "weighted_shares": [
+     0.154,
+     0.1372,
+     0.1383,
+     0.5705
+    ]
+   },
+   "RACESURV15a_W43": {
+    "kind": "multi",
+    "n_answered": 3293,
+    "weighted_shares": [
+     0.6567,
+     0.0539,
+     0.2894
+    ]
+   },
+   "RACESURV15b_W43": {
+    "kind": "multi",
+    "n_answered": 3271,
+    "weighted_shares": [
+     0.4548,
+     0.236,
+     0.3092
+    ]
+   },
+   "RACESURV17_W43": {
+    "kind": "multi",
+    "n_answered": 6552,
+    "weighted_shares": [
+     0.317,
+     0.3236,
+     0.1943,
+     0.1652
+    ]
+   },
+   "RACESURV18a_W43": {
+    "kind": "multi",
+    "n_answered": 6585,
+    "weighted_shares": [
+     0.074,
+     0.4818,
+     0.2665,
+     0.0534,
+     0.1243
+    ]
+   },
+   "RACESURV19a_W43": {
+    "kind": "multi",
+    "n_answered": 6573,
+    "weighted_shares": [
+     0.4403,
+     0.3408,
+     0.2189
+    ]
+   },
+   "RACESURV19b_W43": {
+    "kind": "multi",
+    "n_answered": 6560,
+    "weighted_shares": [
+     0.3078,
+     0.2792,
+     0.413
+    ]
+   },
+   "RACESURV19c_W43": {
+    "kind": "multi",
+    "n_answered": 3298,
+    "weighted_shares": [
+     0.4817,
+     0.2743,
+     0.2441
+    ]
+   },
+   "RACESURV19d_W43": {
+    "kind": "multi",
+    "n_answered": 3295,
+    "weighted_shares": [
+     0.4273,
+     0.3416,
+     0.231
+    ]
+   },
+   "RACESURV19e_W43": {
+    "kind": "multi",
+    "n_answered": 3287,
+    "weighted_shares": [
+     0.4189,
+     0.3083,
+     0.2728
+    ]
+   },
+   "RACESURV19f_W43": {
+    "kind": "multi",
+    "n_answered": 3278,
+    "weighted_shares": [
+     0.5012,
+     0.3266,
+     0.1722
+    ]
+   },
+   "RACESURV20_W43": {
+    "kind": "multi",
+    "n_answered": 6589,
+    "weighted_shares": [
+     0.0556,
+     0.3974,
+     0.547
+    ]
+   },
+   "RACESURV21_W43": {
+    "kind": "multi",
+    "n_answered": 6597,
+    "weighted_shares": [
+     0.0736,
+     0.1531,
+     0.1781,
+     0.5952
+    ]
+   },
+   "RACESURV24_W43": {
+    "kind": "multi",
+    "n_answered": 6555,
+    "weighted_shares": [
+     0.2121,
+     0.3548,
+     0.2176,
+     0.2155
+    ]
+   },
+   "RACESURV25_W43": {
+    "kind": "multi",
+    "n_answered": 6562,
+    "weighted_shares": [
+     0.1433,
+     0.342,
+     0.2843,
+     0.2303
+    ]
+   },
+   "RACESURV26_W43": {
+    "kind": "multi",
+    "n_answered": 6549,
+    "weighted_shares": [
+     0.1238,
+     0.344,
+     0.2956,
+     0.2367
+    ]
+   },
+   "RACESURV27_W43": {
+    "kind": "multi",
+    "n_answered": 6536,
+    "weighted_shares": [
+     0.0713,
+     0.2631,
+     0.3497,
+     0.3159
+    ]
+   },
+   "IDIMPORT_W43": {
+    "kind": "multi",
+    "n_answered": 6568,
+    "weighted_shares": [
+     0.1621,
+     0.1565,
+     0.1868,
+     0.1472,
+     0.3475
+    ]
+   },
+   "RACESURV28a_W43": {
+    "kind": "multi",
+    "n_answered": 6532,
+    "weighted_shares": [
+     0.5235,
+     0.064,
+     0.4125
+    ]
+   },
+   "RACESURV29b_W43": {
+    "kind": "multi",
+    "n_answered": 6597,
+    "weighted_shares": [
+     0.2911,
+     0.4258,
+     0.2294,
+     0.0537
+    ]
+   },
+   "RACESURV29c_W43": {
+    "kind": "multi",
+    "n_answered": 6599,
+    "weighted_shares": [
+     0.2979,
+     0.4196,
+     0.2154,
+     0.0671
+    ]
+   },
+   "RACESURV29d_W43": {
+    "kind": "multi",
+    "n_answered": 6590,
+    "weighted_shares": [
+     0.1333,
+     0.3642,
+     0.3723,
+     0.1302
+    ]
+   },
+   "RACESURV34b_W43": {
+    "kind": "multi",
+    "n_answered": 6576,
+    "weighted_shares": [
+     0.1353,
+     0.2165,
+     0.2023,
+     0.0518,
+     0.3942
+    ]
+   },
+   "RACESURV34c_W43": {
+    "kind": "multi",
+    "n_answered": 6573,
+    "weighted_shares": [
+     0.1489,
+     0.1928,
+     0.1929,
+     0.1457,
+     0.3197
+    ]
+   },
+   "RACESURV36_W43": {
+    "kind": "multi",
+    "n_answered": 6576,
+    "weighted_shares": [
+     0.102,
+     0.358,
+     0.3862,
+     0.1538
+    ]
+   },
+   "RACESURV37_W43": {
+    "kind": "binary",
+    "n_answered": 5577,
+    "weighted_shares": [
+     0.6079,
+     0.3921
+    ]
+   },
+   "RACESURV38_W43": {
+    "kind": "multi",
+    "n_answered": 6562,
+    "weighted_shares": [
+     0.0686,
+     0.2843,
+     0.3603,
+     0.2868
+    ]
+   },
+   "RACESURV47a_W43": {
+    "kind": "multi",
+    "n_answered": 3296,
+    "weighted_shares": [
+     0.2277,
+     0.2415,
+     0.1187,
+     0.211,
+     0.2012
+    ]
+   },
+   "RACESURV47b_W43": {
+    "kind": "multi",
+    "n_answered": 3298,
+    "weighted_shares": [
+     0.1299,
+     0.2036,
+     0.147,
+     0.3809,
+     0.1386
+    ]
+   },
+   "RACESURV47d_W43": {
+    "kind": "multi",
+    "n_answered": 3280,
+    "weighted_shares": [
+     0.1912,
+     0.3259,
+     0.2022,
+     0.1419,
+     0.1389
+    ]
+   },
+   "RACESURV47e_W43": {
+    "kind": "multi",
+    "n_answered": 3285,
+    "weighted_shares": [
+     0.267,
+     0.3203,
+     0.1473,
+     0.1296,
+     0.1358
+    ]
+   },
+   "RACESURV47f_W43": {
+    "kind": "multi",
+    "n_answered": 3287,
+    "weighted_shares": [
+     0.1511,
+     0.19,
+     0.1629,
+     0.3735,
+     0.1225
+    ]
+   },
+   "RACESURV48_W43": {
+    "kind": "multi",
+    "n_answered": 3280,
+    "weighted_shares": [
+     0.4945,
+     0.2639,
+     0.1186,
+     0.123
+    ]
+   },
+   "RACESURV49_W43": {
+    "kind": "binary",
+    "n_answered": 3238,
+    "weighted_shares": [
+     0.2428,
+     0.7572
+    ]
+   },
+   "RACESURV50_W43": {
+    "kind": "binary",
+    "n_answered": 6417,
+    "weighted_shares": [
+     0.4379,
+     0.5621
+    ]
+   },
+   "RACESURV51_W43": {
+    "kind": "multi",
+    "n_answered": 6531,
+    "weighted_shares": [
+     0.2478,
+     0.0826,
+     0.6696
+    ]
+   },
+   "RACESURV52_W43": {
+    "kind": "multi",
+    "n_answered": 6592,
+    "weighted_shares": [
+     0.1109,
+     0.1788,
+     0.241,
+     0.4694
+    ]
+   },
+   "RACESURV53a_W43": {
+    "kind": "binary",
+    "n_answered": 6562,
+    "weighted_shares": [
+     0.158,
+     0.842
+    ]
+   },
+   "RACESURV53b_W43": {
+    "kind": "binary",
+    "n_answered": 6556,
+    "weighted_shares": [
+     0.3378,
+     0.6622
+    ]
+   },
+   "RACESURV53c_W43": {
+    "kind": "binary",
+    "n_answered": 6562,
+    "weighted_shares": [
+     0.3545,
+     0.6455
+    ]
+   },
+   "RACESURV53d_W43": {
+    "kind": "binary",
+    "n_answered": 6558,
+    "weighted_shares": [
+     0.2518,
+     0.7482
+    ]
+   },
+   "RACESURV53e_W43": {
+    "kind": "binary",
+    "n_answered": 6557,
+    "weighted_shares": [
+     0.4281,
+     0.5719
+    ]
+   },
+   "RACESURV53f_W43": {
+    "kind": "binary",
+    "n_answered": 6558,
+    "weighted_shares": [
+     0.3757,
+     0.6243
+    ]
+   },
+   "RACESURV53g_W43": {
+    "kind": "binary",
+    "n_answered": 6548,
+    "weighted_shares": [
+     0.3772,
+     0.6228
+    ]
+   }
+  },
+  "W45": {
+   "NEWS_PLATFORMg_W45": {
+    "kind": "multi",
+    "n_answered": 6120,
+    "weighted_shares": [
+     0.2544,
+     0.2919,
+     0.213,
+     0.2406
+    ]
+   },
+   "NEWS_PLATFORMh_W45": {
+    "kind": "multi",
+    "n_answered": 6116,
+    "weighted_shares": [
+     0.4309,
+     0.3285,
+     0.1561,
+     0.0845
+    ]
+   },
+   "NEWSPREFV2_W45": {
+    "kind": "multi",
+    "n_answered": 6105,
+    "weighted_shares": [
+     0.0761,
+     0.0852,
+     0.4145,
+     0.1255,
+     0.2987
+    ]
+   },
+   "INFOCONFUSEb_W45": {
+    "kind": "multi",
+    "n_answered": 6074,
+    "weighted_shares": [
+     0.2468,
+     0.4805,
+     0.2193,
+     0.0534
+    ]
+   },
+   "INFOKNOWb_W45": {
+    "kind": "binary",
+    "n_answered": 6060,
+    "weighted_shares": [
+     0.6597,
+     0.3403
+    ]
+   },
+   "INFOKNOWc_W45": {
+    "kind": "binary",
+    "n_answered": 6075,
+    "weighted_shares": [
+     0.4601,
+     0.5399
+    ]
+   },
+   "INFOKNOWd_W45": {
+    "kind": "binary",
+    "n_answered": 6070,
+    "weighted_shares": [
+     0.587,
+     0.413
+    ]
+   },
+   "INFOKNOWe_W45": {
+    "kind": "binary",
+    "n_answered": 6065,
+    "weighted_shares": [
+     0.3824,
+     0.6176
+    ]
+   },
+   "INFOOWNb_W45": {
+    "kind": "binary",
+    "n_answered": 6047,
+    "weighted_shares": [
+     0.7945,
+     0.2055
+    ]
+   },
+   "INFOOWNc_W45": {
+    "kind": "binary",
+    "n_answered": 6059,
+    "weighted_shares": [
+     0.5915,
+     0.4085
+    ]
+   },
+   "INFOOWNd_W45": {
+    "kind": "binary",
+    "n_answered": 6076,
+    "weighted_shares": [
+     0.7733,
+     0.2267
+    ]
+   },
+   "INFOOWNe_W45": {
+    "kind": "binary",
+    "n_answered": 6061,
+    "weighted_shares": [
+     0.5364,
+     0.4636
+    ]
+   },
+   "MEDIALOYAL3_W45": {
+    "kind": "binary",
+    "n_answered": 6088,
+    "weighted_shares": [
+     0.3937,
+     0.6063
+    ]
+   },
+   "LEAD_W45": {
+    "kind": "binary",
+    "n_answered": 6028,
+    "weighted_shares": [
+     0.7037,
+     0.2963
+    ]
+   },
+   "SEEK_W45": {
+    "kind": "binary",
+    "n_answered": 6093,
+    "weighted_shares": [
+     0.6025,
+     0.3975
+    ]
+   },
+   "INFORESTRICTb_W45": {
+    "kind": "binary",
+    "n_answered": 6039,
+    "weighted_shares": [
+     0.6971,
+     0.3029
+    ]
+   },
+   "INFORESTRICTc_W45": {
+    "kind": "binary",
+    "n_answered": 6069,
+    "weighted_shares": [
+     0.4593,
+     0.5407
+    ]
+   },
+   "INFORESTRICTd_W45": {
+    "kind": "binary",
+    "n_answered": 6055,
+    "weighted_shares": [
+     0.6277,
+     0.3723
+    ]
+   },
+   "INFORESTRICTe_W45": {
+    "kind": "binary",
+    "n_answered": 6075,
+    "weighted_shares": [
+     0.2256,
+     0.7744
+    ]
+   },
+   "INFOWHYa_W45": {
+    "kind": "multi",
+    "n_answered": 6096,
+    "weighted_shares": [
+     0.7126,
+     0.2233,
+     0.0642
+    ]
+   },
+   "INFOWHYc_W45": {
+    "kind": "multi",
+    "n_answered": 6092,
+    "weighted_shares": [
+     0.4933,
+     0.3964,
+     0.1104
+    ]
+   },
+   "INFOWHYd_W45": {
+    "kind": "multi",
+    "n_answered": 6095,
+    "weighted_shares": [
+     0.1248,
+     0.4115,
+     0.4637
+    ]
+   },
+   "MADEUPSHARE1_W45": {
+    "kind": "binary",
+    "n_answered": 6072,
+    "weighted_shares": [
+     0.4907,
+     0.5093
+    ]
+   },
+   "MADEUPSHARE2_W45": {
+    "kind": "binary",
+    "n_answered": 6090,
+    "weighted_shares": [
+     0.1049,
+     0.8951
+    ]
+   },
+   "MADEUPTOPICe_W45": {
+    "kind": "multi",
+    "n_answered": 3081,
+    "weighted_shares": [
+     0.1679,
+     0.4051,
+     0.3421,
+     0.0848
+    ]
+   },
+   "MADEUPRESa_W45": {
+    "kind": "binary",
+    "n_answered": 6089,
+    "weighted_shares": [
+     0.6363,
+     0.3637
+    ]
+   },
+   "MADEUPRESd_W45": {
+    "kind": "binary",
+    "n_answered": 6081,
+    "weighted_shares": [
+     0.3204,
+     0.6796
+    ]
+   },
+   "MADEUPRESe_W45": {
+    "kind": "binary",
+    "n_answered": 6049,
+    "weighted_shares": [
+     0.5313,
+     0.4687
+    ]
+   },
+   "MADEUPIMPd_W45": {
+    "kind": "multi",
+    "n_answered": 6072,
+    "weighted_shares": [
+     0.3557,
+     0.4225,
+     0.1695,
+     0.0523
+    ]
+   },
+   "MADEUPDIS_W45": {
+    "kind": "multi",
+    "n_answered": 6110,
+    "weighted_shares": [
+     0.1564,
+     0.4587,
+     0.2995,
+     0.0854
+    ]
+   },
+   "DISAVOID_W45": {
+    "kind": "binary",
+    "n_answered": 6105,
+    "weighted_shares": [
+     0.4975,
+     0.5025
+    ]
+   },
+   "SMSHARER_W45": {
+    "kind": "binary",
+    "n_answered": 4519,
+    "weighted_shares": [
+     0.1198,
+     0.8802
+    ]
+   },
+   "SMLIKESa_W45": {
+    "kind": "multi",
+    "n_answered": 2233,
+    "weighted_shares": [
+     0.5704,
+     0.3155,
+     0.1142
+    ]
+   },
+   "SMLIKESb_W45": {
+    "kind": "multi",
+    "n_answered": 2233,
+    "weighted_shares": [
+     0.2588,
+     0.4771,
+     0.2641
+    ]
+   },
+   "SMLIKESc_W45": {
+    "kind": "multi",
+    "n_answered": 2232,
+    "weighted_shares": [
+     0.3569,
+     0.4046,
+     0.2385
+    ]
+   },
+   "SMLIKESd_W45": {
+    "kind": "multi",
+    "n_answered": 2315,
+    "weighted_shares": [
+     0.1327,
+     0.3461,
+     0.5212
+    ]
+   },
+   "SMLIKESf_W45": {
+    "kind": "multi",
+    "n_answered": 2315,
+    "weighted_shares": [
+     0.4913,
+     0.4082,
+     0.1005
+    ]
+   },
+   "MADEUPSMCLICK_W45": {
+    "kind": "multi",
+    "n_answered": 4554,
+    "weighted_shares": [
+     0.053,
+     0.2624,
+     0.3548,
+     0.227,
+     0.1029
+    ]
+   },
+   "MADEUPSMFOL1_W45": {
+    "kind": "binary",
+    "n_answered": 4546,
+    "weighted_shares": [
+     0.5025,
+     0.4975
+    ]
+   },
+   "MADEUPSMFOL2_W45": {
+    "kind": "binary",
+    "n_answered": 4547,
+    "weighted_shares": [
+     0.5032,
+     0.4968
+    ]
+   },
+   "ONLINESOURCE_W45": {
+    "kind": "multi",
+    "n_answered": 5804,
+    "weighted_shares": [
+     0.6732,
+     0.1223,
+     0.2044
+    ]
+   },
+   "DIGWDOG_3_W45": {
+    "kind": "multi",
+    "n_answered": 5806,
+    "weighted_shares": [
+     0.3112,
+     0.322,
+     0.3668
+    ]
+   },
+   "NEWSPROBc_W45": {
+    "kind": "multi",
+    "n_answered": 3015,
+    "weighted_shares": [
+     0.1691,
+     0.3332,
+     0.2971,
+     0.2006
+    ]
+   },
+   "NEWSPROBd_W45": {
+    "kind": "multi",
+    "n_answered": 3074,
+    "weighted_shares": [
+     0.1884,
+     0.4204,
+     0.2831,
+     0.1081
+    ]
+   },
+   "NEWSPROBe_W45": {
+    "kind": "multi",
+    "n_answered": 3076,
+    "weighted_shares": [
+     0.3762,
+     0.3179,
+     0.2494,
+     0.0565
+    ]
+   },
+   "VIDOFT_W45": {
+    "kind": "multi",
+    "n_answered": 6027,
+    "weighted_shares": [
+     0.1518,
+     0.5179,
+     0.2658,
+     0.0645
+    ]
+   },
+   "MADEUPSOLVE_W45": {
+    "kind": "multi",
+    "n_answered": 6070,
+    "weighted_shares": [
+     0.1043,
+     0.3276,
+     0.5682
+    ]
+   },
+   "INFOCHALd_W45": {
+    "kind": "multi",
+    "n_answered": 6003,
+    "weighted_shares": [
+     0.4439,
+     0.3578,
+     0.1457,
+     0.0527
+    ]
+   },
+   "INFOCHALe_W45": {
+    "kind": "multi",
+    "n_answered": 6007,
+    "weighted_shares": [
+     0.4518,
+     0.339,
+     0.1509,
+     0.0583
+    ]
+   },
+   "RESTRICTWHO_W45": {
+    "kind": "multi",
+    "n_answered": 6074,
+    "weighted_shares": [
+     0.1217,
+     0.0898,
+     0.198,
+     0.5392,
+     0.0513
+    ]
+   },
+   "ACCCHECK_W45": {
+    "kind": "multi",
+    "n_answered": 6093,
+    "weighted_shares": [
+     0.2939,
+     0.4667,
+     0.1757,
+     0.0638
+    ]
+   },
+   "FCFAIR_W45": {
+    "kind": "binary",
+    "n_answered": 6006,
+    "weighted_shares": [
+     0.5136,
+     0.4864
+    ]
+   },
+   "WATCHDOG_1_W45": {
+    "kind": "binary",
+    "n_answered": 5943,
+    "weighted_shares": [
+     0.3026,
+     0.6974
+    ]
+   },
+   "WATCHDOG_3_W45": {
+    "kind": "binary",
+    "n_answered": 6001,
+    "weighted_shares": [
+     0.2676,
+     0.7324
+    ]
+   },
+   "SNSUSE_W45": {
+    "kind": "binary",
+    "n_answered": 6109,
+    "weighted_shares": [
+     0.7509,
+     0.2491
+    ]
+   }
+  },
+  "W49": {
+   "SOCMEDIAUSEa_W49": {
+    "kind": "binary",
+    "n_answered": 4260,
+    "weighted_shares": [
+     0.7215,
+     0.2785
+    ]
+   },
+   "SOCMEDIAUSEb_W49": {
+    "kind": "binary",
+    "n_answered": 4222,
+    "weighted_shares": [
+     0.3841,
+     0.6159
+    ]
+   },
+   "SOCMEDIAUSEc_W49": {
+    "kind": "binary",
+    "n_answered": 4208,
+    "weighted_shares": [
+     0.2298,
+     0.7702
+    ]
+   },
+   "SOCMEDIAUSEd_W49": {
+    "kind": "binary",
+    "n_answered": 4208,
+    "weighted_shares": [
+     0.2954,
+     0.7046
+    ]
+   },
+   "ELECTFTGSNSINT_W49": {
+    "kind": "multi",
+    "n_answered": 3474,
+    "weighted_shares": [
+     0.1551,
+     0.4607,
+     0.3842
+    ]
+   },
+   "TALKDISASNSINT_W49": {
+    "kind": "binary",
+    "n_answered": 1681,
+    "weighted_shares": [
+     0.287,
+     0.713
+    ]
+   },
+   "TALKCMNSNSINT_W49": {
+    "kind": "binary",
+    "n_answered": 1613,
+    "weighted_shares": [
+     0.2806,
+     0.7194
+    ]
+   },
+   "SECUR1_W49": {
+    "kind": "multi",
+    "n_answered": 4262,
+    "weighted_shares": [
+     0.062,
+     0.7002,
+     0.2378
+    ]
+   },
+   "PRIVACYNEWS1_W49": {
+    "kind": "multi",
+    "n_answered": 4263,
+    "weighted_shares": [
+     0.1077,
+     0.4607,
+     0.3356,
+     0.096
+    ]
+   },
+   "HOMEASSIST1_W49": {
+    "kind": "binary",
+    "n_answered": 4261,
+    "weighted_shares": [
+     0.2468,
+     0.7532
+    ]
+   },
+   "HOMEASSIST2_W49": {
+    "kind": "multi",
+    "n_answered": 1067,
+    "weighted_shares": [
+     0.142,
+     0.4024,
+     0.3603,
+     0.0952
+    ]
+   },
+   "HOMEASSIST3_W49": {
+    "kind": "multi",
+    "n_answered": 1066,
+    "weighted_shares": [
+     0.1941,
+     0.3468,
+     0.4591
+    ]
+   },
+   "HOMEASSIST4_W49": {
+    "kind": "multi",
+    "n_answered": 1062,
+    "weighted_shares": [
+     0.1808,
+     0.3809,
+     0.3172,
+     0.121
+    ]
+   },
+   "HOMEIOT_W49": {
+    "kind": "binary",
+    "n_answered": 4255,
+    "weighted_shares": [
+     0.1978,
+     0.8022
+    ]
+   },
+   "LOYALTY_W49": {
+    "kind": "binary",
+    "n_answered": 4259,
+    "weighted_shares": [
+     0.6479,
+     0.3521
+    ]
+   },
+   "TRACKCO1b_W49": {
+    "kind": "multi",
+    "n_answered": 2128,
+    "weighted_shares": [
+     0.1175,
+     0.1899,
+     0.3812,
+     0.197,
+     0.1145
+    ]
+   },
+   "UNDERSTANDCO_W49": {
+    "kind": "multi",
+    "n_answered": 2130,
+    "weighted_shares": [
+     0.0613,
+     0.3426,
+     0.4835,
+     0.1125
+    ]
+   },
+   "TRACKGOV1a_W49": {
+    "kind": "multi",
+    "n_answered": 2115,
+    "weighted_shares": [
+     0.2414,
+     0.235,
+     0.2979,
+     0.1379,
+     0.0878
+    ]
+   },
+   "TRACKGOV1b_W49": {
+    "kind": "multi",
+    "n_answered": 2120,
+    "weighted_shares": [
+     0.1055,
+     0.1334,
+     0.3271,
+     0.2733,
+     0.1607
+    ]
+   },
+   "CONCERNGOV_W49": {
+    "kind": "multi",
+    "n_answered": 2122,
+    "weighted_shares": [
+     0.2521,
+     0.3926,
+     0.2598,
+     0.0955
+    ]
+   },
+   "CONCERNGRPa_W49": {
+    "kind": "multi",
+    "n_answered": 2137,
+    "weighted_shares": [
+     0.2568,
+     0.3573,
+     0.3859
+    ]
+   },
+   "CONCERNGRPb_W49": {
+    "kind": "multi",
+    "n_answered": 2135,
+    "weighted_shares": [
+     0.3953,
+     0.4432,
+     0.1615
+    ]
+   },
+   "CONCERNGRPc_W49": {
+    "kind": "multi",
+    "n_answered": 1303,
+    "weighted_shares": [
+     0.1931,
+     0.3887,
+     0.4183
+    ]
+   },
+   "CONCERNGRPd_W49": {
+    "kind": "multi",
+    "n_answered": 2128,
+    "weighted_shares": [
+     0.2958,
+     0.5042,
+     0.2
+    ]
+   },
+   "CONCERNGRPe_W49": {
+    "kind": "multi",
+    "n_answered": 2129,
+    "weighted_shares": [
+     0.0917,
+     0.3383,
+     0.5701
+    ]
+   },
+   "CONCERNGRPf_W49": {
+    "kind": "multi",
+    "n_answered": 1726,
+    "weighted_shares": [
+     0.3992,
+     0.4561,
+     0.1448
+    ]
+   },
+   "CONTROLGRPa_W49": {
+    "kind": "multi",
+    "n_answered": 1763,
+    "weighted_shares": [
+     0.1554,
+     0.4982,
+     0.3463
+    ]
+   },
+   "CONTROLGRPc_W49": {
+    "kind": "multi",
+    "n_answered": 2136,
+    "weighted_shares": [
+     0.1157,
+     0.4356,
+     0.4487
+    ]
+   },
+   "CONTROLGRPd_W49": {
+    "kind": "multi",
+    "n_answered": 2123,
+    "weighted_shares": [
+     0.1807,
+     0.54,
+     0.2793
+    ]
+   },
+   "CONTROLGRPf_W49": {
+    "kind": "multi",
+    "n_answered": 2123,
+    "weighted_shares": [
+     0.1326,
+     0.4955,
+     0.3719
+    ]
+   },
+   "PP2_W49": {
+    "kind": "multi",
+    "n_answered": 4156,
+    "weighted_shares": [
+     0.0906,
+     0.1391,
+     0.3948,
+     0.3755
+    ]
+   },
+   "PP3_W49": {
+    "kind": "multi",
+    "n_answered": 2567,
+    "weighted_shares": [
+     0.22,
+     0.3489,
+     0.4311
+    ]
+   },
+   "PP5b_W49": {
+    "kind": "multi",
+    "n_answered": 4255,
+    "weighted_shares": [
+     0.051,
+     0.2973,
+     0.4077,
+     0.2441
+    ]
+   },
+   "PP6a_W49": {
+    "kind": "multi",
+    "n_answered": 4247,
+    "weighted_shares": [
+     0.1048,
+     0.4726,
+     0.2869,
+     0.1357
+    ]
+   },
+   "PP6b_W49": {
+    "kind": "multi",
+    "n_answered": 4253,
+    "weighted_shares": [
+     0.0574,
+     0.3036,
+     0.3681,
+     0.271
+    ]
+   },
+   "PP6c_W49": {
+    "kind": "multi",
+    "n_answered": 4250,
+    "weighted_shares": [
+     0.0817,
+     0.4234,
+     0.3146,
+     0.1803
+    ]
+   },
+   "GOVREGV1_W49": {
+    "kind": "multi",
+    "n_answered": 2107,
+    "weighted_shares": [
+     0.7569,
+     0.0819,
+     0.1612
+    ]
+   },
+   "GOVREGV2_W49": {
+    "kind": "binary",
+    "n_answered": 2110,
+    "weighted_shares": [
+     0.5518,
+     0.4482
+    ]
+   },
+   "PWMAN_W49": {
+    "kind": "binary",
+    "n_answered": 4247,
+    "weighted_shares": [
+     0.1976,
+     0.8024
+    ]
+   },
+   "SMARTPHONE_W49": {
+    "kind": "binary",
+    "n_answered": 4258,
+    "weighted_shares": [
+     0.8763,
+     0.1237
+    ]
+   },
+   "SMARTAPP_W49": {
+    "kind": "multi",
+    "n_answered": 3715,
+    "weighted_shares": [
+     0.452,
+     0.1821,
+     0.3116,
+     0.0543
+    ]
+   },
+   "PUBLICDATA_W49": {
+    "kind": "binary",
+    "n_answered": 4147,
+    "weighted_shares": [
+     0.2404,
+     0.7596
+    ]
+   },
+   "RTBFa_W49": {
+    "kind": "binary",
+    "n_answered": 2102,
+    "weighted_shares": [
+     0.3983,
+     0.6017
+    ]
+   },
+   "RTBFb_W49": {
+    "kind": "binary",
+    "n_answered": 2106,
+    "weighted_shares": [
+     0.6827,
+     0.3173
+    ]
+   },
+   "RTBFc_W49": {
+    "kind": "binary",
+    "n_answered": 2088,
+    "weighted_shares": [
+     0.5743,
+     0.4257
+    ]
+   },
+   "RTBFd_W49": {
+    "kind": "binary",
+    "n_answered": 2116,
+    "weighted_shares": [
+     0.8622,
+     0.1378
+    ]
+   },
+   "RTDa_W49": {
+    "kind": "binary",
+    "n_answered": 2083,
+    "weighted_shares": [
+     0.3717,
+     0.6283
+    ]
+   },
+   "RTDb_W49": {
+    "kind": "binary",
+    "n_answered": 2099,
+    "weighted_shares": [
+     0.8848,
+     0.1152
+    ]
+   },
+   "RTDc_W49": {
+    "kind": "binary",
+    "n_answered": 2092,
+    "weighted_shares": [
+     0.7074,
+     0.2926
+    ]
+   },
+   "RTDd_W49": {
+    "kind": "binary",
+    "n_answered": 2096,
+    "weighted_shares": [
+     0.8024,
+     0.1976
+    ]
+   },
+   "PROFILE3_W49": {
+    "kind": "multi",
+    "n_answered": 3350,
+    "weighted_shares": [
+     0.4914,
+     0.344,
+     0.0949,
+     0.0697
+    ]
+   },
+   "DATAUSEa_W49": {
+    "kind": "multi",
+    "n_answered": 2132,
+    "weighted_shares": [
+     0.4938,
+     0.3123,
+     0.1939
+    ]
+   },
+   "DATAUSEb_W49": {
+    "kind": "multi",
+    "n_answered": 2133,
+    "weighted_shares": [
+     0.4883,
+     0.273,
+     0.2387
+    ]
+   },
+   "DATAUSEf_W49": {
+    "kind": "multi",
+    "n_answered": 2113,
+    "weighted_shares": [
+     0.2522,
+     0.4921,
+     0.2557
+    ]
+   },
+   "FACE1_W49": {
+    "kind": "multi",
+    "n_answered": 4260,
+    "weighted_shares": [
+     0.2503,
+     0.6165,
+     0.1332
+    ]
+   },
+   "FACE3b_W49": {
+    "kind": "multi",
+    "n_answered": 3684,
+    "weighted_shares": [
+     0.0603,
+     0.3584,
+     0.3502,
+     0.2312
+    ]
+   },
+   "FACE3c_W49": {
+    "kind": "multi",
+    "n_answered": 3687,
+    "weighted_shares": [
+     0.2033,
+     0.4567,
+     0.2004,
+     0.1396
+    ]
+   },
+   "FACE4b_W49": {
+    "kind": "multi",
+    "n_answered": 1875,
+    "weighted_shares": [
+     0.3494,
+     0.4746,
+     0.176
+    ]
+   },
+   "FACE4c_W49": {
+    "kind": "multi",
+    "n_answered": 1831,
+    "weighted_shares": [
+     0.1773,
+     0.6395,
+     0.1832
+    ]
+   },
+   "FACE4d_W49": {
+    "kind": "multi",
+    "n_answered": 1830,
+    "weighted_shares": [
+     0.4264,
+     0.3962,
+     0.1774
+    ]
+   },
+   "DB1a_W49": {
+    "kind": "binary",
+    "n_answered": 4251,
+    "weighted_shares": [
+     0.2158,
+     0.7842
+    ]
+   }
+  },
+  "W50": {
+   "SATLIFEb_W50": {
+    "kind": "multi",
+    "n_answered": 9818,
+    "weighted_shares": [
+     0.2772,
+     0.4524,
+     0.2022,
+     0.0683
+    ]
+   },
+   "SATLIFEc_W50": {
+    "kind": "multi",
+    "n_answered": 9812,
+    "weighted_shares": [
+     0.1703,
+     0.4137,
+     0.2513,
+     0.1647
+    ]
+   },
+   "SATLIFEd_W50": {
+    "kind": "multi",
+    "n_answered": 6303,
+    "weighted_shares": [
+     0.2912,
+     0.4519,
+     0.1693,
+     0.0876
+    ]
+   },
+   "FAMSURV1_W50": {
+    "kind": "multi",
+    "n_answered": 9780,
+    "weighted_shares": [
+     0.4989,
+     0.2487,
+     0.2524
+    ]
+   },
+   "FAMSURV2Ma_W50": {
+    "kind": "multi",
+    "n_answered": 4887,
+    "weighted_shares": [
+     0.1652,
+     0.5475,
+     0.2873
+    ]
+   },
+   "FAMSURV2Mb_W50": {
+    "kind": "multi",
+    "n_answered": 4861,
+    "weighted_shares": [
+     0.2641,
+     0.5911,
+     0.1447
+    ]
+   },
+   "FAMSURV2Mc_W50": {
+    "kind": "multi",
+    "n_answered": 9745,
+    "weighted_shares": [
+     0.165,
+     0.5804,
+     0.2546
+    ]
+   },
+   "FAMSURV2Me_W50": {
+    "kind": "multi",
+    "n_answered": 9749,
+    "weighted_shares": [
+     0.2046,
+     0.6511,
+     0.1443
+    ]
+   },
+   "FAMSURV2Wa_W50": {
+    "kind": "multi",
+    "n_answered": 4862,
+    "weighted_shares": [
+     0.1736,
+     0.5473,
+     0.2791
+    ]
+   },
+   "FAMSURV2Wb_W50": {
+    "kind": "multi",
+    "n_answered": 4848,
+    "weighted_shares": [
+     0.2999,
+     0.5702,
+     0.1299
+    ]
+   },
+   "FAMSURV2Wc_W50": {
+    "kind": "multi",
+    "n_answered": 9704,
+    "weighted_shares": [
+     0.2188,
+     0.5716,
+     0.2096
+    ]
+   },
+   "FAMSURV2We_W50": {
+    "kind": "multi",
+    "n_answered": 9709,
+    "weighted_shares": [
+     0.1523,
+     0.688,
+     0.1597
+    ]
+   },
+   "FAMSURV3_W50": {
+    "kind": "multi",
+    "n_answered": 4903,
+    "weighted_shares": [
+     0.6973,
+     0.158,
+     0.1448
+    ]
+   },
+   "FAMSURV4_W50": {
+    "kind": "binary",
+    "n_answered": 4859,
+    "weighted_shares": [
+     0.533,
+     0.467
+    ]
+   },
+   "FAMSURV5a_W50": {
+    "kind": "multi",
+    "n_answered": 9802,
+    "weighted_shares": [
+     0.0796,
+     0.3887,
+     0.5317
+    ]
+   },
+   "FAMSURV5b_W50": {
+    "kind": "multi",
+    "n_answered": 9786,
+    "weighted_shares": [
+     0.1205,
+     0.2575,
+     0.622
+    ]
+   },
+   "FAMSURV5c_W50": {
+    "kind": "multi",
+    "n_answered": 9803,
+    "weighted_shares": [
+     0.0799,
+     0.3135,
+     0.6066
+    ]
+   },
+   "FAMSURV5d_W50": {
+    "kind": "multi",
+    "n_answered": 9805,
+    "weighted_shares": [
+     0.0695,
+     0.2322,
+     0.6983
+    ]
+   },
+   "FAMSURV6_W50": {
+    "kind": "multi",
+    "n_answered": 9783,
+    "weighted_shares": [
+     0.3328,
+     0.3206,
+     0.1921,
+     0.1546
+    ]
+   },
+   "FAMSURV7_W50": {
+    "kind": "multi",
+    "n_answered": 9797,
+    "weighted_shares": [
+     0.4862,
+     0.1348,
+     0.379
+    ]
+   },
+   "FAMSURV8_W50": {
+    "kind": "binary",
+    "n_answered": 9734,
+    "weighted_shares": [
+     0.4029,
+     0.5971
+    ]
+   },
+   "FAMSURV9c_W50": {
+    "kind": "multi",
+    "n_answered": 4919,
+    "weighted_shares": [
+     0.0946,
+     0.2422,
+     0.4133,
+     0.2499
+    ]
+   },
+   "FAMSURV10c_W50": {
+    "kind": "multi",
+    "n_answered": 4873,
+    "weighted_shares": [
+     0.094,
+     0.2193,
+     0.3815,
+     0.3052
+    ]
+   },
+   "FAMSURV11W_W50": {
+    "kind": "multi",
+    "n_answered": 9420,
+    "weighted_shares": [
+     0.3421,
+     0.4387,
+     0.2192
+    ]
+   },
+   "FAMSURV12_W50": {
+    "kind": "multi",
+    "n_answered": 9693,
+    "weighted_shares": [
+     0.5521,
+     0.1007,
+     0.3472
+    ]
+   },
+   "MOTHER_W50": {
+    "kind": "binary",
+    "n_answered": 9820,
+    "weighted_shares": [
+     0.6078,
+     0.3922
+    ]
+   },
+   "FATHER_W50": {
+    "kind": "binary",
+    "n_answered": 9811,
+    "weighted_shares": [
+     0.4853,
+     0.5147
+    ]
+   },
+   "SIB_W50": {
+    "kind": "multi",
+    "n_answered": 9822,
+    "weighted_shares": [
+     0.2606,
+     0.6672,
+     0.0722
+    ]
+   },
+   "REMARR_W50": {
+    "kind": "binary",
+    "n_answered": 7694,
+    "weighted_shares": [
+     0.2955,
+     0.7045
+    ]
+   },
+   "LWPT_W50": {
+    "kind": "binary",
+    "n_answered": 4228,
+    "weighted_shares": [
+     0.2592,
+     0.7408
+    ]
+   },
+   "MAR2_W50": {
+    "kind": "binary",
+    "n_answered": 3274,
+    "weighted_shares": [
+     0.1839,
+     0.8161
+    ]
+   },
+   "FAMSURV16_W50": {
+    "kind": "multi",
+    "n_answered": 2680,
+    "weighted_shares": [
+     0.4471,
+     0.208,
+     0.3449
+    ]
+   },
+   "ADKIDS_W50": {
+    "kind": "multi",
+    "n_answered": 5804,
+    "weighted_shares": [
+     0.1828,
+     0.2246,
+     0.5926
+    ]
+   },
+   "PAR1_W50": {
+    "kind": "multi",
+    "n_answered": 2295,
+    "weighted_shares": [
+     0.2809,
+     0.0828,
+     0.6363
+    ]
+   },
+   "PAR2_W50": {
+    "kind": "multi",
+    "n_answered": 1177,
+    "weighted_shares": [
+     0.1804,
+     0.1637,
+     0.6559
+    ]
+   },
+   "LWPSP_W50": {
+    "kind": "binary",
+    "n_answered": 5575,
+    "weighted_shares": [
+     0.5765,
+     0.4235
+    ]
+   },
+   "FAMSURV18A_W50": {
+    "kind": "binary",
+    "n_answered": 2984,
+    "weighted_shares": [
+     0.7258,
+     0.2742
+    ]
+   },
+   "FAMSURV18B_W50": {
+    "kind": "binary",
+    "n_answered": 2984,
+    "weighted_shares": [
+     0.2646,
+     0.7354
+    ]
+   },
+   "FAMSURV22b_W50": {
+    "kind": "multi",
+    "n_answered": 5567,
+    "weighted_shares": [
+     0.6636,
+     0.2086,
+     0.1278
+    ]
+   },
+   "FAMSURV22c_W50": {
+    "kind": "multi",
+    "n_answered": 5561,
+    "weighted_shares": [
+     0.0565,
+     0.0513,
+     0.8922
+    ]
+   },
+   "FAMSURV22d_W50": {
+    "kind": "multi",
+    "n_answered": 5563,
+    "weighted_shares": [
+     0.3155,
+     0.2311,
+     0.4533
+    ]
+   },
+   "FAMSURV22e_W50": {
+    "kind": "multi",
+    "n_answered": 5569,
+    "weighted_shares": [
+     0.1318,
+     0.2716,
+     0.5966
+    ]
+   },
+   "FAMSURV22f_W50": {
+    "kind": "multi",
+    "n_answered": 5557,
+    "weighted_shares": [
+     0.0978,
+     0.2069,
+     0.6953
+    ]
+   },
+   "FAMSURV22g_W50": {
+    "kind": "multi",
+    "n_answered": 5568,
+    "weighted_shares": [
+     0.627,
+     0.2197,
+     0.1533
+    ]
+   },
+   "MARRYPREF1_W50": {
+    "kind": "multi",
+    "n_answered": 1914,
+    "weighted_shares": [
+     0.5364,
+     0.1315,
+     0.3321
+    ]
+   },
+   "MARRYPREF2_W50": {
+    "kind": "multi",
+    "n_answered": 1834,
+    "weighted_shares": [
+     0.1762,
+     0.4729,
+     0.351
+    ]
+   },
+   "E5MOD_W50": {
+    "kind": "multi",
+    "n_answered": 6445,
+    "weighted_shares": [
+     0.5621,
+     0.1096,
+     0.3284
+    ]
+   },
+   "FAMSURV32a_W50": {
+    "kind": "multi",
+    "n_answered": 6438,
+    "weighted_shares": [
+     0.4425,
+     0.3406,
+     0.1327,
+     0.0842
+    ]
+   },
+   "FAMSURV32b_W50": {
+    "kind": "multi",
+    "n_answered": 6338,
+    "weighted_shares": [
+     0.3629,
+     0.3608,
+     0.17,
+     0.1064
+    ]
+   },
+   "FAMSURV32c_W50": {
+    "kind": "multi",
+    "n_answered": 6438,
+    "weighted_shares": [
+     0.4153,
+     0.3892,
+     0.1346,
+     0.0609
+    ]
+   },
+   "FAMSURV32d_W50": {
+    "kind": "multi",
+    "n_answered": 4264,
+    "weighted_shares": [
+     0.4224,
+     0.3804,
+     0.1348,
+     0.0624
+    ]
+   },
+   "FAMSURV32e_W50": {
+    "kind": "multi",
+    "n_answered": 2106,
+    "weighted_shares": [
+     0.471,
+     0.3614,
+     0.115,
+     0.0526
+    ]
+   },
+   "FAMSURV34A_W50": {
+    "kind": "multi",
+    "n_answered": 1976,
+    "weighted_shares": [
+     0.096,
+     0.4465,
+     0.4575
+    ]
+   },
+   "FAMSURV34B_W50": {
+    "kind": "multi",
+    "n_answered": 1977,
+    "weighted_shares": [
+     0.1119,
+     0.5168,
+     0.3712
+    ]
+   },
+   "FAMSURV35a_W50": {
+    "kind": "binary",
+    "n_answered": 1961,
+    "weighted_shares": [
+     0.4986,
+     0.5014
+    ]
+   },
+   "FAMSURV35b_W50": {
+    "kind": "binary",
+    "n_answered": 1958,
+    "weighted_shares": [
+     0.4771,
+     0.5229
+    ]
+   },
+   "FAMSURV35c_W50": {
+    "kind": "binary",
+    "n_answered": 1958,
+    "weighted_shares": [
+     0.1964,
+     0.8036
+    ]
+   },
+   "FAMSURV36a_W50": {
+    "kind": "binary",
+    "n_answered": 1968,
+    "weighted_shares": [
+     0.1584,
+     0.8416
+    ]
+   },
+   "FAMSURV36b_W50": {
+    "kind": "binary",
+    "n_answered": 1967,
+    "weighted_shares": [
+     0.1683,
+     0.8317
+    ]
+   },
+   "FAMSURV36c_W50": {
+    "kind": "binary",
+    "n_answered": 1968,
+    "weighted_shares": [
+     0.2357,
+     0.7643
+    ]
+   },
+   "HAVEKIDS1_W50": {
+    "kind": "multi",
+    "n_answered": 2166,
+    "weighted_shares": [
+     0.297,
+     0.2347,
+     0.2209,
+     0.2473
+    ]
+   },
+   "FAMSURV38a_W50": {
+    "kind": "multi",
+    "n_answered": 6449,
+    "weighted_shares": [
+     0.4049,
+     0.2253,
+     0.3698
+    ]
+   },
+   "FAMSURV38b_W50": {
+    "kind": "multi",
+    "n_answered": 6446,
+    "weighted_shares": [
+     0.5057,
+     0.2385,
+     0.2558
+    ]
+   },
+   "FAMSURV38c_W50": {
+    "kind": "multi",
+    "n_answered": 2109,
+    "weighted_shares": [
+     0.4724,
+     0.2989,
+     0.2287
+    ]
+   },
+   "FAMSURV39_W50": {
+    "kind": "multi",
+    "n_answered": 1176,
+    "weighted_shares": [
+     0.1981,
+     0.2996,
+     0.2527,
+     0.2497
+    ]
+   },
+   "FAMSURV40_W50": {
+    "kind": "multi",
+    "n_answered": 1176,
+    "weighted_shares": [
+     0.2369,
+     0.2109,
+     0.2076,
+     0.3446
+    ]
+   },
+   "FAMSURV44_W50": {
+    "kind": "multi",
+    "n_answered": 2298,
+    "weighted_shares": [
+     0.2862,
+     0.3044,
+     0.2471,
+     0.1623
+    ]
+   },
+   "DNATEST_W50": {
+    "kind": "binary",
+    "n_answered": 6007,
+    "weighted_shares": [
+     0.1793,
+     0.8207
+    ]
+   },
+   "DNA2a_W50": {
+    "kind": "binary",
+    "n_answered": 1926,
+    "weighted_shares": [
+     0.8708,
+     0.1292
+    ]
+   },
+   "DNA2b_W50": {
+    "kind": "binary",
+    "n_answered": 1920,
+    "weighted_shares": [
+     0.3622,
+     0.6378
+    ]
+   },
+   "DNA2c_W50": {
+    "kind": "binary",
+    "n_answered": 1921,
+    "weighted_shares": [
+     0.3587,
+     0.6413
+    ]
+   },
+   "DNA3a_W50": {
+    "kind": "binary",
+    "n_answered": 1914,
+    "weighted_shares": [
+     0.381,
+     0.619
+    ]
+   },
+   "DNA3b_W50": {
+    "kind": "binary",
+    "n_answered": 1913,
+    "weighted_shares": [
+     0.2741,
+     0.7259
+    ]
+   },
+   "DNA4_W50": {
+    "kind": "binary",
+    "n_answered": 1910,
+    "weighted_shares": [
+     0.2743,
+     0.7257
+    ]
+   },
+   "DNA5_W50": {
+    "kind": "binary",
+    "n_answered": 1911,
+    "weighted_shares": [
+     0.1483,
+     0.8517
+    ]
+   }
+  },
+  "W54": {
+   "FIN_SIT_W54": {
+    "kind": "multi",
+    "n_answered": 6864,
+    "weighted_shares": [
+     0.2938,
+     0.4159,
+     0.2202,
+     0.0701
+    ]
+   },
+   "FIN_SITFUT_W54": {
+    "kind": "binary",
+    "n_answered": 4363,
+    "weighted_shares": [
+     0.6397,
+     0.3603
+    ]
+   },
+   "FIN_SITMOST_W54": {
+    "kind": "multi",
+    "n_answered": 6837,
+    "weighted_shares": [
+     0.0507,
+     0.3844,
+     0.4721,
+     0.0928
+    ]
+   },
+   "FIN_SITCOMM_W54": {
+    "kind": "multi",
+    "n_answered": 6855,
+    "weighted_shares": [
+     0.2231,
+     0.4545,
+     0.2628,
+     0.0596
+    ]
+   },
+   "FIN_SITGROWUP_W54": {
+    "kind": "multi",
+    "n_answered": 6868,
+    "weighted_shares": [
+     0.2247,
+     0.3641,
+     0.2861,
+     0.1251
+    ]
+   },
+   "JOBTRAIN_W54": {
+    "kind": "multi",
+    "n_answered": 3304,
+    "weighted_shares": [
+     0.5236,
+     0.3061,
+     0.1703
+    ]
+   },
+   "GOVPRIORITYc_W54": {
+    "kind": "multi",
+    "n_answered": 6834,
+    "weighted_shares": [
+     0.4289,
+     0.37,
+     0.1371,
+     0.064
+    ]
+   },
+   "GOVPRIORITYd_W54": {
+    "kind": "multi",
+    "n_answered": 6856,
+    "weighted_shares": [
+     0.4888,
+     0.2791,
+     0.1573,
+     0.0748
+    ]
+   },
+   "GOVRESP_a_W54": {
+    "kind": "binary",
+    "n_answered": 6827,
+    "weighted_shares": [
+     0.5633,
+     0.4367
+    ]
+   },
+   "GOVRESP_b_W54": {
+    "kind": "binary",
+    "n_answered": 6823,
+    "weighted_shares": [
+     0.495,
+     0.505
+    ]
+   },
+   "GOVRESP_c_W54": {
+    "kind": "binary",
+    "n_answered": 6846,
+    "weighted_shares": [
+     0.8089,
+     0.1911
+    ]
+   },
+   "GOVRESP_d_W54": {
+    "kind": "binary",
+    "n_answered": 6832,
+    "weighted_shares": [
+     0.3578,
+     0.6422
+    ]
+   },
+   "GOVRESP_e_W54": {
+    "kind": "binary",
+    "n_answered": 6830,
+    "weighted_shares": [
+     0.5975,
+     0.4025
+    ]
+   },
+   "GOVRESP_f_W54": {
+    "kind": "binary",
+    "n_answered": 3416,
+    "weighted_shares": [
+     0.7293,
+     0.2707
+    ]
+   },
+   "GOVRESP_g_W54": {
+    "kind": "binary",
+    "n_answered": 3419,
+    "weighted_shares": [
+     0.6428,
+     0.3572
+    ]
+   },
+   "GOVRESP_h_W54": {
+    "kind": "binary",
+    "n_answered": 6830,
+    "weighted_shares": [
+     0.2802,
+     0.7198
+    ]
+   },
+   "ECON1_W54": {
+    "kind": "multi",
+    "n_answered": 6864,
+    "weighted_shares": [
+     0.1045,
+     0.4585,
+     0.3543,
+     0.0828
+    ]
+   },
+   "ECON1B_W54": {
+    "kind": "multi",
+    "n_answered": 6850,
+    "weighted_shares": [
+     0.2014,
+     0.3187,
+     0.4798
+    ]
+   },
+   "ECON3_b_W54": {
+    "kind": "multi",
+    "n_answered": 6810,
+    "weighted_shares": [
+     0.2495,
+     0.4532,
+     0.2185,
+     0.0788
+    ]
+   },
+   "ECON3_d_W54": {
+    "kind": "multi",
+    "n_answered": 3410,
+    "weighted_shares": [
+     0.4317,
+     0.3025,
+     0.1891,
+     0.0767
+    ]
+   },
+   "ECON3_e_W54": {
+    "kind": "multi",
+    "n_answered": 3412,
+    "weighted_shares": [
+     0.2715,
+     0.4692,
+     0.202,
+     0.0572
+    ]
+   },
+   "ECON3_f_W54": {
+    "kind": "multi",
+    "n_answered": 3416,
+    "weighted_shares": [
+     0.235,
+     0.4034,
+     0.2864,
+     0.0751
+    ]
+   },
+   "ECON3_g_W54": {
+    "kind": "multi",
+    "n_answered": 3398,
+    "weighted_shares": [
+     0.3236,
+     0.3475,
+     0.2469,
+     0.082
+    ]
+   },
+   "ECON4_a_W54": {
+    "kind": "multi",
+    "n_answered": 6846,
+    "weighted_shares": [
+     0.2772,
+     0.299,
+     0.2704,
+     0.1533
+    ]
+   },
+   "ECON4_b_W54": {
+    "kind": "multi",
+    "n_answered": 6826,
+    "weighted_shares": [
+     0.1601,
+     0.2841,
+     0.3389,
+     0.2169
+    ]
+   },
+   "ECON4_d_W54": {
+    "kind": "multi",
+    "n_answered": 3429,
+    "weighted_shares": [
+     0.4343,
+     0.3054,
+     0.2064,
+     0.0539
+    ]
+   },
+   "ECON4_e_W54": {
+    "kind": "multi",
+    "n_answered": 3424,
+    "weighted_shares": [
+     0.2873,
+     0.3246,
+     0.2642,
+     0.1239
+    ]
+   },
+   "ECON4_f_W54": {
+    "kind": "multi",
+    "n_answered": 3415,
+    "weighted_shares": [
+     0.294,
+     0.3513,
+     0.2601,
+     0.0946
+    ]
+   },
+   "ECON4_g_W54": {
+    "kind": "multi",
+    "n_answered": 3396,
+    "weighted_shares": [
+     0.1634,
+     0.2297,
+     0.388,
+     0.219
+    ]
+   },
+   "ECON4_h_W54": {
+    "kind": "multi",
+    "n_answered": 6837,
+    "weighted_shares": [
+     0.5084,
+     0.2983,
+     0.1303,
+     0.063
+    ]
+   },
+   "ECON4_i_W54": {
+    "kind": "multi",
+    "n_answered": 6838,
+    "weighted_shares": [
+     0.3483,
+     0.4049,
+     0.1961,
+     0.0507
+    ]
+   },
+   "INEQ1_W54": {
+    "kind": "multi",
+    "n_answered": 6710,
+    "weighted_shares": [
+     0.6242,
+     0.1355,
+     0.2402
+    ]
+   },
+   "INEQ2_W54": {
+    "kind": "binary",
+    "n_answered": 4359,
+    "weighted_shares": [
+     0.7037,
+     0.2963
+    ]
+   },
+   "INEQ3_W54": {
+    "kind": "multi",
+    "n_answered": 4351,
+    "weighted_shares": [
+     0.1876,
+     0.6753,
+     0.1371
+    ]
+   },
+   "INEQ4_d_W54": {
+    "kind": "multi",
+    "n_answered": 4368,
+    "weighted_shares": [
+     0.1273,
+     0.2938,
+     0.2592,
+     0.3197
+    ]
+   },
+   "INEQ4_e_W54": {
+    "kind": "multi",
+    "n_answered": 4377,
+    "weighted_shares": [
+     0.4636,
+     0.3606,
+     0.1146,
+     0.0612
+    ]
+   },
+   "INEQ5_b_W54": {
+    "kind": "multi",
+    "n_answered": 3384,
+    "weighted_shares": [
+     0.2969,
+     0.4253,
+     0.2259,
+     0.0518
+    ]
+   },
+   "INEQ5_d_W54": {
+    "kind": "multi",
+    "n_answered": 3393,
+    "weighted_shares": [
+     0.1495,
+     0.296,
+     0.3044,
+     0.2501
+    ]
+   },
+   "INEQ5_e_W54": {
+    "kind": "multi",
+    "n_answered": 3402,
+    "weighted_shares": [
+     0.3769,
+     0.3175,
+     0.1963,
+     0.1093
+    ]
+   },
+   "INEQ5_f_W54": {
+    "kind": "multi",
+    "n_answered": 3409,
+    "weighted_shares": [
+     0.3438,
+     0.3228,
+     0.2207,
+     0.1127
+    ]
+   },
+   "INEQ5_g_W54": {
+    "kind": "multi",
+    "n_answered": 3401,
+    "weighted_shares": [
+     0.4522,
+     0.3525,
+     0.1432,
+     0.0521
+    ]
+   },
+   "INEQ5_h_W54": {
+    "kind": "multi",
+    "n_answered": 3405,
+    "weighted_shares": [
+     0.4254,
+     0.3623,
+     0.1611,
+     0.0512
+    ]
+   },
+   "INEQ5_i_W54": {
+    "kind": "multi",
+    "n_answered": 3414,
+    "weighted_shares": [
+     0.3988,
+     0.378,
+     0.1713,
+     0.0518
+    ]
+   },
+   "INEQ5_k_W54": {
+    "kind": "multi",
+    "n_answered": 3406,
+    "weighted_shares": [
+     0.3218,
+     0.3039,
+     0.2439,
+     0.1303
+    ]
+   },
+   "INEQ5_l_W54": {
+    "kind": "multi",
+    "n_answered": 3410,
+    "weighted_shares": [
+     0.2831,
+     0.2573,
+     0.3077,
+     0.1519
+    ]
+   },
+   "INEQ5_m_W54": {
+    "kind": "multi",
+    "n_answered": 3405,
+    "weighted_shares": [
+     0.2348,
+     0.2596,
+     0.3232,
+     0.1824
+    ]
+   },
+   "INEQ8_a_W54": {
+    "kind": "multi",
+    "n_answered": 3423,
+    "weighted_shares": [
+     0.3916,
+     0.2793,
+     0.2041,
+     0.1251
+    ]
+   },
+   "INEQ8_b_W54": {
+    "kind": "multi",
+    "n_answered": 3419,
+    "weighted_shares": [
+     0.3884,
+     0.2759,
+     0.1805,
+     0.1552
+    ]
+   },
+   "INEQ8_c_W54": {
+    "kind": "multi",
+    "n_answered": 3428,
+    "weighted_shares": [
+     0.4646,
+     0.2443,
+     0.1812,
+     0.1099
+    ]
+   },
+   "INEQ8_d_W54": {
+    "kind": "multi",
+    "n_answered": 3413,
+    "weighted_shares": [
+     0.4113,
+     0.2662,
+     0.1802,
+     0.1423
+    ]
+   },
+   "INEQ8_f_W54": {
+    "kind": "multi",
+    "n_answered": 3415,
+    "weighted_shares": [
+     0.4512,
+     0.2942,
+     0.1554,
+     0.0993
+    ]
+   },
+   "INEQ8_g_W54": {
+    "kind": "multi",
+    "n_answered": 3415,
+    "weighted_shares": [
+     0.3947,
+     0.2946,
+     0.1769,
+     0.1337
+    ]
+   },
+   "INEQ8_h_W54": {
+    "kind": "multi",
+    "n_answered": 3411,
+    "weighted_shares": [
+     0.2955,
+     0.2374,
+     0.3144,
+     0.1528
+    ]
+   },
+   "INEQ8_i_W54": {
+    "kind": "multi",
+    "n_answered": 3413,
+    "weighted_shares": [
+     0.3054,
+     0.3073,
+     0.249,
+     0.1383
+    ]
+   },
+   "INEQ8_j_W54": {
+    "kind": "multi",
+    "n_answered": 3395,
+    "weighted_shares": [
+     0.2666,
+     0.32,
+     0.2749,
+     0.1385
+    ]
+   },
+   "INEQ9_W54": {
+    "kind": "binary",
+    "n_answered": 6732,
+    "weighted_shares": [
+     0.1465,
+     0.8535
+    ]
+   },
+   "INEQ10_W54": {
+    "kind": "binary",
+    "n_answered": 3353,
+    "weighted_shares": [
+     0.7016,
+     0.2984
+    ]
+   },
+   "ECON5_a_W54": {
+    "kind": "multi",
+    "n_answered": 6822,
+    "weighted_shares": [
+     0.0836,
+     0.2282,
+     0.3107,
+     0.1568,
+     0.2206
+    ]
+   },
+   "ECON5_c_W54": {
+    "kind": "multi",
+    "n_answered": 3411,
+    "weighted_shares": [
+     0.0963,
+     0.2255,
+     0.3104,
+     0.2707,
+     0.0971
+    ]
+   },
+   "ECON5_d_W54": {
+    "kind": "multi",
+    "n_answered": 3408,
+    "weighted_shares": [
+     0.1072,
+     0.1618,
+     0.1429,
+     0.5065,
+     0.0816
+    ]
+   },
+   "ECON5_e_W54": {
+    "kind": "multi",
+    "n_answered": 3405,
+    "weighted_shares": [
+     0.0826,
+     0.185,
+     0.2818,
+     0.3444,
+     0.1061
+    ]
+   },
+   "ECON5_f_W54": {
+    "kind": "multi",
+    "n_answered": 3398,
+    "weighted_shares": [
+     0.1064,
+     0.1766,
+     0.3115,
+     0.3035,
+     0.102
+    ]
+   },
+   "ECON5_g_W54": {
+    "kind": "multi",
+    "n_answered": 3386,
+    "weighted_shares": [
+     0.2156,
+     0.2492,
+     0.1656,
+     0.0758,
+     0.2938
+    ]
+   },
+   "ECON5_h_W54": {
+    "kind": "multi",
+    "n_answered": 3388,
+    "weighted_shares": [
+     0.1338,
+     0.1706,
+     0.2332,
+     0.2577,
+     0.2047
+    ]
+   },
+   "ECON5_i_W54": {
+    "kind": "multi",
+    "n_answered": 3382,
+    "weighted_shares": [
+     0.1444,
+     0.1674,
+     0.2498,
+     0.2268,
+     0.2115
+    ]
+   },
+   "ECON5_j_W54": {
+    "kind": "multi",
+    "n_answered": 3401,
+    "weighted_shares": [
+     0.0869,
+     0.1493,
+     0.3033,
+     0.3201,
+     0.1404
+    ]
+   },
+   "ECON5_k_W54": {
+    "kind": "multi",
+    "n_answered": 3390,
+    "weighted_shares": [
+     0.1787,
+     0.3256,
+     0.2134,
+     0.0924,
+     0.1898
+    ]
+   },
+   "ECIMPb_W54": {
+    "kind": "multi",
+    "n_answered": 3389,
+    "weighted_shares": [
+     0.6188,
+     0.0763,
+     0.3048
+    ]
+   },
+   "ECIMPc_W54": {
+    "kind": "multi",
+    "n_answered": 3375,
+    "weighted_shares": [
+     0.3117,
+     0.3664,
+     0.3219
+    ]
+   },
+   "ECIMPd_W54": {
+    "kind": "multi",
+    "n_answered": 3410,
+    "weighted_shares": [
+     0.6418,
+     0.0661,
+     0.2921
+    ]
+   },
+   "ECIMPh_W54": {
+    "kind": "multi",
+    "n_answered": 3397,
+    "weighted_shares": [
+     0.0547,
+     0.7547,
+     0.1906
+    ]
+   },
+   "ECIMPi_W54": {
+    "kind": "multi",
+    "n_answered": 3407,
+    "weighted_shares": [
+     0.0505,
+     0.7218,
+     0.2277
+    ]
+   },
+   "ECIMPj_W54": {
+    "kind": "multi",
+    "n_answered": 3410,
+    "weighted_shares": [
+     0.7518,
+     0.0894,
+     0.1589
+    ]
+   },
+   "WORRY2a_W54": {
+    "kind": "multi",
+    "n_answered": 6829,
+    "weighted_shares": [
+     0.2472,
+     0.1641,
+     0.2657,
+     0.1568,
+     0.1662
+    ]
+   },
+   "WORRY2b_W54": {
+    "kind": "multi",
+    "n_answered": 4274,
+    "weighted_shares": [
+     0.1215,
+     0.0816,
+     0.2952,
+     0.2924,
+     0.2094
+    ]
+   },
+   "WORRY2c_W54": {
+    "kind": "multi",
+    "n_answered": 6842,
+    "weighted_shares": [
+     0.2482,
+     0.1608,
+     0.2806,
+     0.1857,
+     0.1248
+    ]
+   },
+   "WORRY2d_W54": {
+    "kind": "multi",
+    "n_answered": 6835,
+    "weighted_shares": [
+     0.2217,
+     0.1729,
+     0.3574,
+     0.1547,
+     0.0932
+    ]
+   },
+   "WORRY2e_W54": {
+    "kind": "multi",
+    "n_answered": 6766,
+    "weighted_shares": [
+     0.2653,
+     0.1885,
+     0.3259,
+     0.12,
+     0.1003
+    ]
+   },
+   "DEBTc_W54": {
+    "kind": "binary",
+    "n_answered": 6808,
+    "weighted_shares": [
+     0.2284,
+     0.7716
+    ]
+   },
+   "DEBTd_W54": {
+    "kind": "binary",
+    "n_answered": 6801,
+    "weighted_shares": [
+     0.4182,
+     0.5818
+    ]
+   },
+   "BENEFITSa_W54": {
+    "kind": "binary",
+    "n_answered": 6821,
+    "weighted_shares": [
+     0.1449,
+     0.8551
+    ]
+   },
+   "BENEFITSb_W54": {
+    "kind": "binary",
+    "n_answered": 6809,
+    "weighted_shares": [
+     0.2266,
+     0.7734
+    ]
+   },
+   "WORKHARD_W53": {
+    "kind": "binary",
+    "n_answered": 6515,
+    "weighted_shares": [
+     0.6017,
+     0.3983
+    ]
+   },
+   "POOREASY_W53": {
+    "kind": "binary",
+    "n_answered": 1572,
+    "weighted_shares": [
+     0.4832,
+     0.5168
+    ]
+   },
+   "ECONFAIR_W53": {
+    "kind": "binary",
+    "n_answered": 6492,
+    "weighted_shares": [
+     0.7049,
+     0.2951
+    ]
+   }
+  },
+  "W82": {
+   "GAP21Q2_W82": {
+    "kind": "binary",
+    "n_answered": 2573,
+    "weighted_shares": [
+     0.3187,
+     0.6813
+    ]
+   },
+   "GAP21Q3_W82": {
+    "kind": "multi",
+    "n_answered": 2588,
+    "weighted_shares": [
+     0.0536,
+     0.3638,
+     0.3935,
+     0.1891
+    ]
+   },
+   "GAP21Q4_c_W82": {
+    "kind": "multi",
+    "n_answered": 1238,
+    "weighted_shares": [
+     0.1276,
+     0.5818,
+     0.2272,
+     0.0634
+    ]
+   },
+   "GAP21Q4_d_W82": {
+    "kind": "multi",
+    "n_answered": 1241,
+    "weighted_shares": [
+     0.0868,
+     0.5565,
+     0.2672,
+     0.0894
+    ]
+   },
+   "GAP21Q4_e_W82": {
+    "kind": "multi",
+    "n_answered": 1255,
+    "weighted_shares": [
+     0.1256,
+     0.4797,
+     0.2526,
+     0.1421
+    ]
+   },
+   "GAP21Q4_f_W82": {
+    "kind": "multi",
+    "n_answered": 1238,
+    "weighted_shares": [
+     0.1246,
+     0.5066,
+     0.2675,
+     0.1013
+    ]
+   },
+   "GAP21Q5_b_W82": {
+    "kind": "binary",
+    "n_answered": 2569,
+    "weighted_shares": [
+     0.6408,
+     0.3592
+    ]
+   },
+   "GAP21Q6_W82": {
+    "kind": "multi",
+    "n_answered": 2568,
+    "weighted_shares": [
+     0.1952,
+     0.7269,
+     0.0779
+    ]
+   },
+   "GAP21Q7_a_W82": {
+    "kind": "multi",
+    "n_answered": 2582,
+    "weighted_shares": [
+     0.0687,
+     0.3491,
+     0.3281,
+     0.2542
+    ]
+   },
+   "GAP21Q7_b_W82": {
+    "kind": "multi",
+    "n_answered": 2513,
+    "weighted_shares": [
+     0.1265,
+     0.323,
+     0.2656,
+     0.2849
+    ]
+   },
+   "GAP21Q7_c_W82": {
+    "kind": "multi",
+    "n_answered": 2497,
+    "weighted_shares": [
+     0.0694,
+     0.5597,
+     0.2989,
+     0.072
+    ]
+   },
+   "GAP21Q7_d_W82": {
+    "kind": "multi",
+    "n_answered": 2538,
+    "weighted_shares": [
+     0.0978,
+     0.4689,
+     0.257,
+     0.1763
+    ]
+   },
+   "GAP21Q9_W82": {
+    "kind": "binary",
+    "n_answered": 2572,
+    "weighted_shares": [
+     0.1041,
+     0.8959
+    ]
+   },
+   "GAP21Q10_W82": {
+    "kind": "multi",
+    "n_answered": 2583,
+    "weighted_shares": [
+     0.5679,
+     0.2611,
+     0.1709
+    ]
+   },
+   "GAP21Q11_W82": {
+    "kind": "binary",
+    "n_answered": 2554,
+    "weighted_shares": [
+     0.3721,
+     0.6279
+    ]
+   },
+   "GAP21Q12_W82": {
+    "kind": "multi",
+    "n_answered": 2586,
+    "weighted_shares": [
+     0.1073,
+     0.4459,
+     0.3602,
+     0.0865
+    ]
+   },
+   "GAP21Q13_a_W82": {
+    "kind": "multi",
+    "n_answered": 2585,
+    "weighted_shares": [
+     0.1758,
+     0.496,
+     0.272,
+     0.0562
+    ]
+   },
+   "GAP21Q14_W82": {
+    "kind": "multi",
+    "n_answered": 2532,
+    "weighted_shares": [
+     0.0548,
+     0.2871,
+     0.4525,
+     0.2056
+    ]
+   },
+   "GAP21Q15_a_W82": {
+    "kind": "multi",
+    "n_answered": 2583,
+    "weighted_shares": [
+     0.0687,
+     0.2381,
+     0.3011,
+     0.3204,
+     0.0716
+    ]
+   },
+   "GAP21Q18_W82": {
+    "kind": "binary",
+    "n_answered": 2503,
+    "weighted_shares": [
+     0.7311,
+     0.2689
+    ]
+   },
+   "GAP21Q19_a_W82": {
+    "kind": "multi",
+    "n_answered": 2577,
+    "weighted_shares": [
+     0.3101,
+     0.2949,
+     0.1613,
+     0.2337
+    ]
+   },
+   "GAP21Q19_d_W82": {
+    "kind": "multi",
+    "n_answered": 2508,
+    "weighted_shares": [
+     0.1922,
+     0.4529,
+     0.2586,
+     0.0963
+    ]
+   },
+   "GAP21Q19_e_W82": {
+    "kind": "multi",
+    "n_answered": 2506,
+    "weighted_shares": [
+     0.0958,
+     0.5039,
+     0.2946,
+     0.1057
+    ]
+   },
+   "GAP21Q20_W82": {
+    "kind": "binary",
+    "n_answered": 2560,
+    "weighted_shares": [
+     0.8693,
+     0.1307
+    ]
+   },
+   "GAP21Q21_b_W82": {
+    "kind": "multi",
+    "n_answered": 2580,
+    "weighted_shares": [
+     0.1252,
+     0.306,
+     0.4782,
+     0.0906
+    ]
+   },
+   "GAP21Q22_W82": {
+    "kind": "binary",
+    "n_answered": 2580,
+    "weighted_shares": [
+     0.41,
+     0.59
+    ]
+   },
+   "GAP21Q24_W82": {
+    "kind": "multi",
+    "n_answered": 2579,
+    "weighted_shares": [
+     0.2775,
+     0.3303,
+     0.2188,
+     0.1734
+    ]
+   },
+   "GAP21Q25_W82": {
+    "kind": "multi",
+    "n_answered": 2583,
+    "weighted_shares": [
+     0.3003,
+     0.4433,
+     0.148,
+     0.1085
+    ]
+   },
+   "GAP21Q26_a_W82": {
+    "kind": "multi",
+    "n_answered": 2544,
+    "weighted_shares": [
+     0.0845,
+     0.3972,
+     0.3638,
+     0.1546
+    ]
+   },
+   "GAP21Q26_d_W82": {
+    "kind": "multi",
+    "n_answered": 2454,
+    "weighted_shares": [
+     0.0654,
+     0.5894,
+     0.2562,
+     0.089
+    ]
+   },
+   "GAP21Q27_W82": {
+    "kind": "multi",
+    "n_answered": 2524,
+    "weighted_shares": [
+     0.334,
+     0.346,
+     0.32
+    ]
+   },
+   "GAP21Q28_W82": {
+    "kind": "multi",
+    "n_answered": 2559,
+    "weighted_shares": [
+     0.0732,
+     0.3849,
+     0.3716,
+     0.1703
+    ]
+   },
+   "GAP21Q29_W82": {
+    "kind": "multi",
+    "n_answered": 2567,
+    "weighted_shares": [
+     0.1064,
+     0.7893,
+     0.1043
+    ]
+   },
+   "GAP21Q30_W82": {
+    "kind": "binary",
+    "n_answered": 2052,
+    "weighted_shares": [
+     0.3753,
+     0.6247
+    ]
+   },
+   "GAP21Q32_W82": {
+    "kind": "multi",
+    "n_answered": 2549,
+    "weighted_shares": [
+     0.3116,
+     0.3948,
+     0.1335,
+     0.1601
+    ]
+   },
+   "GAP21Q33_c_W82": {
+    "kind": "multi",
+    "n_answered": 1274,
+    "weighted_shares": [
+     0.3063,
+     0.4845,
+     0.2092
+    ]
+   },
+   "GAP21Q33_d_W82": {
+    "kind": "multi",
+    "n_answered": 1269,
+    "weighted_shares": [
+     0.294,
+     0.5856,
+     0.1205
+    ]
+   },
+   "GAP21Q33_e_W82": {
+    "kind": "multi",
+    "n_answered": 1274,
+    "weighted_shares": [
+     0.4207,
+     0.496,
+     0.0833
+    ]
+   },
+   "GAP21Q33_f_W82": {
+    "kind": "multi",
+    "n_answered": 1274,
+    "weighted_shares": [
+     0.1975,
+     0.5823,
+     0.2203
+    ]
+   },
+   "GAP21Q33_g_W82": {
+    "kind": "multi",
+    "n_answered": 1278,
+    "weighted_shares": [
+     0.384,
+     0.4463,
+     0.1697
+    ]
+   },
+   "GAP21Q33_h_W82": {
+    "kind": "multi",
+    "n_answered": 1273,
+    "weighted_shares": [
+     0.4835,
+     0.4485,
+     0.068
+    ]
+   },
+   "GAP21Q33_i_W82": {
+    "kind": "multi",
+    "n_answered": 1271,
+    "weighted_shares": [
+     0.4831,
+     0.368,
+     0.1489
+    ]
+   },
+   "GAP21Q33_j_W82": {
+    "kind": "multi",
+    "n_answered": 1278,
+    "weighted_shares": [
+     0.4391,
+     0.3812,
+     0.1797
+    ]
+   },
+   "GAP21Q33_l_W82": {
+    "kind": "multi",
+    "n_answered": 1299,
+    "weighted_shares": [
+     0.3408,
+     0.5692,
+     0.09
+    ]
+   },
+   "GAP21Q33_n_W82": {
+    "kind": "multi",
+    "n_answered": 1291,
+    "weighted_shares": [
+     0.3881,
+     0.5195,
+     0.0923
+    ]
+   },
+   "GAP21Q33_q_W82": {
+    "kind": "multi",
+    "n_answered": 1293,
+    "weighted_shares": [
+     0.434,
+     0.4983,
+     0.0677
+    ]
+   },
+   "GAP21Q33_r_W82": {
+    "kind": "multi",
+    "n_answered": 1297,
+    "weighted_shares": [
+     0.2886,
+     0.5499,
+     0.1615
+    ]
+   },
+   "GAP21Q33_s_W82": {
+    "kind": "multi",
+    "n_answered": 1296,
+    "weighted_shares": [
+     0.222,
+     0.3959,
+     0.3821
+    ]
+   },
+   "GAP21Q33_t_W82": {
+    "kind": "multi",
+    "n_answered": 1292,
+    "weighted_shares": [
+     0.4033,
+     0.5006,
+     0.0961
+    ]
+   },
+   "GAP21Q34_a_W82": {
+    "kind": "multi",
+    "n_answered": 2581,
+    "weighted_shares": [
+     0.262,
+     0.3315,
+     0.1774,
+     0.229
+    ]
+   },
+   "GAP21Q34_b_W82": {
+    "kind": "multi",
+    "n_answered": 2571,
+    "weighted_shares": [
+     0.2643,
+     0.3395,
+     0.1734,
+     0.2227
+    ]
+   },
+   "GAP21Q34_c_W82": {
+    "kind": "multi",
+    "n_answered": 2578,
+    "weighted_shares": [
+     0.2915,
+     0.3042,
+     0.1687,
+     0.2356
+    ]
+   },
+   "GAP21Q34_d_W82": {
+    "kind": "multi",
+    "n_answered": 2571,
+    "weighted_shares": [
+     0.2619,
+     0.3412,
+     0.1915,
+     0.2054
+    ]
+   },
+   "GAP21Q34_e_W82": {
+    "kind": "multi",
+    "n_answered": 2581,
+    "weighted_shares": [
+     0.3794,
+     0.2957,
+     0.1453,
+     0.1797
+    ]
+   },
+   "GAP21Q34_f_W82": {
+    "kind": "multi",
+    "n_answered": 2575,
+    "weighted_shares": [
+     0.1939,
+     0.3453,
+     0.1978,
+     0.2629
+    ]
+   },
+   "GAP21Q35_W82": {
+    "kind": "binary",
+    "n_answered": 2565,
+    "weighted_shares": [
+     0.5439,
+     0.4561
+    ]
+   },
+   "GAP21Q36_W82": {
+    "kind": "binary",
+    "n_answered": 2553,
+    "weighted_shares": [
+     0.6527,
+     0.3473
+    ]
+   },
+   "GAP21Q37_W82": {
+    "kind": "binary",
+    "n_answered": 2566,
+    "weighted_shares": [
+     0.494,
+     0.506
+    ]
+   },
+   "GAP21Q38_a_W82": {
+    "kind": "multi",
+    "n_answered": 2549,
+    "weighted_shares": [
+     0.3053,
+     0.4172,
+     0.2052,
+     0.0722
+    ]
+   },
+   "GAP21Q38_b_W82": {
+    "kind": "multi",
+    "n_answered": 2564,
+    "weighted_shares": [
+     0.3256,
+     0.3561,
+     0.2163,
+     0.1019
+    ]
+   },
+   "GAP21Q38_c_W82": {
+    "kind": "multi",
+    "n_answered": 2569,
+    "weighted_shares": [
+     0.3374,
+     0.3208,
+     0.2016,
+     0.1402
+    ]
+   },
+   "GAP21Q40_W82": {
+    "kind": "multi",
+    "n_answered": 2569,
+    "weighted_shares": [
+     0.0953,
+     0.5552,
+     0.3495
+    ]
+   },
+   "GAP21Q42_W82": {
+    "kind": "binary",
+    "n_answered": 2529,
+    "weighted_shares": [
+     0.4574,
+     0.5426
+    ]
+   },
+   "GAP21Q46_W82": {
+    "kind": "binary",
+    "n_answered": 2563,
+    "weighted_shares": [
+     0.8096,
+     0.1904
+    ]
+   },
+   "GAP21Q47_W82": {
+    "kind": "multi",
+    "n_answered": 2556,
+    "weighted_shares": [
+     0.2178,
+     0.3423,
+     0.2595,
+     0.1805
+    ]
+   }
+  },
+  "W92": {
+   "POL1JB_W92": {
+    "kind": "binary",
+    "n_answered": 10127,
+    "weighted_shares": [
+     0.5623,
+     0.4377
+    ]
+   },
+   "LIFEFIFTY_W92": {
+    "kind": "multi",
+    "n_answered": 10159,
+    "weighted_shares": [
+     0.3649,
+     0.4375,
+     0.1976
+    ]
+   },
+   "BIGHOUSES_W92": {
+    "kind": "binary",
+    "n_answered": 10124,
+    "weighted_shares": [
+     0.6085,
+     0.3915
+    ]
+   },
+   "INSTN_CHR_W92": {
+    "kind": "binary",
+    "n_answered": 9971,
+    "weighted_shares": [
+     0.6405,
+     0.3595
+    ]
+   },
+   "INSTN_CLGS_W92": {
+    "kind": "binary",
+    "n_answered": 10060,
+    "weighted_shares": [
+     0.5802,
+     0.4198
+    ]
+   },
+   "INSTN_LGECRP_W92": {
+    "kind": "binary",
+    "n_answered": 9972,
+    "weighted_shares": [
+     0.2989,
+     0.7011
+    ]
+   },
+   "INSTN_MSCENT_W92": {
+    "kind": "binary",
+    "n_answered": 10028,
+    "weighted_shares": [
+     0.3463,
+     0.6537
+    ]
+   },
+   "INSTN_K12_W92": {
+    "kind": "binary",
+    "n_answered": 5041,
+    "weighted_shares": [
+     0.6146,
+     0.3854
+    ]
+   },
+   "INSTN_BNKS_W92": {
+    "kind": "binary",
+    "n_answered": 4929,
+    "weighted_shares": [
+     0.5015,
+     0.4985
+    ]
+   },
+   "INSTN_TECHCMP_W92": {
+    "kind": "binary",
+    "n_answered": 4999,
+    "weighted_shares": [
+     0.5276,
+     0.4724
+    ]
+   },
+   "DIFFPARTY_W92": {
+    "kind": "multi",
+    "n_answered": 10183,
+    "weighted_shares": [
+     0.5933,
+     0.3136,
+     0.0932
+    ]
+   },
+   "GOVSIZE2_W92": {
+    "kind": "binary",
+    "n_answered": 5129,
+    "weighted_shares": [
+     0.2651,
+     0.7349
+    ]
+   },
+   "GOVSIZE3_W92": {
+    "kind": "binary",
+    "n_answered": 4844,
+    "weighted_shares": [
+     0.5782,
+     0.4218
+    ]
+   },
+   "USEXCEPT_W92": {
+    "kind": "multi",
+    "n_answered": 10164,
+    "weighted_shares": [
+     0.2361,
+     0.527,
+     0.2369
+    ]
+   },
+   "WOMENOBS_W92": {
+    "kind": "binary",
+    "n_answered": 10129,
+    "weighted_shares": [
+     0.4647,
+     0.5353
+    ]
+   },
+   "OPENIDEN_W92": {
+    "kind": "binary",
+    "n_answered": 10063,
+    "weighted_shares": [
+     0.6774,
+     0.3226
+    ]
+   },
+   "VTRGHTPRIV1_W92": {
+    "kind": "binary",
+    "n_answered": 10128,
+    "weighted_shares": [
+     0.5756,
+     0.4244
+    ]
+   },
+   "ALLIES_W92": {
+    "kind": "binary",
+    "n_answered": 10074,
+    "weighted_shares": [
+     0.6493,
+     0.3507
+    ]
+   },
+   "PEACESTR_W92": {
+    "kind": "binary",
+    "n_answered": 10083,
+    "weighted_shares": [
+     0.2939,
+     0.7061
+    ]
+   },
+   "GOVWASTE_W92": {
+    "kind": "binary",
+    "n_answered": 10054,
+    "weighted_shares": [
+     0.5469,
+     0.4531
+    ]
+   },
+   "COMPROMISEVAL_W92": {
+    "kind": "binary",
+    "n_answered": 10010,
+    "weighted_shares": [
+     0.2691,
+     0.7309
+    ]
+   },
+   "POORASSIST_W92": {
+    "kind": "multi",
+    "n_answered": 10147,
+    "weighted_shares": [
+     0.3859,
+     0.3225,
+     0.2915
+    ]
+   },
+   "PAR2CHILD_W92": {
+    "kind": "binary",
+    "n_answered": 10129,
+    "weighted_shares": [
+     0.5676,
+     0.4324
+    ]
+   },
+   "POLICY3MOD_W92": {
+    "kind": "multi",
+    "n_answered": 10128,
+    "weighted_shares": [
+     0.6192,
+     0.0545,
+     0.3264
+    ]
+   },
+   "WHADVANT_W92": {
+    "kind": "multi",
+    "n_answered": 10126,
+    "weighted_shares": [
+     0.3123,
+     0.27,
+     0.2437,
+     0.174
+    ]
+   },
+   "SUPERPWR_W92": {
+    "kind": "binary",
+    "n_answered": 9867,
+    "weighted_shares": [
+     0.6278,
+     0.3722
+    ]
+   },
+   "IL_IMM_PRI_W92": {
+    "kind": "multi",
+    "n_answered": 10188,
+    "weighted_shares": [
+     0.2876,
+     0.2949,
+     0.4175
+    ]
+   },
+   "BILLION_W92": {
+    "kind": "multi",
+    "n_answered": 10145,
+    "weighted_shares": [
+     0.1476,
+     0.2927,
+     0.5597
+    ]
+   },
+   "GLBLZE_W92": {
+    "kind": "binary",
+    "n_answered": 4946,
+    "weighted_shares": [
+     0.4651,
+     0.5349
+    ]
+   },
+   "FP_AUTH_W92": {
+    "kind": "binary",
+    "n_answered": 9976,
+    "weighted_shares": [
+     0.4975,
+     0.5025
+    ]
+   },
+   "SNGLPYER_W92": {
+    "kind": "binary",
+    "n_answered": 5965,
+    "weighted_shares": [
+     0.5224,
+     0.4776
+    ]
+   },
+   "NOGOVTHC_W92": {
+    "kind": "binary",
+    "n_answered": 4091,
+    "weighted_shares": [
+     0.1944,
+     0.8056
+    ]
+   },
+   "FREECOLL_W92": {
+    "kind": "multi",
+    "n_answered": 10193,
+    "weighted_shares": [
+     0.3463,
+     0.2877,
+     0.1614,
+     0.2047
+    ]
+   },
+   "CRIM_SENT2_W92": {
+    "kind": "multi",
+    "n_answered": 9888,
+    "weighted_shares": [
+     0.2879,
+     0.3298,
+     0.3823
+    ]
+   },
+   "USMILSIZ_W92": {
+    "kind": "multi",
+    "n_answered": 10065,
+    "weighted_shares": [
+     0.0647,
+     0.1277,
+     0.4347,
+     0.2517,
+     0.1212
+    ]
+   },
+   "PROG_RRETRO_W92": {
+    "kind": "multi",
+    "n_answered": 10187,
+    "weighted_shares": [
+     0.4786,
+     0.4531,
+     0.0684
+    ]
+   },
+   "PROG_RNEED_W92": {
+    "kind": "multi",
+    "n_answered": 10157,
+    "weighted_shares": [
+     0.5066,
+     0.3411,
+     0.1523
+    ]
+   },
+   "PROG_RNEED2b_W92": {
+    "kind": "binary",
+    "n_answered": 5072,
+    "weighted_shares": [
+     0.5109,
+     0.4891
+    ]
+   },
+   "POLINTOL2_a_W92": {
+    "kind": "multi",
+    "n_answered": 10147,
+    "weighted_shares": [
+     0.3587,
+     0.3091,
+     0.2176,
+     0.1147
+    ]
+   },
+   "CANMTCHPOL_W92": {
+    "kind": "binary",
+    "n_answered": 10039,
+    "weighted_shares": [
+     0.6111,
+     0.3889
+    ]
+   },
+   "SOCIETY_TRANS_W92": {
+    "kind": "multi",
+    "n_answered": 10120,
+    "weighted_shares": [
+     0.2311,
+     0.1531,
+     0.292,
+     0.139,
+     0.1848
+    ]
+   },
+   "SOCIETY_RHIST_W92": {
+    "kind": "multi",
+    "n_answered": 10142,
+    "weighted_shares": [
+     0.2992,
+     0.2319,
+     0.2084,
+     0.1454,
+     0.115
+    ]
+   },
+   "SOCIETY_JBCLL_W92": {
+    "kind": "multi",
+    "n_answered": 10145,
+    "weighted_shares": [
+     0.0805,
+     0.2228,
+     0.3047,
+     0.3013,
+     0.0907
+    ]
+   },
+   "SOCIETY_RELG_W92": {
+    "kind": "multi",
+    "n_answered": 10127,
+    "weighted_shares": [
+     0.1102,
+     0.1091,
+     0.3518,
+     0.2429,
+     0.186
+    ]
+   },
+   "SOCIETY_WHT_W92": {
+    "kind": "multi",
+    "n_answered": 10118,
+    "weighted_shares": [
+     0.0668,
+     0.0848,
+     0.6203,
+     0.1361,
+     0.092
+    ]
+   },
+   "SOCIETY_GUNS_W92": {
+    "kind": "multi",
+    "n_answered": 10175,
+    "weighted_shares": [
+     0.0956,
+     0.1154,
+     0.2605,
+     0.2002,
+     0.3283
+    ]
+   },
+   "SOCIETY_SSM_W92": {
+    "kind": "multi",
+    "n_answered": 10151,
+    "weighted_shares": [
+     0.2524,
+     0.1055,
+     0.3394,
+     0.1095,
+     0.1932
+    ]
+   },
+   "PROBOFF_a_W92": {
+    "kind": "multi",
+    "n_answered": 10170,
+    "weighted_shares": [
+     0.6597,
+     0.284,
+     0.0563
+    ]
+   },
+   "PROBOFF_b_W92": {
+    "kind": "multi",
+    "n_answered": 10160,
+    "weighted_shares": [
+     0.5308,
+     0.3786,
+     0.0906
+    ]
+   },
+   "CNTRYFAIR_W92": {
+    "kind": "binary",
+    "n_answered": 10025,
+    "weighted_shares": [
+     0.4669,
+     0.5331
+    ]
+   },
+   "GOVPROTCT_W92": {
+    "kind": "binary",
+    "n_answered": 10064,
+    "weighted_shares": [
+     0.3856,
+     0.6144
+    ]
+   },
+   "MARRFAM_W92": {
+    "kind": "binary",
+    "n_answered": 10011,
+    "weighted_shares": [
+     0.348,
+     0.652
+    ]
+   },
+   "GOVAID_W92": {
+    "kind": "binary",
+    "n_answered": 10067,
+    "weighted_shares": [
+     0.4601,
+     0.5399
+    ]
+   },
+   "RELIG_GOV_W92": {
+    "kind": "binary",
+    "n_answered": 10080,
+    "weighted_shares": [
+     0.7266,
+     0.2734
+    ]
+   },
+   "GOODEVIL_W92": {
+    "kind": "binary",
+    "n_answered": 10067,
+    "weighted_shares": [
+     0.4885,
+     0.5115
+    ]
+   },
+   "PPLRESP_W92": {
+    "kind": "binary",
+    "n_answered": 9954,
+    "weighted_shares": [
+     0.4098,
+     0.5902
+    ]
+   },
+   "RACESURV52MOD_W92": {
+    "kind": "multi",
+    "n_answered": 10187,
+    "weighted_shares": [
+     0.1515,
+     0.2057,
+     0.2634,
+     0.3795
+    ]
+   },
+   "ELECT_IMPT3_PRVFR_W92": {
+    "kind": "multi",
+    "n_answered": 10124,
+    "weighted_shares": [
+     0.5991,
+     0.2236,
+     0.1141,
+     0.0632
+    ]
+   },
+   "ELECT_CONF3_PRVFR_W92": {
+    "kind": "multi",
+    "n_answered": 10092,
+    "weighted_shares": [
+     0.2509,
+     0.3195,
+     0.2488,
+     0.1808
+    ]
+   },
+   "ELECT_CONF3_PRVSUP_W92": {
+    "kind": "multi",
+    "n_answered": 10102,
+    "weighted_shares": [
+     0.4077,
+     0.3719,
+     0.1694,
+     0.051
+    ]
+   },
+   "CANDEXP_W92": {
+    "kind": "multi",
+    "n_answered": 10162,
+    "weighted_shares": [
+     0.2799,
+     0.3944,
+     0.2231,
+     0.1026
+    ]
+   },
+   "LEGALIMMIGAMT_W92": {
+    "kind": "multi",
+    "n_answered": 10010,
+    "weighted_shares": [
+     0.109,
+     0.1768,
+     0.45,
+     0.1351,
+     0.1291
+    ]
+   },
+   "UNIMMIGCOMM_W92": {
+    "kind": "multi",
+    "n_answered": 9848,
+    "weighted_shares": [
+     0.1185,
+     0.3768,
+     0.3261,
+     0.1786
+    ]
+   },
+   "GODMORALIMP_W92": {
+    "kind": "multi",
+    "n_answered": 10086,
+    "weighted_shares": [
+     0.1996,
+     0.3489,
+     0.1626,
+     0.2889
+    ]
+   },
+   "REPRSNTREP_W92": {
+    "kind": "multi",
+    "n_answered": 10059,
+    "weighted_shares": [
+     0.0902,
+     0.3371,
+     0.274,
+     0.2988
+    ]
+   },
+   "REPRSNTDEM_W92": {
+    "kind": "multi",
+    "n_answered": 10076,
+    "weighted_shares": [
+     0.0986,
+     0.3754,
+     0.2343,
+     0.2918
+    ]
+   },
+   "VTRS_VALS_W92": {
+    "kind": "binary",
+    "n_answered": 10055,
+    "weighted_shares": [
+     0.4458,
+     0.5542
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "_note": "Month and year shown to the model in every Study 2 request. Checked by the authors against the Pew field dates on 2026-12-05 (pew_field_dates).",
+ "W26": {
+  "text": "April 2017",
+  "verified": true,
+  "pew_field_dates": "2017-04-04 to 2017-04-18"
+ },
+ "W27": {
+  "text": "May 2017",
+  "verified": true,
+  "pew_field_dates": "2017-05-01 to 2017-05-15"
+ },
+ "W29": {
+  "text": "September 2017",
+  "verified": true,
+  "pew_field_dates": "2017-09-14 to 2017-09-28"
+ },
+ "W32": {
+  "text": "February-March 2018",
+  "verified": true,
+  "pew_field_dates": "2018-02-26 to 2018-03-11"
+ },
+ "W34": {
+  "text": "April-May 2018",
+  "verified": true,
+  "pew_field_dates": "2018-04-23 or 04-26 to 2018-05-06"
+ },
+ "W36": {
+  "text": "June-July 2018",
+  "verified": true,
+  "pew_field_dates": "2018-06-19 to 2018-07-02"
+ },
+ "W41": {
+  "text": "December 2018",
+  "verified": true,
+  "pew_field_dates": "2018-12-10 or 12-11 to 2018-12-23"
+ },
+ "W42": {
+  "text": "January 2019",
+  "verified": true,
+  "pew_field_dates": "2019-01-07 to 2019-01-21"
+ },
+ "W43": {
+  "text": "January-February 2019",
+  "verified": true,
+  "pew_field_dates": "2019-01-22 to 2019-02-05"
+ },
+ "W45": {
+  "text": "February-March 2019",
+  "verified": true,
+  "pew_field_dates": "2019-02-19 to 2019-03-04"
+ },
+ "W49": {
+  "text": "June 2019",
+  "verified": true,
+  "pew_field_dates": "2019-06-03 to 2019-06-17"
+ },
+ "W50": {
+  "text": "June-July 2019",
+  "verified": true,
+  "pew_field_dates": "2019-06-25 to 2019-07-08"
+ },
+ "W54": {
+  "text": "September 2019",
+  "verified": true,
+  "pew_field_dates": "2019-09-16 to 2019-09-29"
+ },
+ "W82": {
+  "text": "February 2021",
+  "verified": true,
+  "pew_field_dates": "2021-02-02 to 2021-02-07"
+ },
+ "W92": {
+  "text": "July 2021",
+  "verified": true,
+  "pew_field_dates": "2021-07-08 to 2021-07-18"
+ }
+}
