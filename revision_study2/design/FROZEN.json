@@ -1,0 +1,29 @@
+{
+ "utc": "2026-12-05T10:14:36.727803+00:00",
+ "public_commit": "https://github.com/wuzengqing001225/jev-survey-distributions/commit/d3570a5ec17470dec037c72e785cf0efceb6fa84",
+ "sha256": {
+  "sample": "fe830ca0701ed8af5129bcd603f80a387c0fd9f0884301ed23fcac1db3d13fe0",
+  "requests": "8f7593126efa02d6093c4ca37774c43fd860be5d5d84a68ee49c3e9fc2b355af",
+  "schedule": "174cbb538fbb7e936e1fa7940da495ee7ffb53f9d3df9fdf730f7e7c73b070d7"
+ },
+ "all_design_sha256": {
+  "sample.json": "fe830ca0701ed8af5129bcd603f80a387c0fd9f0884301ed23fcac1db3d13fe0",
+  "requests.json": "8f7593126efa02d6093c4ca37774c43fd860be5d5d84a68ee49c3e9fc2b355af",
+  "schedule.json": "174cbb538fbb7e936e1fa7940da495ee7ffb53f9d3df9fdf730f7e7c73b070d7",
+  "frame.json": "06797d24bd591db8bebda5be06bef8c88c47c243fa3f392c872ab5ae8767de48",
+  "excluded_items.json": "a928f865090d27d623cb7e3b8cc57cfad327a5347b602f08fb88f44bfb9ac48d",
+  "field_periods.json": "2a616a2997376ce4815cccdf93a4dc01e3bfda8097ae9920468b9c42762d1f23"
+ },
+ "code_sha256": {
+  "s2_analyze.py": "4217632ec56d3a288a08c3b1bee6163021df62c2c5f3eca3ed3538a997ff6d5e",
+  "s2_common.py": "d0e2c7fbd66a8971e0d65fb623cb98d1dd749990d3f42a93bc6e4f61602f4ef3",
+  "s2_exclusions.py": "ab6cc41cd01c078125f3ac27ba077850a96d7a4eaca51665ecdf9bd5d574a2f6",
+  "s2_frame.py": "2dfc79ac57149ddc1aeed09f1623564f09e0e41c9f9f62de0342a6a7268ee4d2",
+  "s2_freeze.py": "06edd208cea81a708ff02c50757513e7eb41b556bd7c368c5f50e9fd8b3f7ac5",
+  "s2_requests.py": "2d00db2c1954c1abb03b29650457e08d84113e53340d5a1456cbbe2d251b18f8",
+  "s2_run.py": "91177da674ba1f7edd21e67396e4914e5f8ef94f79d81acfc3d92db63eed2ac6",
+  "s2_test.py": "7146517188258c4e6eee46af39f994a26bd6461040248c0dfdc849eb8c33a9de"
+ },
+ "protocol_sha256": "8429faf6c8a9b4b2d06e73c034a567253aef6f88cea6790633b38cea93f86dd3",
+ "models_sha256": "37b3434c636f97b7aa056bb18494339a74c1aa134b2035aff5239323a57be603"
+}
