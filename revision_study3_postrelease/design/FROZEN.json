@@ -1,0 +1,19 @@
+{
+ "utc": "2026-12-05T17:10:56.318316+00:00",
+ "public_commit": "https://github.com/wuzengqing001225/jev-survey-distributions/commit/78ac3de454c7f481e1d255f12eba9eb91c8e7c13",
+ "sha256": {
+  "sample": "9e3316d0b284c2a88b214623be8816c0cc14217ec2f59ba4c7456dde79d18de2",
+  "requests": "fb36c847447de6f1f6e4eebdbddd05595e5009a196b5ad8a58c0285fd0aee418",
+  "schedule": "7c4b0fc98133f9118d506a6f9a9ba8858abdf76e49d65af1634ac9bfc66c56c7"
+ },
+ "items_sha256": "0dec28759e9b2f44a28116e1f5785ea53e7d54cb81c53436212b0e63e785cc41",
+ "protocol_sha256": "5605f8868091bd7f9a2d21d7c85e151346296da688f381edab03646ffede87e0",
+ "code_sha256": {
+  "make_items.py": "b5f9ea7c097c5628a010c54031fea7d72345624da39df3b78a0786615e30890b",
+  "s3_analyze.py": "0158b7659cd53fe60d72e4337de36fb5394057481c05360c11efeb8a2add1bec",
+  "s3_design.py": "a04e6ffaebc43c77a91a0d3e6dbf26635c482cdd802c29687fa8ebb1c4d579b9",
+  "x_cost.py": "191874795f6a3483e9ca6489197ae1eac029089a81ecd2dcf2aa47e22f7a991b",
+  "x_run.py": "f900227c49ad7fc7b69b3a4e92f19041952b3bc10a1af7e8b4a2c80f8cd9f809"
+ },
+ "study2_request_code_sha256": "2d00db2c1954c1abb03b29650457e08d84113e53340d5a1456cbbe2d251b18f8"
+}
