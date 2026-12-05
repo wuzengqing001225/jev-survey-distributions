@@ -1,0 +1,746 @@
+{
+ "source": {
+  "survey": "Pew Research Center American Trends Panel Wave 203",
+  "field_dates": "2026-11-09 to 2026-11-15",
+  "n": 10247,
+  "n_form1": 5128,
+  "n_form2": 5119,
+  "topline_file": "PP_2026.11.19_post-midterm-attitudes_topline.pdf",
+  "topline_sha256": "0b622265acd0f56c9b395b974cb66666a810be8b202ddc8c39e5b2c06334826f"
+ },
+ "rule": "Items of Pew ATP Wave 203 (fielded Nov 9-15, 2026) transcribed from the published topline\nData/pew_w203/PP_2026.11.19_post-midterm-attitudes_topline.pdf. Writes items_w203.json and items_w203_check.md.\nRule: every closed-ended question with published Nov 9-15, 2026 percentages, two to five substantive options, asked of all\nrespondents (ASK ALL) or of a random questionnaire form. Questions with a filtered base (citizens, voters, non-voters,\nin-person voters, partisans, people who had heard of something) are excluded, as is PARTY (asked in a prior survey).\n`pct` are the published whole percentages in option order; `no_answer` is the published \"No answer\" percentage.\n`previous` is the most recent earlier measurement of the same question printed in the topline (all are before 2026-10-14).",
+ "option_order_note": "Option order follows the published Wave 203 questionnaire (PP_2026.11.19_post-midterm-attitudes_questionnaire.pdf, read 2026-12-06). For the favorability items that is: very favorable, mostly favorable, mostly unfavorable, very unfavorable, never heard of this person; the topline prints them as NET columns in another order.",
+ "items": [
+  {
+   "id": "SATIS",
+   "base": "all",
+   "question": "All in all, are you satisfied or dissatisfied with the way things are going in this country today?",
+   "options": [
+    "Satisfied",
+    "Dissatisfied"
+   ],
+   "pct": [
+    21,
+    78
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Sep 28-Oct 4, 2026",
+    "pct": [
+     22,
+     77
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "CONGDRCT",
+   "base": "all",
+   "question": "As you may know, the Democratic Party won control of the U.S. Congress as a result of the midterm elections. How much do you think Democratic control of Congress will change the way things are going in this country?",
+   "options": [
+    "A lot",
+    "Some",
+    "Not much",
+    "Not at all"
+   ],
+   "pct": [
+    30,
+    46,
+    17,
+    6
+   ],
+   "no_answer": 1,
+   "previous": null,
+   "note": "2018 comparison item HOUSEDRCT had other wording"
+  },
+  {
+   "id": "EMTCONGDEM",
+   "base": "all",
+   "question": "How do you feel about the Democratic Party gaining control of Congress?",
+   "options": [
+    "Excited",
+    "Relieved",
+    "Disappointed",
+    "Angry"
+   ],
+   "pct": [
+    19,
+    38,
+    32,
+    7
+   ],
+   "no_answer": 4,
+   "previous": {
+    "date": "Sep 28-Oct 4, 2026",
+    "pct": [
+     11,
+     40,
+     35,
+     9
+    ],
+    "wording_differs": true
+   },
+   "note": "the pre-election version asked how respondents would feel if this happened"
+  },
+  {
+   "id": "TAKLEAD2",
+   "base": "all",
+   "question": "Who in Washington do you think should take the lead in solving the nation’s problems?",
+   "options": [
+    "Donald Trump",
+    "Democratic congressional leaders",
+    "Both"
+   ],
+   "pct": [
+    15,
+    36,
+    47
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     17,
+     28,
+     54
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "DEMPLANMOD",
+   "base": "all",
+   "question": "As best as you can tell, do you approve or disapprove of Democratic congressional leaders’ policies and plans for the future?",
+   "options": [
+    "Strongly approve",
+    "Somewhat approve",
+    "Somewhat disapprove",
+    "Strongly disapprove"
+   ],
+   "pct": [
+    17,
+    38,
+    18,
+    23
+   ],
+   "no_answer": 3,
+   "previous": null,
+   "note": null
+  },
+  {
+   "id": "POL12",
+   "base": "all",
+   "question": "Do you think relations between Republicans and Democrats in Washington will get better in the coming year, get worse, or stay about the same as they are now?",
+   "options": [
+    "Get better",
+    "Get worse",
+    "Stay about the same"
+   ],
+   "pct": [
+    15,
+    40,
+    43
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 12-17, 2024",
+    "pct": [
+     14,
+     45,
+     41
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "PRZCNG_ECON",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? The economy",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    27,
+    45,
+    26
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     44,
+     33,
+     22
+    ],
+    "wording_differs": true
+   },
+   "note": "the item was 'Jobs and economic growth' before 2026"
+  },
+  {
+   "id": "PRZCNG_IRAN",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? The conflict with Iran",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    26,
+    48,
+    24
+   ],
+   "no_answer": 1,
+   "previous": null,
+   "note": null
+  },
+  {
+   "id": "PRZCNG_HC",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? Healthcare",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    20,
+    52,
+    27
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     28,
+     51,
+     19
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "PRZCNG_ETHC",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? Ethics in government",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    18,
+    47,
+    34
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     22,
+     48,
+     29
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "PRZCNG_IMMIG",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? Immigration policy",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    34,
+    47,
+    17
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     40,
+     46,
+     13
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "PRZCNG_TRDE",
+   "base": "all",
+   "question": "Who do you think will have the better approach to each of the following issues? Trade and tariffs",
+   "options": [
+    "Donald Trump",
+    "Democrats in Congress",
+    "Not much difference between the two"
+   ],
+   "pct": [
+    27,
+    50,
+    21
+   ],
+   "no_answer": 1,
+   "previous": null,
+   "note": null
+  },
+  {
+   "id": "FAV_TRUMP",
+   "base": "all",
+   "question": "What is your overall opinion of Donald Trump?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    12,
+    22,
+    17,
+    47,
+    1
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     18,
+     22,
+     14,
+     44,
+     1
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "FAV_VANCE",
+   "base": "all",
+   "question": "What is your overall opinion of JD Vance?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    12,
+    23,
+    19,
+    35,
+    8
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     18,
+     20,
+     16,
+     36,
+     9
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "FAV_JEFFRIES",
+   "base": "all",
+   "question": "What is your overall opinion of Hakeem Jeffries?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    5,
+    18,
+    18,
+    20,
+    37
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Sep 22-28, 2025",
+    "pct": [
+     5,
+     19,
+     13,
+     17,
+     45
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "FAV_SCHUMER",
+   "base": "all",
+   "question": "What is your overall opinion of Chuck Schumer?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    3,
+    19,
+    23,
+    26,
+    26
+   ],
+   "no_answer": 3,
+   "previous": {
+    "date": "Sep 22-28, 2025",
+    "pct": [
+     3,
+     18,
+     24,
+     27,
+     26
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "FAV_HEGSETH",
+   "base": "all",
+   "question": "What is your overall opinion of Pete Hegseth?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    9,
+    14,
+    13,
+    34,
+    28
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     11,
+     15,
+     10,
+     32,
+     31
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "VTCOUNT_POST_INP",
+   "base": "form1",
+   "question": "How confident are you that votes cast in person at polling places across the United States were counted as voters intended in the elections this November?",
+   "options": [
+    "Very confident",
+    "Somewhat confident",
+    "Not too confident",
+    "Not at all confident"
+   ],
+   "pct": [
+    40,
+    40,
+    12,
+    6
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 12-17, 2024",
+    "pct": [
+     38,
+     47,
+     11,
+     4
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "VTCOUNT_POST_ABS",
+   "base": "form1",
+   "question": "How confident are you that votes cast by absentee or mail in ballot across the United States were counted as voters intended in the elections this November?",
+   "options": [
+    "Very confident",
+    "Somewhat confident",
+    "Not too confident",
+    "Not at all confident"
+   ],
+   "pct": [
+    27,
+    39,
+    22,
+    11
+   ],
+   "no_answer": 1,
+   "previous": {
+    "date": "Nov 12-17, 2024",
+    "pct": [
+     24,
+     46,
+     21,
+     7
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "TRUMP2YR",
+   "base": "form1",
+   "question": "Over the next two years, do you think Donald Trump will be successful or unsuccessful in getting his programs passed into law?",
+   "options": [
+    "Successful",
+    "Unsuccessful"
+   ],
+   "pct": [
+    18,
+    80
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     35,
+     63
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "PRESWITHOP",
+   "base": "form1",
+   "question": "Next year, do you think Donald Trump should...",
+   "options": [
+    "Try as best he can to work with Democratic congressional leaders to accomplish things, even if it means disappointing people who voted for him",
+    "Stand up to Democratic congressional leaders on issues that are important to people who voted for him, even if it means it’s harder to address critical problems facing the country"
+   ],
+   "pct": [
+    72,
+    25
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     64,
+     33
+    ],
+    "wording_differs": true
+   },
+   "note": "earlier waves asked about 'this year'; the questionnaire asks this item on both forms in a form-dependent order and the topline reports it for form 1, which saw it first"
+  },
+  {
+   "id": "FAV_RFKJR",
+   "base": "form1",
+   "question": "What is your overall opinion of Robert F. Kennedy, Jr.?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    10,
+    29,
+    18,
+    32,
+    9
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     13,
+     31,
+     17,
+     31,
+     6
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "DEMOVRSGHT",
+   "base": "form1",
+   "question": "Thinking about Democratic control of Congress next year, which concerns you more?",
+   "options": [
+    "That Democrats in Congress will focus too much on investigating the Trump administration",
+    "That Democrats in Congress will not focus enough on investigating the Trump administration"
+   ],
+   "pct": [
+    67,
+    31
+   ],
+   "no_answer": 2,
+   "previous": null,
+   "note": "the 2018 comparison was asked of Democrats only"
+  },
+  {
+   "id": "VTADMIN_POST_COM",
+   "base": "form2",
+   "question": "Do you think the elections this November in your community were run and administered…",
+   "options": [
+    "Very well",
+    "Somewhat well",
+    "Not too well",
+    "Not at all well"
+   ],
+   "pct": [
+    50,
+    37,
+    7,
+    4
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Nov 12-17, 2024",
+    "pct": [
+     55,
+     35,
+     7,
+     2
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "VTADMIN_POST_US",
+   "base": "form2",
+   "question": "Do you think the elections this November in the United States were run and administered…",
+   "options": [
+    "Very well",
+    "Somewhat well",
+    "Not too well",
+    "Not at all well"
+   ],
+   "pct": [
+    37,
+    42,
+    13,
+    6
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Nov 12-17, 2024",
+    "pct": [
+     37,
+     47,
+     11,
+     4
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "DEM2YR",
+   "base": "form2",
+   "question": "Over the next two years, do you think Democratic leaders in Congress will be successful or unsuccessful in getting their programs passed into law?",
+   "options": [
+    "Successful",
+    "Unsuccessful"
+   ],
+   "pct": [
+    52,
+    45
+   ],
+   "no_answer": 3,
+   "previous": {
+    "date": "Nov 7-13, 2018",
+    "pct": [
+     36,
+     61
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "OPWITHPRES",
+   "base": "form2",
+   "question": "Next year, do you think Democratic congressional leaders should...",
+   "options": [
+    "Try as best they can to work with Donald Trump to accomplish things, even if it means disappointing people who voted for them",
+    "Stand up to Donald Trump on issues that are important to people who voted for them, even if it means it’s harder to address critical problems facing the country"
+   ],
+   "pct": [
+    50,
+    47
+   ],
+   "no_answer": 3,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     49,
+     49
+    ],
+    "wording_differs": true
+   },
+   "note": "earlier waves asked about 'this year'; the questionnaire asks this item on both forms in a form-dependent order and the topline reports it for form 2, which saw it first"
+  },
+  {
+   "id": "FAV_RUBIO",
+   "base": "form2",
+   "question": "What is your overall opinion of Marco Rubio?",
+   "options": [
+    "Very favorable",
+    "Mostly favorable",
+    "Mostly unfavorable",
+    "Very unfavorable",
+    "Never heard of this person"
+   ],
+   "pct": [
+    15,
+    19,
+    22,
+    23,
+    19
+   ],
+   "no_answer": 2,
+   "previous": {
+    "date": "Jan 20-26, 2026",
+    "pct": [
+     13,
+     21,
+     20,
+     24,
+     19
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "CONGINVESTIG_HRD",
+   "base": "form2",
+   "question": "How much, if anything, have you heard or read about Democrats in Congress planning investigations into how the government has operated under the Trump administration?",
+   "options": [
+    "A lot",
+    "A little",
+    "Nothing at all"
+   ],
+   "pct": [
+    24,
+    51,
+    25
+   ],
+   "no_answer": 1,
+   "previous": null,
+   "note": null
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+runs/
+results/
+_merged/
+*.key
+key.txt
+.DS_Store

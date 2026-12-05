@@ -1,0 +1,426 @@
+{
+ "seed": 20261212,
+ "source": {
+  "survey": "Pew Research Center American Trends Panel Wave 203",
+  "field_dates": "2026-11-09 to 2026-11-15",
+  "n": 10247,
+  "n_form1": 5128,
+  "n_form2": 5119,
+  "topline_file": "PP_2026.11.19_post-midterm-attitudes_topline.pdf",
+  "topline_sha256": "0b622265acd0f56c9b395b974cb66666a810be8b202ddc8c39e5b2c06334826f"
+ },
+ "items_sha256": "0dec28759e9b2f44a28116e1f5785ea53e7d54cb81c53436212b0e63e785cc41",
+ "units": [
+  {
+   "id": "P01",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "POL12",
+    "PRZCNG_ECON"
+   ],
+   "catalog": {
+    "POL12": {
+     "question": "Do you think relations between Republicans and Democrats in Washington will get better in the coming year, get worse, or stay about the same as they are now?",
+     "options": [
+      "Get better",
+      "Get worse",
+      "Stay about the same"
+     ]
+    },
+    "PRZCNG_ECON": {
+     "question": "Who do you think will have the better approach to each of the following issues? The economy",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P02",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "FAV_JEFFRIES",
+    "DEMPLANMOD"
+   ],
+   "catalog": {
+    "FAV_JEFFRIES": {
+     "question": "What is your overall opinion of Hakeem Jeffries?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    },
+    "DEMPLANMOD": {
+     "question": "As best as you can tell, do you approve or disapprove of Democratic congressional leaders’ policies and plans for the future?",
+     "options": [
+      "Strongly approve",
+      "Somewhat approve",
+      "Somewhat disapprove",
+      "Strongly disapprove"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P03",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "EMTCONGDEM",
+    "PRZCNG_HC"
+   ],
+   "catalog": {
+    "EMTCONGDEM": {
+     "question": "How do you feel about the Democratic Party gaining control of Congress?",
+     "options": [
+      "Excited",
+      "Relieved",
+      "Disappointed",
+      "Angry"
+     ]
+    },
+    "PRZCNG_HC": {
+     "question": "Who do you think will have the better approach to each of the following issues? Healthcare",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P04",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "PRZCNG_ETHC",
+    "FAV_VANCE"
+   ],
+   "catalog": {
+    "PRZCNG_ETHC": {
+     "question": "Who do you think will have the better approach to each of the following issues? Ethics in government",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    },
+    "FAV_VANCE": {
+     "question": "What is your overall opinion of JD Vance?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P05",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "TAKLEAD2",
+    "CONGDRCT"
+   ],
+   "catalog": {
+    "TAKLEAD2": {
+     "question": "Who in Washington do you think should take the lead in solving the nation’s problems?",
+     "options": [
+      "Donald Trump",
+      "Democratic congressional leaders",
+      "Both"
+     ]
+    },
+    "CONGDRCT": {
+     "question": "As you may know, the Democratic Party won control of the U.S. Congress as a result of the midterm elections. How much do you think Democratic control of Congress will change the way things are going in this country?",
+     "options": [
+      "A lot",
+      "Some",
+      "Not much",
+      "Not at all"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P06",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "SATIS",
+    "PRZCNG_IRAN"
+   ],
+   "catalog": {
+    "SATIS": {
+     "question": "All in all, are you satisfied or dissatisfied with the way things are going in this country today?",
+     "options": [
+      "Satisfied",
+      "Dissatisfied"
+     ]
+    },
+    "PRZCNG_IRAN": {
+     "question": "Who do you think will have the better approach to each of the following issues? The conflict with Iran",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P07",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "PRZCNG_IMMIG",
+    "FAV_HEGSETH"
+   ],
+   "catalog": {
+    "PRZCNG_IMMIG": {
+     "question": "Who do you think will have the better approach to each of the following issues? Immigration policy",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    },
+    "FAV_HEGSETH": {
+     "question": "What is your overall opinion of Pete Hegseth?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P08",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "FAV_TRUMP",
+    "FAV_SCHUMER"
+   ],
+   "catalog": {
+    "FAV_TRUMP": {
+     "question": "What is your overall opinion of Donald Trump?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    },
+    "FAV_SCHUMER": {
+     "question": "What is your overall opinion of Chuck Schumer?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "wave": "W203",
+   "base": "all",
+   "items": [
+    "PRZCNG_TRDE"
+   ],
+   "catalog": {
+    "PRZCNG_TRDE": {
+     "question": "Who do you think will have the better approach to each of the following issues? Trade and tariffs",
+     "options": [
+      "Donald Trump",
+      "Democrats in Congress",
+      "Not much difference between the two"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P10",
+   "wave": "W203",
+   "base": "form1",
+   "items": [
+    "TRUMP2YR",
+    "PRESWITHOP"
+   ],
+   "catalog": {
+    "TRUMP2YR": {
+     "question": "Over the next two years, do you think Donald Trump will be successful or unsuccessful in getting his programs passed into law?",
+     "options": [
+      "Successful",
+      "Unsuccessful"
+     ]
+    },
+    "PRESWITHOP": {
+     "question": "Next year, do you think Donald Trump should...",
+     "options": [
+      "Try as best he can to work with Democratic congressional leaders to accomplish things, even if it means disappointing people who voted for him",
+      "Stand up to Democratic congressional leaders on issues that are important to people who voted for him, even if it means it’s harder to address critical problems facing the country"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P11",
+   "wave": "W203",
+   "base": "form1",
+   "items": [
+    "DEMOVRSGHT",
+    "VTCOUNT_POST_ABS"
+   ],
+   "catalog": {
+    "DEMOVRSGHT": {
+     "question": "Thinking about Democratic control of Congress next year, which concerns you more?",
+     "options": [
+      "That Democrats in Congress will focus too much on investigating the Trump administration",
+      "That Democrats in Congress will not focus enough on investigating the Trump administration"
+     ]
+    },
+    "VTCOUNT_POST_ABS": {
+     "question": "How confident are you that votes cast by absentee or mail in ballot across the United States were counted as voters intended in the elections this November?",
+     "options": [
+      "Very confident",
+      "Somewhat confident",
+      "Not too confident",
+      "Not at all confident"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P12",
+   "wave": "W203",
+   "base": "form1",
+   "items": [
+    "FAV_RFKJR",
+    "VTCOUNT_POST_INP"
+   ],
+   "catalog": {
+    "FAV_RFKJR": {
+     "question": "What is your overall opinion of Robert F. Kennedy, Jr.?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    },
+    "VTCOUNT_POST_INP": {
+     "question": "How confident are you that votes cast in person at polling places across the United States were counted as voters intended in the elections this November?",
+     "options": [
+      "Very confident",
+      "Somewhat confident",
+      "Not too confident",
+      "Not at all confident"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P13",
+   "wave": "W203",
+   "base": "form2",
+   "items": [
+    "VTADMIN_POST_COM",
+    "OPWITHPRES"
+   ],
+   "catalog": {
+    "VTADMIN_POST_COM": {
+     "question": "Do you think the elections this November in your community were run and administered…",
+     "options": [
+      "Very well",
+      "Somewhat well",
+      "Not too well",
+      "Not at all well"
+     ]
+    },
+    "OPWITHPRES": {
+     "question": "Next year, do you think Democratic congressional leaders should...",
+     "options": [
+      "Try as best they can to work with Donald Trump to accomplish things, even if it means disappointing people who voted for them",
+      "Stand up to Donald Trump on issues that are important to people who voted for them, even if it means it’s harder to address critical problems facing the country"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P14",
+   "wave": "W203",
+   "base": "form2",
+   "items": [
+    "VTADMIN_POST_US",
+    "FAV_RUBIO"
+   ],
+   "catalog": {
+    "VTADMIN_POST_US": {
+     "question": "Do you think the elections this November in the United States were run and administered…",
+     "options": [
+      "Very well",
+      "Somewhat well",
+      "Not too well",
+      "Not at all well"
+     ]
+    },
+    "FAV_RUBIO": {
+     "question": "What is your overall opinion of Marco Rubio?",
+     "options": [
+      "Very favorable",
+      "Mostly favorable",
+      "Mostly unfavorable",
+      "Very unfavorable",
+      "Never heard of this person"
+     ]
+    }
+   }
+  },
+  {
+   "id": "P15",
+   "wave": "W203",
+   "base": "form2",
+   "items": [
+    "DEM2YR",
+    "CONGINVESTIG_HRD"
+   ],
+   "catalog": {
+    "DEM2YR": {
+     "question": "Over the next two years, do you think Democratic leaders in Congress will be successful or unsuccessful in getting their programs passed into law?",
+     "options": [
+      "Successful",
+      "Unsuccessful"
+     ]
+    },
+    "CONGINVESTIG_HRD": {
+     "question": "How much, if anything, have you heard or read about Democrats in Congress planning investigations into how the government has operated under the Trump administration?",
+     "options": [
+      "A lot",
+      "A little",
+      "Nothing at all"
+     ]
+    }
+   }
+  }
+ ]
+}
