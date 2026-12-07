@@ -25,8 +25,8 @@ freeze is listed in `revision_study3_postrelease/CHANGES_AFTER_FREEZE.md` and is
 | `kev-27b` | jaredpalmer/kev-27b v1.0 (commit af0e6d55), run locally | same interface | yes | 1 (deterministic), second response for 30 requests |
 | `openjev-27b` | openjev/openjev-MLX (commit ddbabafe), run locally | same interface | yes | 1 (deterministic), second response for 30 requests |
 | `jev-1.13` | jev-1.13.0, hosted | same interface | no, added afterwards | 3 |
-| `gpt-verbal` | gpt-6.2-sol, hosted | the model states a percentage for each option | no, added afterwards | 3 |
-| `claude-verbal` | claude-sonnet-5-5, hosted | the model states a percentage for each option | no, added afterwards | 3 |
+| `gpt-verbal` | gpt-6.2-sol, hosted | the model states a percentage for each option (reasoning effort low) | no, added afterwards | 3 |
+| `claude-verbal` | claude-sonnet-5-5, hosted | the model states a percentage for each option (reasoning not requested; the service returned a reasoning block in 7% of Study 2 and 32% of Study 3 responses) | no, added afterwards | 3 |
 | `llama-logprob` | Meta-Llama-3.1-8B-Instruct, 4-bit MLX build (commit 241a666d), run locally | next-token probabilities of the option letters | no, added afterwards | 1 (deterministic) |
 
 Exact settings are in `revision_study2/models.json` and `revision_study3_postrelease/models_extra.json`; the version
@@ -62,9 +62,10 @@ The order matters: the Study 2 analysis reads one file written by the offline an
 frozen `s2_analyze.py` unchanged; it only lets the location of the survey files be set and removes declined requests.
 (Called directly, the frozen code expects the survey files at `../../Data/opinionqa/human_resp` relative to
 `revision_study2/`, which is the authors' layout.) The committed `results/` folders and `.tex`/`.csv` files are the
-authors' outputs. Running the commands above in a fresh copy of this repository on a second machine (7 December 2026)
-reproduced every generated `.tex` and `.csv` file byte for byte and every result file except for the last digit of one
-floating-point value in each of three `units.json` files.
+authors' outputs. Running the commands above in a fresh copy of this repository (7 December 2026, on macOS and on
+Linux) reproduced every generated `.tex` and `.csv` file byte for byte. Result files written on the other system
+differ only in the last digits of some floating-point values; `revision_study2_report/compare_results.py` reports the
+largest difference after a rerun.
 
 `python3 revision_study2/s2_test.py` runs the whole Study 2 chain on synthetic data with a mock server and needs
 neither survey files nor a key.
@@ -98,5 +99,5 @@ the survey materials remain with their holders (see `THIRD_PARTY_NOTICES.md`). M
 Pre-specified: the Study 2 sample, requests, estimands E1-E7 and the three models `jev`, `kev-27b`, `openjev-27b`; the
 Study 3 questions, pairs, requests and readouts. Not pre-specified: the four sources added afterwards, the analyses in
 `revision_offline_A_20261204/` and `revision_study2_report/posthoc*.py`, and the changes listed in
-`CHANGES_AFTER_FREEZE.md`. The protocols were committed to this public repository; they were not registered with an
-external registry.
+`CHANGES_AFTER_FREEZE.md`. The protocols were committed to this public repository before the first request
+of each study.

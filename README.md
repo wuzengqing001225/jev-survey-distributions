@@ -27,7 +27,10 @@ quantity additionally uses the supplied human A marginal.
 
 Obtain the original OpinionQA human response files under the provider's terms.
 The upstream access instructions are at
-https://github.com/tatsu-lab/opinions_qa . The five directories must have this
+https://github.com/tatsu-lab/opinions_qa . The original datasets are published by
+Pew Research Center (https://www.pewresearch.org/american-trends-panel-datasets/);
+the page of each wave used here is listed in evidence/data_sources.json.
+The five directories must have this
 structure under a folder that you supply:
 
 ```text

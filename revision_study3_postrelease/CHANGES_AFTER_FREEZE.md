@@ -21,3 +21,9 @@ Design files (`design/`, `items_w203.json`) are unchanged; `x_run.py s3 run` ver
   abstention rule as `openai_verbal`. A reply in words only, with no number, now also counts as a decline (both verbal backends).
 - 2026-12-06, `x_run.py`: backend `mlx_logprob` and source `llama-logprob` added (Reviewer 1 names an open-weight LLM read through
   token probabilities). It uses the completion prompt already defined in the frozen `s2_run.py` and the whole vocabulary.
+- 2026-12-07, note on `claude-verbal`: the configuration text stored with each response says "no extended thinking". Precisely: the
+  requests did not ask for reasoning, and the service returned a reasoning block (empty text with a signature) in 565 of 8,226
+  Study 2 responses and 122 of 384 Study 3 responses. The stored responses are unchanged.
+- 2026-12-07, `revision_study2_report/`: text of the generated sections revised (release and cutoff dates of the added models,
+  comparison within multi-category questions, joint TV at known margins added to the table of added sources). No stored response
+  and no pre-specified readout changed.
