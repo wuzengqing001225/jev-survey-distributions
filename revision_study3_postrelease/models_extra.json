@@ -36,9 +36,29 @@
    "max_tokens_field": "max_completion_tokens",
    "max_output_tokens": 4000,
    "extra_body": {"reasoning_effort": "low"},
-   "deterministic": true,
+   "deterministic": false,
    "pause_seconds": 0.0,
    "timeout_seconds": 180,
-   "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; one response per request plus a second for 30 requests (the model is not deterministic; the single-response schedule is a cost decision)"
+   "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; three responses per request (raised from one on 2026-12-06 after the repeated requests differed by a median of 3 points on Wave 203 and 1 point on Study 2)"
+ },
+ "claude-verbal": {
+   "backend": "anthropic_verbal",
+   "base_url": "https://api.anthropic.com",
+   "model": "claude-sonnet-5-5",
+   "key_env": "CLAUDE_API_KEY",
+   "key_file": "~/Downloads/anthropic.key",
+   "temperature": null,
+   "max_output_tokens": 400,
+   "deterministic": false,
+   "pause_seconds": 0.0,
+   "timeout_seconds": 180,
+   "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request"
+ },
+ "llama-logprob": {
+   "backend": "mlx_logprob",
+   "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+   "base_url": "local",
+   "deterministic": true,
+   "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit 241a666dad6cb93c8ff213d39a7f34a36bf26db4), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
  }
 }

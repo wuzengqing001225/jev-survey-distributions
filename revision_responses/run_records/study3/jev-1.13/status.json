@@ -1,0 +1,12 @@
+{
+ "utc": "2026-12-05T17:17:32.245635+00:00",
+ "status": "complete",
+ "remaining": 0,
+ "responses": 384,
+ "attempts": 385,
+ "design": {
+  "sample": "9e3316d0b284c2a88b214623be8816c0cc14217ec2f59ba4c7456dde79d18de2",
+  "requests": "fb36c847447de6f1f6e4eebdbddd05595e5009a196b5ad8a58c0285fd0aee418",
+  "schedule": "7c4b0fc98133f9118d506a6f9a9ba8858abdf76e49d65af1634ac9bfc66c56c7"
+ }
+}

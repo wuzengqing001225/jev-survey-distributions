@@ -1,0 +1,234 @@
+{
+ "note": "Post hoc (not in PROTOCOL.md): what is the model's association worth when BOTH human margins are known?\nThis is the data-fusion setting: two surveys give the margins of A and B, and only the association is missing.\n - independence: r(a) h(b), the conventional conditional-independence completion;\n - raked model: the model's own joint u(a)q(b|a), or r(a)q(b|a), adjusted by iterative proportional fitting to the\n   reference margins of A and B (this keeps the model's odds ratios and removes its level error);\n - oracle: the full-cohort human table raked to the same margins (association known exactly).\nMargins come from the reference half; all tables are scored against the evaluation half. Writes posthoc_margins.json.",
+ "jev": {
+  "all_pairs": {
+   "n_directions": 218,
+   "tv_unadjusted_conditional": 0.1268890409989945,
+   "tv_independence": 0.05062641338257925,
+   "tv_raked_model": 0.05024936845297608,
+   "tv_oracle_association": 0.03458163677814689,
+   "share_raked_model_beats_independence": 0.5596330275229358,
+   "share_ci95": [
+    0.481651376146789,
+    0.6423165137614673
+   ],
+   "median_tv_gain_over_independence": 8.025883330079614e-05,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.1834862385321101,
+   "share_better_by_more_than_1pt_tv": 0.30275229357798167
+  },
+  "binary_pairs": {
+   "n_directions": 158,
+   "tv_unadjusted_conditional": 0.11865438512091389,
+   "tv_independence": 0.042244786420189605,
+   "tv_raked_model": 0.04200437882370586,
+   "tv_oracle_association": 0.02981977583965578,
+   "share_raked_model_beats_independence": 0.5822784810126582,
+   "share_ci95": [
+    0.4873417721518987,
+    0.6647151898734168
+   ],
+   "median_tv_gain_over_independence": 0.001209997073510636,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.1518987341772152,
+   "share_better_by_more_than_1pt_tv": 0.34177215189873417
+  },
+  "multicategory_pairs": {
+   "n_directions": 60,
+   "tv_unadjusted_conditional": 0.1396135934987105,
+   "tv_independence": 0.07066360759389329,
+   "tv_raked_model": 0.07396599120974925,
+   "tv_oracle_association": 0.04890447915234699,
+   "share_raked_model_beats_independence": 0.5,
+   "share_ci95": [
+    0.3333333333333333,
+    0.6666666666666666
+   ],
+   "median_tv_gain_over_independence": -0.0018236398526866593,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.26666666666666666,
+   "share_better_by_more_than_1pt_tv": 0.2
+  },
+  "binary_pairs_detectable_association": {
+   "n_directions": 86,
+   "tv_unadjusted_conditional": 0.1258436082984167,
+   "tv_independence": 0.05878661064972204,
+   "tv_raked_model": 0.043818100376253846,
+   "tv_oracle_association": 0.02594169026427143,
+   "share_raked_model_beats_independence": 0.7558139534883721,
+   "share_ci95": [
+    0.6395348837209303,
+    0.8604651162790697
+   ],
+   "median_tv_gain_over_independence": 0.013488869526386203,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.13953488372093023,
+   "share_better_by_more_than_1pt_tv": 0.5813953488372093
+  },
+  "binary_pairs_no_detectable_association": {
+   "n_directions": 72,
+   "tv_unadjusted_conditional": 0.1086803090448468,
+   "tv_independence": 0.03682599183783505,
+   "tv_raked_model": 0.04165427914004454,
+   "tv_oracle_association": 0.033822040991242606,
+   "share_raked_model_beats_independence": 0.375,
+   "share_ci95": [
+    0.25,
+    0.5138888888888888
+   ],
+   "median_tv_gain_over_independence": -2.0816681711721685e-17,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.16666666666666666,
+   "share_better_by_more_than_1pt_tv": 0.05555555555555555
+  }
+ },
+ "kev-27b": {
+  "all_pairs": {
+   "n_directions": 218,
+   "tv_unadjusted_conditional": 0.14517680819077633,
+   "tv_independence": 0.05062641338257925,
+   "tv_raked_model": 0.04997691284055056,
+   "tv_oracle_association": 0.03458163677814689,
+   "share_raked_model_beats_independence": 0.5412844036697247,
+   "share_ci95": [
+    0.45871559633027525,
+    0.6284403669724771
+   ],
+   "median_tv_gain_over_independence": 1.3877787807814457e-17,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.22018348623853212,
+   "share_better_by_more_than_1pt_tv": 0.25688073394495414
+  },
+  "binary_pairs": {
+   "n_directions": 158,
+   "tv_unadjusted_conditional": 0.13894357694787807,
+   "tv_independence": 0.042244786420189605,
+   "tv_raked_model": 0.04224478642018962,
+   "tv_oracle_association": 0.02981977583965578,
+   "share_raked_model_beats_independence": 0.5126582278481012,
+   "share_ci95": [
+    0.4177215189873418,
+    0.6139240506329114
+   ],
+   "median_tv_gain_over_independence": 6.938893903907228e-18,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.22784810126582278,
+   "share_better_by_more_than_1pt_tv": 0.2721518987341772
+  },
+  "multicategory_pairs": {
+   "n_directions": 60,
+   "tv_unadjusted_conditional": 0.1558415837655937,
+   "tv_independence": 0.07066360759389329,
+   "tv_raked_model": 0.07096970030886646,
+   "tv_oracle_association": 0.04890447915234699,
+   "share_raked_model_beats_independence": 0.6166666666666667,
+   "share_ci95": [
+    0.4666666666666667,
+    0.7666666666666667
+   ],
+   "median_tv_gain_over_independence": 0.00012598911373994104,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.2,
+   "share_better_by_more_than_1pt_tv": 0.21666666666666667
+  },
+  "binary_pairs_detectable_association": {
+   "n_directions": 86,
+   "tv_unadjusted_conditional": 0.15145488796802625,
+   "tv_independence": 0.05878661064972204,
+   "tv_raked_model": 0.04164119106829682,
+   "tv_oracle_association": 0.02594169026427143,
+   "share_raked_model_beats_independence": 0.6976744186046512,
+   "share_ci95": [
+    0.5697674418604651,
+    0.813953488372093
+   ],
+   "median_tv_gain_over_independence": 0.009004720992031253,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.20930232558139536,
+   "share_better_by_more_than_1pt_tv": 0.4883720930232558
+  },
+  "binary_pairs_no_detectable_association": {
+   "n_directions": 72,
+   "tv_unadjusted_conditional": 0.12552405449624632,
+   "tv_independence": 0.03682599183783505,
+   "tv_raked_model": 0.04224478642018962,
+   "tv_oracle_association": 0.033822040991242606,
+   "share_raked_model_beats_independence": 0.2916666666666667,
+   "share_ci95": [
+    0.16666666666666666,
+    0.4166666666666667
+   ],
+   "median_tv_gain_over_independence": -0.0006145333563340842,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.25,
+   "share_better_by_more_than_1pt_tv": 0.013888888888888888
+  }
+ },
+ "openjev-27b": {
+  "all_pairs": {
+   "n_directions": 218,
+   "tv_unadjusted_conditional": 0.19177976281308312,
+   "tv_independence": 0.05062641338257925,
+   "tv_raked_model": 0.07379352154452531,
+   "tv_oracle_association": 0.03458163677814689,
+   "share_raked_model_beats_independence": 0.2889908256880734,
+   "share_ci95": [
+    0.22006880733944956,
+    0.3669724770642202
+   ],
+   "median_tv_gain_over_independence": -0.012519651542454546,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.5229357798165137,
+   "share_better_by_more_than_1pt_tv": 0.2018348623853211
+  },
+  "binary_pairs": {
+   "n_directions": 158,
+   "tv_unadjusted_conditional": 0.18723409337533609,
+   "tv_independence": 0.042244786420189605,
+   "tv_raked_model": 0.06836104576754815,
+   "tv_oracle_association": 0.02981977583965578,
+   "share_raked_model_beats_independence": 0.2721518987341772,
+   "share_ci95": [
+    0.189873417721519,
+    0.35443037974683544
+   ],
+   "median_tv_gain_over_independence": -0.013747680553095701,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.5189873417721519,
+   "share_better_by_more_than_1pt_tv": 0.1962025316455696
+  },
+  "multicategory_pairs": {
+   "n_directions": 60,
+   "tv_unadjusted_conditional": 0.21641164795530726,
+   "tv_independence": 0.07066360759389329,
+   "tv_raked_model": 0.09503312934886658,
+   "tv_oracle_association": 0.04890447915234699,
+   "share_raked_model_beats_independence": 0.3333333333333333,
+   "share_ci95": [
+    0.2,
+    0.48333333333333334
+   ],
+   "median_tv_gain_over_independence": -0.011671128144921779,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.5333333333333333,
+   "share_better_by_more_than_1pt_tv": 0.21666666666666667
+  },
+  "binary_pairs_detectable_association": {
+   "n_directions": 86,
+   "tv_unadjusted_conditional": 0.16250970544666893,
+   "tv_independence": 0.05878661064972204,
+   "tv_raked_model": 0.07250235046395656,
+   "tv_oracle_association": 0.02594169026427143,
+   "share_raked_model_beats_independence": 0.4186046511627907,
+   "share_ci95": [
+    0.29069767441860467,
+    0.5581395348837209
+   ],
+   "median_tv_gain_over_independence": -0.004733762436832935,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.47674418604651164,
+   "share_better_by_more_than_1pt_tv": 0.3372093023255814
+  },
+  "binary_pairs_no_detectable_association": {
+   "n_directions": 72,
+   "tv_unadjusted_conditional": 0.2065888378062119,
+   "tv_independence": 0.03682599183783505,
+   "tv_raked_model": 0.06314550295553759,
+   "tv_oracle_association": 0.033822040991242606,
+   "share_raked_model_beats_independence": 0.09722222222222222,
+   "share_ci95": [
+    0.027777777777777776,
+    0.18055555555555555
+   ],
+   "median_tv_gain_over_independence": -0.019338478012343303,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.5694444444444444,
+   "share_better_by_more_than_1pt_tv": 0.027777777777777776
+  }
+ }
+}

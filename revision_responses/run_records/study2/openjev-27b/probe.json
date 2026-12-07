@@ -1,0 +1,76 @@
+{
+ "utc": "2026-12-05T11:00:07.093930+00:00",
+ "model_config": "openjev-27b",
+ "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)",
+ "runtime": "helper/shim_mlx.py and helper/shim.py from openjev/openjev@1c341f65bfe5d50fdb935c71e9739c9e0938d6c4; mlx==0.32.2, mlx-lm==0.31.3, transformers==5.17.0; READOUT_T=0.85 READOUT_NOUL_T=1.829074 READOUT_NOUL_BIAS=0 READOUT_TARGETED=1 READOUT_INSTR_STYLE=pyrepr SHIM_STAGGER=1 (the constants published with this build)",
+ "coin": [
+  [
+   0.8131,
+   0.1869
+  ],
+  [
+   0.8131,
+   0.1869
+  ],
+  [
+   0.8131,
+   0.1869
+  ]
+ ],
+ "coin_as_returned": {
+  "Heads": 0.8131,
+  "Tails": 0.1869
+ },
+ "max_abs_difference": 0.0,
+ "seconds": [
+  1.02,
+  0.56,
+  0.55
+ ],
+ "card": {
+  "Hearts": 0.7449255074492551,
+  "Diamonds": 0.2296770322967703,
+  "Clubs": 0.014098590140985901,
+  "Spades": 0.0112988701129887
+ },
+ "first_response": {
+  "id": "shim-1796468405147",
+  "model": "openjev-MLX T=0.85 noul=1.829074,0.0 flags={\"perms\":1,\"stagger\":true,\"loop_break\":false,\"compact\":false,\"compact_cap\":0,\"layout\":\"\",\"pad\":0,\"targeted\":true,\"instr_style\":\"pyrepr\"} shim=shim.py@81a22f1b1b89",
+  "answers": {
+   "answer": {
+    "type": "choice",
+    "choice": "Heads",
+    "probabilities": {
+     "Heads": 0.8131,
+     "Tails": 0.1869
+    },
+    "confidence": 0.6263
+   }
+  },
+  "usage": {
+   "input_tokens": 112,
+   "output_tokens": 0
+  }
+ },
+ "server_info": {
+  "/v1/version": {
+   "model_dir": "openjev-MLX",
+   "T": 0.85,
+   "noul_t": 1.829074,
+   "noul_bias": 0.0,
+   "flags": {
+    "perms": 1,
+    "stagger": true,
+    "loop_break": false,
+    "compact": false,
+    "compact_cap": 0,
+    "layout": "",
+    "pad": 0,
+    "targeted": true,
+    "instr_style": "pyrepr"
+   },
+   "shim_file": "shim.py",
+   "shim_sha256": "81a22f1b1b8912a465059207ef9f60b7c6c16b4de6372305d867efbe38a1987a"
+  }
+ }
+}

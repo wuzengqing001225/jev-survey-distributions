@@ -1,0 +1,43 @@
+{
+ "utc": "2026-12-06T15:12:59.334453+00:00",
+ "model_config": "llama-logprob",
+ "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit FILL_IN), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template",
+ "runtime": null,
+ "coin": [
+  [
+   0.9366836565190454,
+   0.06331634348095462
+  ],
+  [
+   0.9366836565190454,
+   0.06331634348095462
+  ],
+  [
+   0.9366836565190454,
+   0.06331634348095462
+  ]
+ ],
+ "coin_as_returned": null,
+ "max_abs_difference": 0.0,
+ "seconds": [
+  284.47,
+  0.08,
+  0.08
+ ],
+ "card": {
+  "Hearts": 0.4003411366509151,
+  "Diamonds": 0.24876316213921057,
+  "Clubs": 0.09824784607230601,
+  "Spades": 0.2526478551375683
+ },
+ "first_response": {
+  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "option_letter_probabilities": [
+   0.6943600679408064,
+   0.04693616703485759
+  ],
+  "top_token": "A",
+  "top_token_probability": 0.6941424608230591
+ },
+ "server_info": {}
+}

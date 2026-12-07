@@ -1,0 +1,91 @@
+{
+ "utc": "2026-12-05T16:54:10.981391+00:00",
+ "model_config": "gpt",
+ "revision": "OpenAI chat completions, gpt-6-sol with reasoning effort none; first-token log probabilities of the option letters; temperature left at the service default",
+ "runtime": null,
+ "coin": [
+  [
+   0.99535688209081,
+   0.004643117909190031
+  ],
+  [
+   0.9969833191191121,
+   0.003016680880887912
+  ],
+  [
+   0.99535688209081,
+   0.004643117909190031
+  ]
+ ],
+ "coin_as_returned": null,
+ "max_abs_difference": 0.001626437028302119,
+ "seconds": [
+  2.23,
+  1.86,
+  1.46
+ ],
+ "card": {
+  "Hearts": 0.9994088966942621,
+  "Diamonds": 0.00019703443524595374,
+  "Clubs": 0.00019703443524595374,
+  "Spades": 0.00019703443524595374
+ },
+ "first_response": {
+  "id": "chatcmpl-ErnJObS6luj1kGloD8hYXZB6PV7Ch",
+  "object": "chat.completion",
+  "created": 1796489646,
+  "model": "gpt-6-sol",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "A",
+     "refusal": null,
+     "annotations": []
+    },
+    "logprobs": {
+     "content": [
+      {
+       "token": "A",
+       "logprob": -0.0046539306640625,
+       "bytes": [
+        65
+       ],
+       "top_logprobs": [
+        {
+         "token": "A",
+         "logprob": -0.0046539306640625,
+         "bytes": [
+          65
+         ]
+        }
+       ]
+      }
+     ],
+     "refusal": null
+    },
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 68,
+   "completion_tokens": 4,
+   "total_tokens": 72,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ },
+ "server_info": {}
+}

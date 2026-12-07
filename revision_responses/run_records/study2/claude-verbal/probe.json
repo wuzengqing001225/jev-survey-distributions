@@ -1,0 +1,67 @@
+{
+ "utc": "2026-12-06T09:54:00.973676+00:00",
+ "model_config": "claude-verbal",
+ "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request",
+ "runtime": null,
+ "coin": [
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "coin_as_returned": null,
+ "max_abs_difference": 0.0,
+ "seconds": [
+  0.73,
+  0.71,
+  0.64
+ ],
+ "card": {
+  "Hearts": 0.5,
+  "Diamonds": 0.5,
+  "Clubs": 0.0,
+  "Spades": 0.0
+ },
+ "first_response": {
+  "model": "claude-sonnet-5-5",
+  "id": "msg_011ChkGZZBs3h5TUSFVeMxsx",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"A\": 50, \"B\": 50}"
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 149,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 15,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  },
+  "diagnostics": null
+ },
+ "server_info": {}
+}

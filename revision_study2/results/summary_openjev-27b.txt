@@ -1,0 +1,13 @@
+openjev-27b: 145 units, 1 response(s) per request
+  E1 marginal error, median 16.3 pts; share above 10 pts 70.6%
+  E2 anchored pairs, median TV: conditional 19.2% | separate 19.0% | uniform 20.0% | oracle floor 3.3%
+     conditional beats separate in 52.8% and uniform in 47.7% of directions; above the floor's 95th percentile in 92.7% of pairs
+  E3 association: median |log OR error| 0.8; within human 95% interval 22.2%; same sign 65.8%; slope on human log OR 1.78
+     pairs with a detectable human association (54.4% of pairs): same sign 82.6%; within human interval 17.4%; median model/human log OR ratio 1.6
+  E4 coherence: median two-order TV 19.0%; total-probability gap 9.2 pts; range violations 40.5%; model-only joint TV 29.1%
+  E5 triples: median max order TV 31.3%; same-anchor order TV 10.0%; sequential beats separate in 42.1%
+     median TV: sequential 29.5% | separate 27.8% | uniform 24.0% | oracle floor 4.2%
+  E6 linked-respondent equivalent (TV), median 6.7   E7 association scale lambda, median 0.2; TV after recalibration 3.5%
+  sensitivity, median conditional TV: primary 19.2% | equal weights 18.2% | 20 other splits 18.9-19.7%
+  interface: 4% of responses have at most two decimals; 0.6% of probabilities are <=0.01 or >=0.99; rounded to two decimals: conditional TV 19.2%, median |log OR error| 0.75 (primary 0.76)
+  prompt variants: median range across wordings 17.0 pts vs across repeats 0.0 pts

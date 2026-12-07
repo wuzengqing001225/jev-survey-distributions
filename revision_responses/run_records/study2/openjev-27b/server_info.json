@@ -1,0 +1,28 @@
+[
+ {
+  "utc": "2026-12-05T11:00:07.184180+00:00",
+  "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)",
+  "runtime": "helper/shim_mlx.py and helper/shim.py from openjev/openjev@1c341f65bfe5d50fdb935c71e9739c9e0938d6c4; mlx==0.32.2, mlx-lm==0.31.3, transformers==5.17.0; READOUT_T=0.85 READOUT_NOUL_T=1.829074 READOUT_NOUL_BIAS=0 READOUT_TARGETED=1 READOUT_INSTR_STYLE=pyrepr SHIM_STAGGER=1 (the constants published with this build)",
+  "info": {
+   "/v1/version": {
+    "model_dir": "openjev-MLX",
+    "T": 0.85,
+    "noul_t": 1.829074,
+    "noul_bias": 0.0,
+    "flags": {
+     "perms": 1,
+     "stagger": true,
+     "loop_break": false,
+     "compact": false,
+     "compact_cap": 0,
+     "layout": "",
+     "pad": 0,
+     "targeted": true,
+     "instr_style": "pyrepr"
+    },
+    "shim_file": "shim.py",
+    "shim_sha256": "81a22f1b1b8912a465059207ef9f60b7c6c16b4de6372305d867efbe38a1987a"
+   }
+  }
+ }
+]

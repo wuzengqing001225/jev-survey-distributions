@@ -99,3 +99,7 @@ covered by MIT. Limited survey wording in the cached requests retains the
 original holders' rights. Read THIRD_PARTY_NOTICES.md before obtaining or
 reusing data. No credential, account file, local respondent list, raw microdata,
 private path, internal research log, or manuscript draft is part of this release.
+
+## Revision materials
+
+The studies added for the revised manuscript are described in REVISION_README.md.

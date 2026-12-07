@@ -5,3 +5,4 @@ _merged/
 *.key
 key.txt
 .DS_Store
+last_invalid_response.json

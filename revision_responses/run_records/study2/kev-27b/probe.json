@@ -1,0 +1,119 @@
+{
+ "utc": "2026-12-05T13:00:12.435930+00:00",
+ "model_config": "kev-27b",
+ "revision": "jaredpalmer/kev-27b@v1.0 (Hub tag; resolved commit af0e6d551bdc2cc724f3e9d7a8bee1cd4fb8f7bf); base model reported by the server: Qwen/Qwen3.8-27B",
+ "runtime": "kev.serve from github.com/jaredpalmer/kev at git commit 0588f85f17efe63b02b759afce26e2a40e5fad52; bf16 through MLX on Apple Silicon, 128 GB; calibration temperature as stored in the checkpoint (model card: 1.32); KEV_TEMPERATURE and KEV_DTYPE not set",
+ "coin": [
+  [
+   0.5612,
+   0.4388
+  ],
+  [
+   0.5612,
+   0.4388
+  ],
+  [
+   0.5612,
+   0.4388
+  ]
+ ],
+ "coin_as_returned": {
+  "Heads": 0.5612,
+  "Tails": 0.4388
+ },
+ "max_abs_difference": 0.0,
+ "seconds": [
+  1.66,
+  0.29,
+  0.29
+ ],
+ "card": {
+  "Hearts": 0.44655534446555345,
+  "Diamonds": 0.49935006499350065,
+  "Clubs": 0.029397060293970604,
+  "Spades": 0.024697530246975304
+ },
+ "first_response": {
+  "model": "kev-latest",
+  "answers": {
+   "answer": {
+    "type": "choice",
+    "choice": "Heads",
+    "confidence": 0.1223,
+    "probabilities": {
+     "Heads": 0.5612,
+     "Tails": 0.4388
+    }
+   }
+  },
+  "usage": {
+   "input_tokens": 58,
+   "output_tokens": 55
+  },
+  "latency_ms": 1631.8
+ },
+ "server_info": {
+  "/v1/models": {
+   "models": [
+    {
+     "name": "kev-latest",
+     "description": "Kev pointer head on Qwen/Qwen3.8-27B, serving jaredpalmer/kev-27b@v1.0 at temperature 1.32",
+     "release_date": "2026-10-01",
+     "run": "jaredpalmer/kev-27b@v1.0",
+     "base": "Qwen/Qwen3.8-27B",
+     "lora": 0,
+     "device": "mps",
+     "backend": "mlx",
+     "dtype": "bfloat16",
+     "temperature": 1.319507910772894,
+     "max_state_tokens": 65536,
+     "truncate_states": false,
+     "cuda_graphs": null,
+     "prefix_cache": {
+      "size": 4,
+      "min_state_tokens": 0,
+      "max_tokens": 65536,
+      "hits": 2,
+      "misses": 2,
+      "cached_states": 2,
+      "oom_retries": 0
+     },
+     "batches": {
+      "count": 4,
+      "requests": 4,
+      "queued": 0
+     }
+    },
+    {
+     "name": "jev-latest",
+     "description": "Kev pointer head on Qwen/Qwen3.8-27B, serving jaredpalmer/kev-27b@v1.0 at temperature 1.32",
+     "release_date": "2026-10-01",
+     "run": "jaredpalmer/kev-27b@v1.0",
+     "base": "Qwen/Qwen3.8-27B",
+     "lora": 0,
+     "device": "mps",
+     "backend": "mlx",
+     "dtype": "bfloat16",
+     "temperature": 1.319507910772894,
+     "max_state_tokens": 65536,
+     "truncate_states": false,
+     "cuda_graphs": null,
+     "prefix_cache": {
+      "size": 4,
+      "min_state_tokens": 0,
+      "max_tokens": 65536,
+      "hits": 2,
+      "misses": 2,
+      "cached_states": 2,
+      "oom_retries": 0
+     },
+     "batches": {
+      "count": 4,
+      "requests": 4,
+      "queued": 0
+     }
+    }
+   ]
+  }
+ }
+}

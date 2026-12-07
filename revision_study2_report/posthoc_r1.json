@@ -1,0 +1,78 @@
+{
+ "note": "Post hoc analyses added in revision (not in PROTOCOL.md; label as post hoc):\n(i) split-half noise floor: TV and log-odds-ratio difference between the two human halves;\n(ii) ONE-parameter recalibration of the conditional probabilities fitted on the reference half\n     (association scale lambda only, level unchanged), per task and as one global lambda per model;\n     and the other one-parameter choice (level shift delta only).\nWrites posthoc_r1.json.",
+ "split_half": {
+  "binary_pairs": {
+   "n": 79,
+   "tv_median": 0.0339215021514125,
+   "tv_q95": 0.07189076929576049,
+   "abs_logor_difference_median": 0.16159592287245894,
+   "abs_logor_difference_q95": 0.7335726739522723
+  },
+  "all_pairs_tv_median": 0.03906560708910817,
+  "multicategory_pairs_tv_median": 0.06427836365169243,
+  "triples_tv_median": 0.058506077922027465
+ },
+ "jev": {
+  "n_directions": 158,
+  "tv_unrecalibrated_median": 0.11865438512091389,
+  "scale_only_per_task": {
+   "tv_median": 0.10792218599675503,
+   "lambda_median": 0.825,
+   "share_lambda_below_1": 0.5443037974683544,
+   "share_tv_reduced_by_half": 0.06329113924050633,
+   "median_share_of_error_removed": 0.0022177468463785988
+  },
+  "scale_only_one_global_lambda": {
+   "lambda_global": 0.4,
+   "tv_median": 0.1159738727248365,
+   "share_of_directions_improved": 0.34810126582278483
+  },
+  "level_only_per_task": {
+   "tv_median": 0.041051556835166814,
+   "abs_delta_median": 0.5,
+   "median_share_of_error_removed": 0.5985572628217698
+  }
+ },
+ "kev-27b": {
+  "n_directions": 158,
+  "tv_unrecalibrated_median": 0.13894357694787807,
+  "scale_only_per_task": {
+   "tv_median": 0.12902699844673024,
+   "lambda_median": 0.575,
+   "share_lambda_below_1": 0.6139240506329114,
+   "share_tv_reduced_by_half": 0.03164556962025317,
+   "median_share_of_error_removed": 0.0014083426561046775
+  },
+  "scale_only_one_global_lambda": {
+   "lambda_global": 0.45,
+   "tv_median": 0.13636428617153024,
+   "share_of_directions_improved": 0.47468354430379744
+  },
+  "level_only_per_task": {
+   "tv_median": 0.0409745927517442,
+   "abs_delta_median": 0.6,
+   "median_share_of_error_removed": 0.6355520791085046
+  }
+ },
+ "openjev-27b": {
+  "n_directions": 158,
+  "tv_unrecalibrated_median": 0.18723409337533609,
+  "scale_only_per_task": {
+   "tv_median": 0.1442495522187839,
+   "lambda_median": 0.45,
+   "share_lambda_below_1": 0.6329113924050633,
+   "share_tv_reduced_by_half": 0.08860759493670886,
+   "median_share_of_error_removed": 0.02676848825569461
+  },
+  "scale_only_one_global_lambda": {
+   "lambda_global": 0.35,
+   "tv_median": 0.16380867391613407,
+   "share_of_directions_improved": 0.41139240506329117
+  },
+  "level_only_per_task": {
+   "tv_median": 0.06438661715798191,
+   "abs_delta_median": 0.875,
+   "median_share_of_error_removed": 0.5354584054265217
+  }
+ }
+}

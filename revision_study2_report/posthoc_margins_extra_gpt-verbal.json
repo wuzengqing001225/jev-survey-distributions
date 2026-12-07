@@ -1,0 +1,80 @@
+{
+ "note": "Post hoc (not in PROTOCOL.md): what is the model's association worth when BOTH human margins are known?\nThis is the data-fusion setting: two surveys give the margins of A and B, and only the association is missing.\n - independence: r(a) h(b), the conventional conditional-independence completion;\n - raked model: the model's own joint u(a)q(b|a), or r(a)q(b|a), adjusted by iterative proportional fitting to the\n   reference margins of A and B (this keeps the model's odds ratios and removes its level error);\n - oracle: the full-cohort human table raked to the same margins (association known exactly).\nMargins come from the reference half; all tables are scored against the evaluation half. Writes posthoc_margins.json.",
+ "gpt-verbal": {
+  "all_pairs": {
+   "n_directions": 218,
+   "tv_unadjusted_conditional": 0.07596183901913091,
+   "tv_independence": 0.05062641338257925,
+   "tv_raked_model": 0.047252028078533126,
+   "tv_oracle_association": 0.03458163677814689,
+   "share_raked_model_beats_independence": 0.6055045871559633,
+   "share_ci95": [
+    0.5321100917431193,
+    0.6834862385321101
+   ],
+   "median_tv_gain_over_independence": 0.0010886345105694632,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.17889908256880735,
+   "share_better_by_more_than_1pt_tv": 0.3119266055045872
+  },
+  "binary_pairs": {
+   "n_directions": 158,
+   "tv_unadjusted_conditional": 0.06453543044919638,
+   "tv_independence": 0.042244786420189605,
+   "tv_raked_model": 0.03950514177636845,
+   "tv_oracle_association": 0.02981977583965578,
+   "share_raked_model_beats_independence": 0.6012658227848101,
+   "share_ci95": [
+    0.5063291139240507,
+    0.6962025316455697
+   ],
+   "median_tv_gain_over_independence": 0.0011019830259159612,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.16455696202531644,
+   "share_better_by_more_than_1pt_tv": 0.3227848101265823
+  },
+  "multicategory_pairs": {
+   "n_directions": 60,
+   "tv_unadjusted_conditional": 0.10856283507476172,
+   "tv_independence": 0.07066360759389329,
+   "tv_raked_model": 0.07002392425875617,
+   "tv_oracle_association": 0.04890447915234699,
+   "share_raked_model_beats_independence": 0.6166666666666667,
+   "share_ci95": [
+    0.48333333333333334,
+    0.7333333333333333
+   ],
+   "median_tv_gain_over_independence": 0.0008085101803829257,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.21666666666666667,
+   "share_better_by_more_than_1pt_tv": 0.2833333333333333
+  },
+  "binary_pairs_detectable_association": {
+   "n_directions": 86,
+   "tv_unadjusted_conditional": 0.06233953942920263,
+   "tv_independence": 0.05878661064972204,
+   "tv_raked_model": 0.038628320079300296,
+   "tv_oracle_association": 0.02594169026427143,
+   "share_raked_model_beats_independence": 0.7906976744186046,
+   "share_ci95": [
+    0.6744186046511628,
+    0.8953488372093024
+   ],
+   "median_tv_gain_over_independence": 0.01387583831282901,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.1511627906976744,
+   "share_better_by_more_than_1pt_tv": 0.5813953488372093
+  },
+  "binary_pairs_no_detectable_association": {
+   "n_directions": 72,
+   "tv_unadjusted_conditional": 0.06720119228770369,
+   "tv_independence": 0.03682599183783505,
+   "tv_raked_model": 0.040070265390798054,
+   "tv_oracle_association": 0.033822040991242606,
+   "share_raked_model_beats_independence": 0.375,
+   "share_ci95": [
+    0.25,
+    0.5
+   ],
+   "median_tv_gain_over_independence": -2.0816681711721685e-17,
+   "share_raked_model_worse_by_more_than_1pt_tv": 0.18055555555555555,
+   "share_better_by_more_than_1pt_tv": 0.013888888888888888
+  }
+ }
+}

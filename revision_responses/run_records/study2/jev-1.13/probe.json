@@ -1,0 +1,55 @@
+{
+ "utc": "2026-12-05T16:37:34.819209+00:00",
+ "model_config": "jev-1.13",
+ "revision": "jev-1.13.0 (hosted; earlier release of the same service)",
+ "runtime": null,
+ "coin": [
+  [
+   0.95,
+   0.05
+  ],
+  [
+   0.95,
+   0.05
+  ],
+  [
+   0.95,
+   0.05
+  ]
+ ],
+ "coin_as_returned": {
+  "Heads": 0.95,
+  "Tails": 0.05
+ },
+ "max_abs_difference": 0.0,
+ "seconds": [
+  0.43,
+  0.25,
+  0.25
+ ],
+ "card": {
+  "Hearts": 0.71,
+  "Diamonds": 0.27,
+  "Clubs": 0.01,
+  "Spades": 0.01
+ },
+ "first_response": {
+  "model": "jev-1.13.0",
+  "answers": {
+   "answer": {
+    "type": "choice",
+    "choice": "Heads",
+    "confidence": 0.9,
+    "probabilities": {
+     "Heads": 0.95,
+     "Tails": 0.05
+    }
+   }
+  },
+  "usage": {
+   "input_tokens": 358,
+   "output_tokens": 34
+  }
+ },
+ "server_info": {}
+}

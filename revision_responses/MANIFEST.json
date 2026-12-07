@@ -1,0 +1,100 @@
+{
+ "study2_claude-verbal.jsonl.gz": {
+  "study": "study2",
+  "source": "claude-verbal",
+  "responses": 8226,
+  "sha256": "e3e1c86503d774b3d797b950a894225be1d0f90a172083a5efcb8b6b609d6ec1",
+  "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request"
+ },
+ "study2_gpt-verbal.jsonl.gz": {
+  "study": "study2",
+  "source": "gpt-verbal",
+  "responses": 8226,
+  "sha256": "6f1f207b1298587dc8bf42ea7edac03e58ba14833bb5e774fb50f8b830a55b00",
+  "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; three responses per request (raised from one on 2026-12-06 after the repeated requests differed by a median of 3 points on Wave 203 and 1 point on Study 2)"
+ },
+ "study2_jev.jsonl.gz": {
+  "study": "study2",
+  "source": "jev",
+  "responses": 8226,
+  "sha256": "13fd6c385f7c34a25f2d10d62bbdfc49d2cb1ebca101190d945eda6d66fc1dc1",
+  "revision": null
+ },
+ "study2_jev-1.13.jsonl.gz": {
+  "study": "study2",
+  "source": "jev-1.13",
+  "responses": 8226,
+  "sha256": "9f0701ae3883c26f088c5d2c02687453cceef65160bca99da1241d736f64e769",
+  "revision": "jev-1.13.0 (hosted; earlier release of the same service)"
+ },
+ "study2_kev-27b.jsonl.gz": {
+  "study": "study2",
+  "source": "kev-27b",
+  "responses": 2364,
+  "sha256": "23f80982c1d7b3b123389eaf34a3c6e490485694b6bac0e07f727e42bc29f1c9",
+  "revision": "jaredpalmer/kev-27b@v1.0 (Hub tag; resolved commit af0e6d551bdc2cc724f3e9d7a8bee1cd4fb8f7bf); base model reported by the server: Qwen/Qwen3.8-27B"
+ },
+ "study2_llama-logprob.jsonl.gz": {
+  "study": "study2",
+  "source": "llama-logprob",
+  "responses": 2364,
+  "sha256": "97fd320524ec6e33f8876c897fd0aea423c0d0be9bc5997648886a7298fb5465",
+  "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit 241a666dad6cb93c8ff213d39a7f34a36bf26db4), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
+ },
+ "study2_openjev-27b.jsonl.gz": {
+  "study": "study2",
+  "source": "openjev-27b",
+  "responses": 2364,
+  "sha256": "b6d46944fff26eccbe662924dae7b71be9a413542b63830ead81a5ca7e47b9b2",
+  "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)"
+ },
+ "study3_claude-verbal.jsonl.gz": {
+  "study": "study3",
+  "source": "claude-verbal",
+  "responses": 384,
+  "sha256": "85154555a344ed0f5cd45837b7cbbd1fb9dcf8772dba80d082f8ec25c838f10c",
+  "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request"
+ },
+ "study3_gpt-verbal.jsonl.gz": {
+  "study": "study3",
+  "source": "gpt-verbal",
+  "responses": 384,
+  "sha256": "8ee184a26750b65c791285f3530584d19a2f960929ad59e88a92d7179e0e8449",
+  "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; three responses per request (raised from one on 2026-12-06 after the repeated requests differed by a median of 3 points on Wave 203 and 1 point on Study 2)"
+ },
+ "study3_jev.jsonl.gz": {
+  "study": "study3",
+  "source": "jev",
+  "responses": 384,
+  "sha256": "dbd2f1e5c3ed140c6d7d73e0c61d944c3fbecc47c952a651386992d0f51b8aea",
+  "revision": null
+ },
+ "study3_jev-1.13.jsonl.gz": {
+  "study": "study3",
+  "source": "jev-1.13",
+  "responses": 384,
+  "sha256": "66942b6cbdc9871c992dd198e23df1a0583dc8cface427b55070b696b497a213",
+  "revision": "jev-1.13.0 (hosted; earlier release of the same service)"
+ },
+ "study3_kev-27b.jsonl.gz": {
+  "study": "study3",
+  "source": "kev-27b",
+  "responses": 158,
+  "sha256": "38742685ca1e731489d6000aecb4a8cde5bc26f08d65d1f25f6602fa33caa753",
+  "revision": "jaredpalmer/kev-27b@v1.0 (Hub tag; resolved commit af0e6d551bdc2cc724f3e9d7a8bee1cd4fb8f7bf); base model reported by the server: Qwen/Qwen3.8-27B"
+ },
+ "study3_llama-logprob.jsonl.gz": {
+  "study": "study3",
+  "source": "llama-logprob",
+  "responses": 158,
+  "sha256": "65d6d56a2b5ad3399f6cc85ae55c10a4bb5388f536be5a3e2416bb637f5ad233",
+  "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit 241a666dad6cb93c8ff213d39a7f34a36bf26db4), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
+ },
+ "study3_openjev-27b.jsonl.gz": {
+  "study": "study3",
+  "source": "openjev-27b",
+  "responses": 158,
+  "sha256": "bf93532f2764fcfa88a9792dfd56688f8867a9250910276c597fed06fcb1e276",
+  "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)"
+ }
+}

@@ -18,14 +18,22 @@ def q(x, f=np.median): return float(f(x)) if len(x) else None
 def analyze(model, runs=RUNS):
     A.RUNS = runs; probs = A.load_probs(model); sample = read_json(DESIGN / "sample.json"); items = {i["id"]: i for i in read_json(HERE / "items_w203.json")["items"]}
     nrep = min(3, min(len(v) for v in probs.values())); rows, pairs = [], []
+    absent = {k for k, v in probs.items() if not np.all(np.isfinite(v[:nrep]))}; dropped_items, dropped_pairs = [], []       # requests the model declined to answer
     for u in sample["units"]:
+        keys = [k for k in probs if k.startswith(u["id"] + "|")]
+        if any(k in absent for k in keys if "|u|" in k) or (len(u["items"]) == 2 and any(k in absent for k in keys)):
+            ok_items = [it for it in u["items"] if f"{u['id']}|masked|u|{it}" not in absent]
+            dropped_items += [it for it in u["items"] if it not in ok_items]
+            if len(u["items"]) == 2: dropped_pairs.append(u["id"])
+            u = dict(u, items=ok_items)                                   # keep the margins that were answered; the pair readouts need every request
+            if not ok_items: continue
         pr = A.getter(probs, u, "masked", nrep=nrep); um = {}
         for it in u["items"]:
             i = items[it]; h = share(i["pct"]); p = np.asarray(pr(f"u|{it}"), float); um[it] = p
             prev = None if not i["previous"] else tv(share(i["previous"]["pct"]), h)
             rows.append(dict(item=it, base=i["base"], k=len(h), has_earlier=bool(i["previous"]), earlier_wording_differs=bool(i["previous"] and i["previous"].get("wording_differs")),
                              human=[float(x) for x in h], model=[float(x) for x in p], error=tv(p, h), error_uniform=tv(np.ones(len(h)) / len(h), h), error_previous_value=prev))
-        if len(u["items"]) == 2:
+        if len(u["items"]) == 2 and u["id"] not in dropped_pairs:
             a, b = u["items"]; ka, kb = len(um[a]), len(um[b])
             cBA = np.stack([pr(f"c|{b}|{a}={v}") for v in range(ka)]); cAB = np.stack([pr(f"c|{a}|{b}={v}") for v in range(kb)])
             P1, P2 = um[a][:, None] * cBA, (um[b][:, None] * cAB).T
@@ -38,6 +46,7 @@ def analyze(model, runs=RUNS):
         E = read_json(s2)["estimands"]["all"]; ref = dict(E1_marginal_error_median=E["E1_marginal_error"]["median"], E1_share_over_10pts=E["E1_share_marginal_error_over_10pts"]["share"],
                                                          E4_two_order_tv_median=E["E4_bayes_tv"]["median"], E4_totprob_gap_median=E["E4_totprob_gap"]["median"])
     out = dict(model=model, responses_per_request=nrep, n_items=len(rows), n_pairs=len(pairs),
+               abstentions=dict(requests_declined=len(absent), requests_total=len(probs), items_without_margin=dropped_items, pairs_not_analyzed=dropped_pairs),
                M1=dict(error_median=q(e), error_mean=q(e, np.mean), share_over_10pts=float(np.mean(e > .10)), uniform_error_median=q(eu), share_model_better_than_uniform=float(np.mean(e < eu)),
                        items_without_earlier_measurement=dict(n=int(new.sum()), error_median=q(e[new]), uniform_error_median=q(eu[new])),
                        items_with_earlier_measurement=dict(n=int((~new).sum()), error_median=q(e[~new]), previous_value_error_median=q(ep), share_model_better_than_previous_value=float(np.mean(e[~new] < ep)))),
@@ -48,6 +57,8 @@ def analyze(model, runs=RUNS):
 def show(o):
     m1, m2 = o["M1"], o["M2"]; p = lambda x: "n/a" if x is None else f"{100 * x:.1f}"
     print(f"{o['model']}: {o['n_items']} items, {o['n_pairs']} pairs, {o['responses_per_request']} response(s) per request")
+    ab = o["abstentions"]
+    if ab["requests_declined"]: print(f"  the model declined {ab['requests_declined']} of {ab['requests_total']} requests; items without a margin: {ab['items_without_margin'] or 'none'}; pairs not analyzed: {len(ab['pairs_not_analyzed'])}")
     print(f"  M1 error against published shares: median {p(m1['error_median'])} pts (equal probabilities {p(m1['uniform_error_median'])}); above 10 pts in {p(m1['share_over_10pts'])}% of items; better than equal probabilities in {p(m1['share_model_better_than_uniform'])}%")
     a, b = m1["items_without_earlier_measurement"], m1["items_with_earlier_measurement"]
     print(f"     {a['n']} questions never published before: median {p(a['error_median'])} pts (equal probabilities {p(a['uniform_error_median'])})")

@@ -1,0 +1,14 @@
+jev: 145 units, 3 response(s) per request
+  E1 marginal error, median 11.0 pts; share above 10 pts 52.8%
+  E2 anchored pairs, median TV: conditional 12.7% | separate 13.6% | uniform 20.0% | oracle floor 3.3%
+     conditional beats separate in 57.8% and uniform in 65.1% of directions; above the floor's 95th percentile in 84.4% of pairs
+  E3 association: median |log OR error| 0.3; within human 95% interval 46.2%; same sign 67.7%; slope on human log OR 0.66
+     pairs with a detectable human association (54.4% of pairs): same sign 83.7%; within human interval 30.2%; median model/human log OR ratio 0.6
+  E4 coherence: median two-order TV 7.8%; total-probability gap 4.4 pts; range violations 50.0%; model-only joint TV 19.3%
+  E5 triples: median max order TV 15.7%; same-anchor order TV 6.2%; sequential beats separate in 49.5%
+     median TV: sequential 15.6% | separate 15.9% | uniform 24.0% | oracle floor 4.2%
+  E6 linked-respondent equivalent (TV), median 19.2   E7 association scale lambda, median 0.6; TV after recalibration 3.4%
+  sensitivity, median conditional TV: primary 12.7% | equal weights 13.1% | 20 other splits 11.9-13.2%
+  interface: 100% of responses have at most two decimals; 0.0% of probabilities are <=0.01 or >=0.99; rounded to two decimals: conditional TV 12.7%, median |log OR error| 0.30 (primary 0.30)
+  prompt variants: median range across wordings 9.0 pts vs across repeats 2.0 pts
+  repeats: median SD over 20 responses 1.5 pts; |mean of 3 - mean of 20| 0.5 pts

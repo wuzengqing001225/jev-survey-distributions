@@ -1,0 +1,13 @@
+kev-27b: 145 units, 1 response(s) per request
+  E1 marginal error, median 12.3 pts; share above 10 pts 56.1%
+  E2 anchored pairs, median TV: conditional 14.5% | separate 15.0% | uniform 20.0% | oracle floor 3.3%
+     conditional beats separate in 55.0% and uniform in 67.0% of directions; above the floor's 95th percentile in 80.7% of pairs
+  E3 association: median |log OR error| 0.3; within human 95% interval 40.5%; same sign 69.0%; slope on human log OR 0.95
+     pairs with a detectable human association (54.4% of pairs): same sign 84.9%; within human interval 29.1%; median model/human log OR ratio 1.0
+  E4 coherence: median two-order TV 9.4%; total-probability gap 4.8 pts; range violations 44.3%; model-only joint TV 20.7%
+  E5 triples: median max order TV 17.1%; same-anchor order TV 7.4%; sequential beats separate in 48.1%
+     median TV: sequential 19.1% | separate 20.2% | uniform 24.0% | oracle floor 4.2%
+  E6 linked-respondent equivalent (TV), median 15.4   E7 association scale lambda, median 0.5; TV after recalibration 3.4%
+  sensitivity, median conditional TV: primary 14.5% | equal weights 14.6% | 20 other splits 14.3-15.5%
+  interface: 1% of responses have at most two decimals; 0.0% of probabilities are <=0.01 or >=0.99; rounded to two decimals: conditional TV 14.5%, median |log OR error| 0.34 (primary 0.35)
+  prompt variants: median range across wordings 8.6 pts vs across repeats 0.0 pts

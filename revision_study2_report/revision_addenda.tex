@@ -1,0 +1,169 @@
+\subsection{References and Baselines}
+\label{sec:study2refs}
+Three analyses were added after the Study~2 outputs had been collected (Table~\ref{tab:study2refs}). They use no further model output.
+
+\begin{table*}[t]
+\caption{References and baselines computed from the Study~2 outputs after they had been collected (medians over tasks). The recalibration rows use the 158 directions of the binary pairs; the last block uses all 218 directions and the reference margins of both answers.}
+\label{tab:study2refs}
+\centering\footnotesize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Readout & Jev 1.14.0 & Kev-27B & OpenJev 27B & Reference\\
+\midrule
+\multicolumn{5}{l}{\textit{Difference between the two halves of the respondents (binary pairs)}}\\
+Joint TV (\%) &  &  &  & 3.4\\
+Absolute log OR difference &  &  &  & 0.16\\
+Absolute log OR error of the model & 0.30 & 0.35 & 0.76 & \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\textit{One-parameter recalibration fitted on the reference half: joint TV (\%)}}\\
+Unadjusted conditional completion & 11.9 & 13.9 & 18.7 & \\
+Association scaled, one parameter per task & 10.8 & 12.9 & 14.4 & \\
+Association scaled, one parameter for all tasks & 11.6 & 13.6 & 16.4 & \\
+Level shifted, one parameter per task & 4.1 & 4.1 & 6.4 & \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\textit{Both human margins known: joint TV (\%)}}\\
+Independence & 5.1 & same & same & \\
+Model association (table adjusted to both margins) & 5.0 & 5.0 & 7.4 & 3.5$^{\ddagger}$\\
+Model better than independence (\% of directions) & 56 [48, 64] & 54 [46, 63] & 29 [22, 37] & \\
+\quad pairs with a detectable human association & 76 [64, 86] & 70 [57, 81] & 42 [29, 56] & \\
+\quad pairs without one & 38 [25, 51] & 29 [17, 42] & 10 [3, 18] & \\
+\bottomrule
+\multicolumn{5}{l}{$^{\ddagger}$The human association of the full cohort adjusted to the same margins.}
+\end{tabular}
+\end{table*}
+
+\textbf{Difference between two halves of the respondents.} The reference and evaluation halves differ by a median joint TV of 3.4\% over the binary pairs, close to the oracle floor, and by a median of 0.16 in the log OR (95th percentile 0.73). Jev's median absolute log OR error is 0.30, about twice the difference between two samples of respondents; it is 0.35 for Kev-27B and 0.76 for OpenJev.
+
+\textbf{One-parameter recalibration.} For each direction of each binary pair we fitted one parameter on the linked reference answers. Scaling the model's conditional log odds about their mean changes the association and leaves the level. It reduced Jev's median joint TV from 11.9\% to 10.8\%, and one scale shared by all tasks gave 11.6\%. Shifting the conditional log odds by a constant changes the level and leaves the association. It reduced the TV to 4.1\%. The error of conditional completion is therefore mostly an error of level, and shrinking the association does not remove it. The pattern is the same for the two open models.
+
+\textbf{Both margins known.} In data fusion the answer shares of both questions are known from separate surveys and only their association is missing; the conventional completion assumes independence. We adjusted the model's joint table to the reference shares of both answers by iterative proportional fitting, which keeps the model's odds ratios and removes its level error, and compared it with the independent table. Over all pairs Jev's association gave a median TV of 5.0\% against 5.1\% for independence, and was better in 56\% [48, 64] of directions; the human association adjusted in the same way gives 3.5\%. The value depends on whether respondents' answers are associated. In binary pairs with a detectable human association Jev was better than independence in 76\% [64, 86] of directions (median TV 4.4\% against 5.9\%, with 2.6\% for the human association). In pairs without one it was better in 38\%: there the model supplies an association that respondents do not have. Kev-27B behaved similarly (70\% in detectable pairs), and OpenJev was worse than independence overall (29\%).
+
+\textbf{Linked respondents and item type.} A conditional table estimated from 50, 100, 200 and 500 linked respondents has a median joint TV of 8.2\%, 6.3\%, 5.3\% and 4.5\%; Jev's conditional completion, at 12.7\%, corresponds to 19. For the 79 binary pairs Jev's conditional TV was 11.9\% (uniform completion 16.5\%; equivalent to 11 linked respondents), and for the 30 pairs with a multi-category item it was 14.0\% (uniform 24.9\%; equivalent to 64).
+
+\textbf{Survey design.} Respondent intervals resample respondents together with their weights. Unequal weights alone correspond to a Kish design effect of 2.0 (1.6 to 2.9 across the 15 waves), which the weighted resampling carries; the stratification and calibration of the panel are not in the public files and are not reflected in the intervals.
+
+These results place the selected cases of Section~\ref{sec:results}. The eight selected pairs have strong associations: their human odds ratios, taken in the direction above one, range from 2.4 to 8.4, against a median of 1.5 in the random sample. When the level is fixed by the human margins, a known answer helps in pairs of that kind and not in the others (76\% against 38\% above). Without that adjustment the difference nearly disappears: conditional completion was better than separate completion in 62\% of directions for pairs with a detectable association and in 57\% for the others, because the level error is larger than the association.
+
+\subsection{Other Probability Sources}
+Kev-27B and OpenJev are both fine-tuned from Qwen3.8-27B. To compare with models of another origin we added two general-purpose language models, GPT-6.2 and Claude Sonnet 5.5, after the pre-specified analysis. These services do not return usable option probabilities. The current GPT model does not expose token log probabilities, and for an earlier one (gpt-6-sol) the first-token probabilities were close to one-hot: for a fair coin it put 0.995 on the first option, and the letter of the second option was absent from the five tokens returned. We therefore asked each model to state the percentage of people choosing each option, with the same request content as for Jev and three responses per request (Table~\ref{tab:study2general}).
+
+\begin{table*}[t]
+\caption{Probability sources added after the pre-specified analysis, on the Study~2 tasks, with Jev repeated for comparison. Intervals are 95\% task-bootstrap intervals. $^{s}$The model states the percentage of people choosing each option (three responses per request, averaged). $^{t}$Next-token probabilities of the option letters, from a model run locally (one deterministic response).}
+\label{tab:study2general}
+\centering\footnotesize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Readout & Jev 1.14.0 & GPT-6.2$^{s}$ & Claude Sonnet 5.5$^{s}$ & Llama 3.1 8B$^{t}$\\
+\midrule
+Error of population-only probabilities, median (pp) & 11.0 [9.3, 12.4] & 5.8 [5.2, 6.5] & 7.2 [6.4, 8.4] & 22.1 [19.1, 24.5]\\
+Items with error above 10 pp (\%) & 53 [47, 59] & 29 [24, 34] & 37 [32, 42] & 77 [72, 81]\\
+Pair TV, conditional completion (\%) & 12.7 [11.2, 14.0] & 7.6 [6.7, 8.2] & 8.6 [7.6, 10.2] & 20.6 [18.8, 22.6]\\
+Conditional better than uniform (\% of directions) & 65 [59, 72] & 84 [79, 89] & 78 [72, 83] & 36 [30, 43]\\
+Pairs above the 95th percentile of the oracle floor (\%) & 84 [77, 91] & 62 [53, 72] & 73 [65, 82] & 93 [87, 97]\\
+Linked-respondent equivalent, median $n$ & 19 [10, 42] & 121 [56, 203] & 64 [24, 93] & 5 [5, 5]\\
+Slope of model on human log OR & 0.66 [0.50, 0.87] & 1.00 [0.89, 1.09] & 0.86 [0.77, 0.96] & 0.42 [0.32, 0.55]\\
+Inside the human 95\% interval, detectable pairs (\%) & 30 [21, 40] & 49 [38, 59] & 44 [34, 55] & 16 [9, 24]\\
+TV between the two orders of a pair (\%) & 7.8 [6.7, 9.0] & 5.4 [4.5, 6.8] & 6.5 [5.3, 7.6] & 16.8 [14.9, 18.0]\\
+Range violations (\% of binary directions) & 50 [42, 58] & 37 [29, 44] & 43 [35, 51] & 80 [74, 87]\\
+Largest TV among the six orders of a triple (\%) & 15.7 [13.8, 20.3] & 8.5 [7.5, 10.4] & 11.6 [9.6, 13.4] & 26.8 [25.3, 30.4]\\
+Triple TV, sequential completion (\%) & 15.6 [14.5, 17.2] & 11.0 [10.3, 12.0] & 11.8 [10.9, 12.4] & 27.5 [24.9, 29.8]\\
+Range across five wordings, median (pp) & 9.0 [7.7, 10.0] & 5.3 [4.3, 6.0] & 5.7 [5.0, 6.7] & 29.6 [26.5, 32.2]\\
+Both margins known: better than independence (\%) & 56 [48, 64] & 61 [53, 68] & 62 [54, 70] & 47 [39, 55]\\
+Both margins known: joint TV (\%; independence 5.1, true association 3.5) & 5.0 & 4.7 & 4.5 & 5.3\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The general-purpose models are closer to the answer shares than Jev: GPT-6.2 missed by a median of 5.8 pp and Claude Sonnet 5.5 by 7.2 pp, against 11.0 pp for Jev, and their conditional completions had a median TV of 7.6\% and 8.6\% against 12.7\%. This difference should be read with one caution. The surveys in Study~2 were published years before these models were released, and on Wave 203, whose results were published after their release, the error was 10.8 pp and 13.4 pp (Table~\ref{tab:study3}). Their advantage here is consistent with exposure to the published results, and the two cannot be separated with these data.
+
+The kinds of failure are the same as for Jev. GPT-6.2's conditional completion exceeded the 95th percentile of the oracle floor in 62\% of pairs (Claude Sonnet 5.5: 73\%), its log OR was inside the human interval for 49\% of detectable pairs (44\%), and its population-only probability lay outside the range of its own conditional probabilities in 37\% of binary directions (43\%). The differences between sources are mainly differences of level. The answer shares of single questions are what published survey results already provide; a simulation is needed for how answers combine. With both human margins fixed, the association supplied by GPT-6.2 was better than independence in 61\% of directions (Claude Sonnet 5.5: 62\%), against 56\% for Jev, with overlapping intervals (Table~\ref{tab:study2general}). No source returns a joint distribution that matches respondents within sampling error for most pairs.
+
+We also read an open-weight language model through its token probabilities. We ran Llama~3.1~8B locally and took the next-token probabilities of the option letters over the whole vocabulary (a median of 89\% of the probability fell on the option letters). This reading was further from respondents than every other source. Its median error was 22.1 pp, larger than that of equal probabilities (16.1 pp); its conditional completion was better than uniform completion in 36\% of directions; its population-only probability lay outside the range of its own conditional probabilities in 80\% of binary directions; and the same probability varied by a median of 29.6 pp across wordings. For this model, raw token probabilities are not a usable population distribution. It is one small model in a 4-bit build; larger open-weight models may behave differently.
+
+\subsection{A Survey Published After the Models Were Released}
+\label{sec:study3}
+The surveys used so far were public before the models were released. Jev and the two open decision models state no training cutoff; Claude Sonnet 5.5 states a training data cutoff of June 2026. The results of a survey fielded after a model's release cannot be in its training data. We therefore repeated the level and coherence readouts on American Trends Panel Wave 203, fielded November 9--15, 2026 ($N=10{,}247$), after the releases of Jev 1.14.0 (October 14, 2026) and Kev-27B. Respondent-level data for this wave are not public, so conditional accuracy and association cannot be checked; the published answer shares allow the level to be checked, and the coherence checks need no human data. The items are all 29 closed questions in the published topline with two to five options that were asked of all respondents or of a random half. They were paired at random into 14 pairs. Items, pairs, requests and readouts were fixed in a public commit before any request, and the request text is that of Study~2.
+
+\begin{table*}[t]
+\caption{A survey published after the models were released (American Trends Panel Wave 203, fielded November 9--15, 2026, results published November 19; 29 items, 14 pairs). Error is the TV between the population-only probabilities and the published shares, median over items. Assigning equal probability to every option gives 18.2 pp; repeating the most recent earlier published value gives 6.1 pp on the 23 items that have one. $^{a}$Weights published after the survey results, so not a post-release test. $^{b}$Added after the pre-specified analysis. $^{c}$Released on November 17, 2026, before the results were published.}
+\label{tab:study3}
+\centering\footnotesize
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Error (pp)} & \multicolumn{2}{c}{Better than (\% of items)} & \multicolumn{2}{c}{Coherence (\%)} & Requests\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Source & Study 2 & Wave 203 & equal prob. & last value & order TV & range viol. & declined\\
+\midrule
+Jev 1.14.0 & 11.0 & 18.6 & 48 & 13 & 12.3 & 50 & 0\\
+Kev-27B & 12.3 & 18.0 & 59 & 4 & 12.7 & 54 & 0\\
+OpenJev 27B$^{a}$ & 16.3 & 23.7 & 31 & 0 & 21.8 & 57 & 0\\
+GPT-6.2$^{b,c}$ & 5.8 & 10.8 & 76 & 22 & 9.8 & 36 & 13\\
+Claude Sonnet 5.5$^{b}$ & 7.2 & 13.4 & 76 & 13 & 13.0 & 36 & 0\\
+Llama 3.1 8B$^{b}$ & 22.1 & 20.8 & 31 & 9 & 15.7 & 86 & 0\\
+Jev 1.13.0$^{b}$ & 17.1 & 37.9 & 28 & 4 & 22.9 & 54 & 0\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Every source except the token-probability reading of Llama~3.1~8B was further from the published shares than in Study~2 (Table~\ref{tab:study3}); that reading was worse than equal probabilities in both. Jev missed by a median of 18.6 pp, about the error of assigning equal probability to every option (18.2 pp); relative to that reference its error rose from 0.68 in Study~2 to 1.02. Kev-27B was at the same level (18.0 pp). For the 23 questions that had been asked before, repeating the most recent published value has a median error of 6.1 pp, and Jev was better than that in 13\% of them. The conditional probabilities were no more consistent than before: the two orders of a pair differed by a median TV of 12.3\% for Jev (7.8\% in Study~2), and the population-only probability lay outside the range of the conditional probabilities in 50\% of directions.
+
+Two explanations cannot be separated. The models may have benefited from the published results of the earlier surveys, and the Wave 203 questions concern events after the models' release, which may be harder to anticipate. Wave 203 also has more questions with three to five options (23 of 29, against 57 of 326 in Study~2), which are harder for every source. Restricted to such questions, Jev's median error was 14.0 pp in Study~2 and 19.3 pp on Wave 203 (equal probabilities: 21.7 and 18.0 pp); the corresponding values are 14.5 and 17.5 pp for Kev-27B, 6.4 and 10.8 pp for GPT-6.2, and 9.9 and 13.4 pp for Claude Sonnet 5.5. The difference in question type therefore accounts for part of the rise and not all of it. Under either explanation, accuracy measured on surveys that predate a model overstates what it does on a new survey, which is the use the simulation is meant for.
+
+\subsection{The Preceding Jev Version}
+We ran the same requests on Jev 1.13.0, released one month before 1.14.0. Its population-only probabilities correlate at $r=0.94$ with those of 1.14.0 on the binary items but are more extreme: their median distance from 50\% is 26 pp, against 16 pp for 1.14.0 and 14 pp for respondents. Its median error was 17.1 pp in Study~2 and 37.9 pp on Wave 203, and the slope of its log ORs on the human ones was 1.28 [0.99, 1.66], against 0.66 [0.50, 0.87] for 1.14.0. The level error, the association error outside the human interval (21\% of detectable pairs inside) and the incompatible conditional probabilities (median two-order TV 12.5\%; all triples above 5\%) are present in both versions, but their size and the direction of the association error differ. Results for one version do not carry over to another.
+
+\subsection{What the New Evidence Changes}
+\label{sec:unchanged}
+\begin{table*}[t]
+\caption{Conclusions drawn from the selected cases and their status in the random sample (Jev 1.14.0).}
+\label{tab:unchanged}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}YY@{}}
+\toprule
+Conclusion from the selected cases & Random sample\\
+\midrule
+Population-only probabilities can misstate answer shares & Holds: median error 11.0 pp; above 10 pp for 53\% of items\\
+Recorded answers can improve prediction & Holds in direction, small in size: better than separate completion in 58\% of directions (62\% in pairs with a detectable association); with both margins fixed, better than independence in 76\% of such pairs\\
+Associations can be too strong or too weak & Holds: inside the human interval for 30\% of detectable pairs; both directions occur\\
+Large conditional errors occur & Holds: conditional completion above the 95th percentile of the oracle floor in 84\% of pairs\\
+Sequential completion has mixed effects & Holds: better than separate completion in 50\% of orders\\
+Reversing the completion order changes the joint distribution & Holds for every triple; range violations in 50\% of binary directions\\
+Results depend on how the request is written & Holds: 9.0 pp across wordings against 2.0 pp across identical requests\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+Table~\ref{tab:unchanged} lists the conclusions of the selected cases next to the random sample. All of them hold. The random sample adds their frequency and size, and one qualification: the gain from a known answer, which was consistent in the selected pairs, is small for a typical pair and concentrated in pairs whose answers are associated. Because the expected Brier score is a distance between joint tables, a prediction gain and an association error are not two findings that diverge; we report the size and direction of each.
+
+\subsection{Checks on the Selected Cases}
+The stored outputs of the selected cases allow three further checks without new model output. First, the reference and evaluation halves were redrawn 2,000 times. Of the 13 comparisons, the gain was positive in every split for 8, negative in every split for 3, and of mixed sign for 2, in agreement with the reported intervals. Second, the large W29 errors resemble over-separation, so we tested whether simple shrinkage removes them. For workplace similarity, moving the conditional forecast toward the forecast without the known answer lowers the loss from 0.720 to 0.464 and the joint TV from 36.0\% to 7.3\%, but the fitted coefficient is 0.08: the correction keeps almost none of the conditional information. For parenting similarity the coefficient is 0.40 (loss 0.536 to 0.466). Across the 13 comparisons the fitted coefficient ranges from $-$1.00 to 2.07, so a correction would have to be fitted for each task with linked answers. Third, Table~\ref{tab:study1abs} gives the absolute errors that the gains are differences of.
+
+\begin{table}[t]
+\caption{Absolute joint TV (\%) for the 13 selected comparisons: the control and treatment completions of the comparison, uniform completion with the same information, and the table estimated from all linked reference respondents. The last column is the number of linked respondents whose estimate matches the treatment completion.}
+\label{tab:study1abs}
+\centering\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Comparison & Control & Treatment & Uniform & Linked & $n$\\
+\midrule
+W92 BUSPROFIT & 18.9 & 5.1 & 23.3 & 1.7 & 100\\
+W92 GOVSIZE1 & 14.1 & 14.1 & 11.6 & 1.2 & 10\\
+W92 GOVTHC & 11.3 & 9.9 & 21.0 & 1.9 & 24\\
+W92 INSTN & 12.8 & 12.8 & 13.1 & 0.8 & 14\\
+W54 FINANCEb & 13.3 & 4.7 & 18.0 & 2.8 & 160\\
+W54 DEBTe & 8.1 & 4.0 & 20.0 & 2.2 & 213\\
+W41 HAPPENf & 23.4 & 12.0 & 21.2 & 4.5 & 15\\
+W41 HAPPENj & 17.5 & 4.2 & 20.0 & 2.6 & 174\\
+W29 DIFF1C & 22.6 & 20.7 & 18.6 & 7.4 & $<$5\\
+W29 DIFF1E & 8.2 & 36.0 & 13.3 & 6.4 & $<$5\\
+Finance1 & 11.0 & 11.8 & 25.4 & 3.9 & 48\\
+Finance2 & 15.3 & 13.5 & 14.6 & 3.2 & 44\\
+Race & 23.1 & 30.8 & 16.8 & 4.3 & $<$5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reconciling Two Reported Shares in the Selected Cases}
+The retirement-account share generated in the Finance1 triple (48.0\%) differs from the share implied by the pair conditionals (51.7\%). Both are computed correctly. The same conditional probability was requested in two separately collected sets of requests whose descriptions of the cohort differ (respondents who answered both questions of the pair, or all three questions of the triple; the cohorts differ by 20 respondents). The share of the conditioning answer is the same (69.6\% and 69.6\%), but the model returned 63.3\% and 25.0\% in one set and 59.0\% and 22.7\% in the other. The difference is an instance of the sensitivity to wording measured in Study~2.
+
+\subsection{Additions and Deviations After the Designs Were Fixed}
+The Study~2 and Study~3 designs, requests and pre-specified readouts were not changed after their public commits. The following were added afterwards and are marked as such where they are reported: the equal-probability reference, the split-half difference, the one-parameter recalibration, the comparison at known margins, the breakdown of association errors by direction, the check on questions asked of part of the panel, and the comparison between models; the general-purpose models and Jev 1.13.0 as additional sources; and the rule that a request the model declines on four consecutive tries is recorded as declined and left out. Before the Study~2 commit, and after probes on a coin and a playing card had shown that Jev returns two decimals, the clipping of probabilities at 0.005 and 0.995 was added to the protocol.

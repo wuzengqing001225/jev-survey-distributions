@@ -1,0 +1,70 @@
+{
+ "utc": "2026-12-05T16:59:21.923515+00:00",
+ "model_config": "gpt-verbal",
+ "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; one response per request plus a second for 30 requests (the model is not deterministic; the single-response schedule is a cost decision)",
+ "runtime": null,
+ "coin": [
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "coin_as_returned": null,
+ "max_abs_difference": 0.0,
+ "seconds": [
+  1.9,
+  1.4,
+  1.62
+ ],
+ "card": {
+  "Hearts": 0.5,
+  "Diamonds": 0.5,
+  "Clubs": 0.0,
+  "Spades": 0.0
+ },
+ "first_response": {
+  "id": "chatcmpl-ErnOO9vJnbTzj0JrvxV1UT4IVgo8j",
+  "object": "chat.completion",
+  "created": 1796489956,
+  "model": "gpt-6.2-sol",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "{\"A\":50,\"B\":50}",
+     "refusal": null,
+     "annotations": []
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 101,
+   "completion_tokens": 12,
+   "total_tokens": 113,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+ },
+ "server_info": {}
+}

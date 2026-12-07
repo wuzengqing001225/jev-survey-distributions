@@ -1,0 +1,170 @@
+[
+ {
+  "case": "W54 FINANCEb",
+  "direct": 0.6966666666666667,
+  "cond": [
+   0.6333333333333333,
+   0.25
+  ],
+  "inside_range": false,
+  "min_gap_pp": 6.333333333333336,
+  "min_gap_range_pp": [
+   3.9999999999999925,
+   8.999999999999996
+  ],
+  "implied_anchor": 1.165217391304348,
+  "implied_anchor_range": [
+   1.097560975609756,
+   1.25
+  ],
+  "human_anchor_weighted": 0.6956462485965926,
+  "human_anchor_equal": 0.765944823494512
+ },
+ {
+  "case": "W54 DEBTe",
+  "direct": 0.32,
+  "cond": [
+   0.29333333333333333,
+   0.44
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   1.0000000000000009
+  ],
+  "implied_anchor": 0.8181818181818181,
+  "implied_anchor_range": [
+   0.625,
+   1.0833333333333335
+  ],
+  "human_anchor_weighted": 0.6965207030016151,
+  "human_anchor_equal": 0.7660332541567696
+ },
+ {
+  "case": "W41 HAPPENf",
+  "direct": 0.2866666666666667,
+  "cond": [
+   0.4666666666666666,
+   0.25333333333333335
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.15625000000000003,
+  "implied_anchor_range": [
+   0.04761904761904767,
+   0.2857142857142857
+  ],
+  "human_anchor_weighted": 0.5516188534809989,
+  "human_anchor_equal": 0.5548617305976806
+ },
+ {
+  "case": "W41 HAPPENj",
+  "direct": 0.7666666666666666,
+  "cond": [
+   0.5599999999999999,
+   0.82
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.20512820512820515,
+  "implied_anchor_range": [
+   0.15384615384615397,
+   0.26923076923076905
+  ],
+  "human_anchor_weighted": 0.5394250618795117,
+  "human_anchor_equal": 0.5447227191413238
+ },
+ {
+  "case": "W29 DIFF1C sex=0",
+  "direct": 0.51,
+  "cond": [
+   0.12333333333333334,
+   0.7466666666666667
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.37967914438502676,
+  "implied_anchor_range": [
+   0.33333333333333326,
+   0.4285714285714286
+  ],
+  "human_anchor_weighted": 0.74364636958999,
+  "human_anchor_equal": 0.7662771285475792
+ },
+ {
+  "case": "W29 DIFF1C sex=1",
+  "direct": 0.5766666666666667,
+  "cond": [
+   0.15000000000000002,
+   0.77
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.31182795698924737,
+  "implied_anchor_range": [
+   0.2698412698412699,
+   0.360655737704918
+  ],
+  "human_anchor_weighted": 0.7783522120319049,
+  "human_anchor_equal": 0.7465007776049767
+ },
+ {
+  "case": "W29 DIFF1E sex=0",
+  "direct": 0.57,
+  "cond": [
+   0.16,
+   0.8066666666666666
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.36597938144329906,
+  "implied_anchor_range": [
+   0.3281250000000001,
+   0.409090909090909
+  ],
+  "human_anchor_weighted": 0.74364636958999,
+  "human_anchor_equal": 0.7662771285475792
+ },
+ {
+  "case": "W29 DIFF1E sex=1",
+  "direct": 0.6633333333333334,
+  "cond": [
+   0.19666666666666668,
+   0.8466666666666667
+  ],
+  "inside_range": true,
+  "min_gap_pp": 0.0,
+  "min_gap_range_pp": [
+   0.0,
+   0.0
+  ],
+  "implied_anchor": 0.2820512820512819,
+  "implied_anchor_range": [
+   0.24999999999999992,
+   0.303030303030303
+  ],
+  "human_anchor_weighted": 0.7783522120319047,
+  "human_anchor_equal": 0.7465007776049767
+ }
+]
