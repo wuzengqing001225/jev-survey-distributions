@@ -47,6 +47,7 @@ def main():
         "reproduce_frequency.py",
         "reproduce_validation.py",
         "distribution_diagnostics.py",
+        "matched_mean_pairs.py",
         "information_bounds.py",
         "reproduce_sensitivity.py",
         "association_intervals.py",

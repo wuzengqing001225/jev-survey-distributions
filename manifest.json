@@ -8,11 +8,11 @@
     },
     {
       "path": "association_intervals.py",
-      "sha256": "1683a622bca5b6f02beaaaa30017a4eab95f636b2c931edf460c1f17c7b68776"
+      "sha256": "04cb33d676c98058d05a4e8c51de2b977cb61bf7374eb4e4b9446fbeccb2700b"
     },
     {
       "path": "distribution_diagnostics.py",
-      "sha256": "5279c8a41a622060d17898d6ce89af3c1e5586b2cb61e06e89678508768bf8af"
+      "sha256": "0196c38b3e3c1778d6e86f0d33e6a2ab3144cdae97db693cf72bc46a927f88ef"
     },
     {
       "path": "evidence/additional_control_inputs.json",
@@ -32,7 +32,7 @@
     },
     {
       "path": "evidence/reference_results.json",
-      "sha256": "233d0114c843c759c5e0f45505f355bcb89ca49b02a971efd840c6e550609415"
+      "sha256": "522a41d6b15476b2f9ae59dc4a4125b1f357465a683babc133b446a454956e3d"
     },
     {
       "path": "evidence/sensitivity_inputs.json",
@@ -47,12 +47,16 @@
       "sha256": "86a8baee54a28baa7a843cb0a0ef370fbc64950094c914639bbe0d5a005ece4e"
     },
     {
+      "path": "matched_mean_pairs.py",
+      "sha256": "6b19d3b5fa5f053a00e9c22f278058007a5c5f5de75c812933c75715cf38f0b1"
+    },
+    {
       "path": "order_compatibility.py",
       "sha256": "e54bba2229bdf295131cf2a869df37a5da63003491fef0d6ce8d9ba47a700fa3"
     },
     {
       "path": "reproduce.py",
-      "sha256": "a11e92419c90cc233d7231bdc74fcccef66090c6e23829705e40d3dce0ca4b25"
+      "sha256": "2d61028d9639b2618b7fbf18185f5ac482d950cb52baddaa294885ae0cf4b092"
     },
     {
       "path": "reproduce_additional_controls.py",

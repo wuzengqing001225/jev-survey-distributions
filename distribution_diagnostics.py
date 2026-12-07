@@ -677,124 +677,80 @@ def triple_readout(name, ident, c, root, h, vv, gain, ci, n):
 
 def make_figures(d, out):
     import matplotlib
-
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     from matplotlib.lines import Line2D
 
-    plt.rcParams.update(
-        {
-            "font.size": 9,
-            "axes.spines.top": False,
-            "axes.spines.right": False,
-            "pdf.fonttype": 42,
-            "ps.fonttype": 42,
-        }
-    )
+    plt.rcParams.update({"font.size": 8, "axes.spines.top": False,
+                         "axes.spines.right": False, "pdf.fonttype": 42,
+                         "ps.fonttype": 42})
     colors = {"W54": "#55786A", "W41": "#A78645", "W29": "#9B4D5B"}
-    fig, ax = plt.subplots(figsize=(6.8, 4.4), layout="constrained")
-    ax.plot([0, 100], [0, 100], color="0.5", ls="--", lw=0.8, zorder=0)
+    fig, ax = plt.subplots(figsize=(3.5, 3.35), layout="constrained")
+    ax.plot([0, 100], [0, 100], color="0.5", ls="--", lw=0.7, zorder=0)
     for c in d["coordinates"]:
-        x = 100 * c["human_first"]
-        y = 100 * c["model_first"]
-        lo, hi = np.array(c["human_simultaneous_band"]) * 100
-        yl, yh = np.array(c["model_repeat_first_range"]) * 100
-        ax.errorbar(
-            x,
-            y,
-            xerr=[[x - lo], [hi - x]],
-            yerr=[[y - yl], [yh - y]],
-            fmt="o" if c["level"] == "P" else "^",
-            color=colors[c["wave"]],
-            ms=4.7,
-            lw=0.65,
-            alpha=0.8,
-            capsize=1.5,
-        )
-    ax.set(
-        xlim=(-2, 102),
-        ylim=(-2, 102),
-        xlabel="Survey answer share (%)",
-        ylabel="Mean model answer probability (%)",
-    )
+        x, y = 100*c["human_first"], 100*c["model_first"]
+        lo, hi = np.array(c["human_simultaneous_band"])*100
+        yl, yh = np.array(c["model_repeat_first_range"])*100
+        ax.errorbar(x, y, xerr=[[x-lo], [hi-x]], yerr=[[y-yl], [yh-y]],
+                    fmt="o" if c["level"] == "P" else "^",
+                    color=colors[c["wave"]], ms=3.2, lw=0.6, alpha=0.85,
+                    capsize=1.2)
+    ax.set(xlim=(-3, 103), ylim=(-3, 103),
+           xlabel="Survey answer share (%)", ylabel="Model answer probability (%)")
+    ax.set_xticks([0, 25, 50, 75, 100])
+    ax.set_yticks([0, 25, 50, 75, 100])
     ax.grid(alpha=0.08)
-    handles = [
-        Line2D([], [], color=v, marker="o", ls="", label=k) for k, v in colors.items()
-    ] + [
-        Line2D([], [], color="0.3", marker="o", ls="", label="Population only"),
-        Line2D(
-            [], [], color="0.3", marker="^", ls="", label="Given recorded information"
-        ),
-    ]
-    ax.legend(handles=handles, loc="upper left", frameon=False, ncol=2, fontsize=8)
+    handles = [Line2D([], [], color=v, marker="o", ls="", ms=3.5, label=k)
+               for k, v in colors.items()] + [
+        Line2D([], [], color="0.3", marker="o", ls="", ms=3.5,
+               label="Population only"),
+        Line2D([], [], color="0.3", marker="^", ls="", ms=3.5,
+               label="Recorded information")]
+    ax.legend(handles=handles, loc="upper left", frameon=False, ncol=2,
+              fontsize=7, columnspacing=0.7, handletextpad=0.3, handlelength=0.9)
     c = max(d["coordinates"], key=lambda x: x["absolute_error"])
-    ax.annotate(
-        "Largest error: 42.7 pp\nWorkplace similarity\nWomen, traditional values",
-        xy=(100 * c["human_first"], 100 * c["model_first"]),
-        xytext=(60, 5),
-        fontsize=7.7,
-        arrowprops={"arrowstyle": "->", "lw": 0.8, "color": "#202020"},
-        color="#202020",
-        bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.0},
-        ha="left",
-    )
+    ax.annotate("Women, traditional values\nWorkplace error: 42.7 pp",
+                xy=(100*c["human_first"], 100*c["model_first"]), xytext=(45, 3),
+                fontsize=7, ha="left", color="#202020",
+                arrowprops={"arrowstyle": "->", "lw": 0.75, "color": "#202020"},
+                bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.8})
     for ext in ["pdf", "png"]:
-        fig.savefig(out / ("human_model_shares." + ext), dpi=260)
+        fig.savefig(out/("human_model_shares."+ext), dpi=300)
     plt.close(fig)
-    fig, axs = plt.subplots(3, 3, figsize=(6.8, 6.2), layout="constrained")
+
+    fig, axs = plt.subplots(3, 3, figsize=(3.5, 4.8), layout="constrained")
+    labels = {
+        "Finance1": (["Yes", "No"], ["Yes", "No"], "Medical-bill debt", "Retirement account"),
+        "Finance2": (["Yes", "No"], ["Yes", "No"], "Car loan", "Credit-card debt"),
+        "Race": (["Unique", "Common"], ["Good", "Bad"],
+                 "Improvement focus", "Race relations")}
     for row, t in enumerate(d["triples"]):
-        mats = [np.array(t["human_BC"])] + [
-            np.array(x) for x in t["predicted_BC_independent_sequential"]
-        ]
+        mats = [np.array(t["human_BC"])] + [np.array(x) for x in t["predicted_BC_independent_sequential"]]
         ors = t["association"][0]
-        for col, (mat, label, orkey) in enumerate(
-            zip(
-                mats,
-                ["Human", "Separate", "Sequential"],
-                ["human_OR", "independent_OR", "sequential_OR"],
-            )
-        ):
+        lab = labels[t["name"]]
+        for col, (mat, name, orkey) in enumerate(zip(mats, ["Human", "Separate", "Sequential"],
+                    ["human_OR", "independent_OR", "sequential_OR"])):
             ax = axs[row, col]
-            im = ax.imshow(mat * 100, vmin=0, vmax=60, cmap="Blues", aspect="auto")
-            labels = {
-                "Finance1": (
-                    ["Yes", "No"],
-                    ["Yes", "No"],
-                    "Medical-bill debt",
-                    "Retirement account",
-                ),
-                "Finance2": (
-                    ["Yes", "No"],
-                    ["Yes", "No"],
-                    "Car loan",
-                    "Credit-card debt",
-                ),
-                "Race": (
-                    ["Unique\nexperiences", "Commonalities"],
-                    ["Good", "Bad"],
-                    "Improvement focus",
-                    "Race relations",
-                ),
-            }[t["name"]]
-            ax.set_xticks([0, 1], labels[0])
-            ax.set_yticks([0, 1], labels[1])
-            ax.set_xlabel(labels[2], fontsize=8)
-            ax.set_ylabel(labels[3], fontsize=8)
-            ax.tick_params(length=0, labelsize=7)
+            im = ax.imshow(mat*100, vmin=0, vmax=60, cmap="Blues", aspect="auto")
+            ax.set_xticks([0, 1], lab[0])
+            ax.set_yticks([0, 1], lab[1] if col == 0 else ["", ""])
+            ax.tick_params(length=0, labelsize=7.2)
+            if col == 0:
+                ax.set_ylabel(t["name"]+"\n"+lab[3], fontsize=7.5)
+            if col == 1:
+                ax.set_xlabel(lab[2], fontsize=8, labelpad=2)
+            title = f"OR = {ors[orkey]:.2f}"
+            if row == 0:
+                title = name+"\n"+title
+            ax.set_title(title, fontsize=8, pad=3)
             for i, j in itertools.product(range(2), repeat=2):
-                ax.text(
-                    j,
-                    i,
-                    f"{100*mat[i,j]:.1f}%",
-                    ha="center",
-                    va="center",
-                    fontsize=9,
-                    color="white" if mat[i, j] > 0.35 else "black",
-                )
-            ax.set_title(f"{t['name']} | {label}\nOR = {ors[orkey]:.2f}", fontsize=9)
-    fig.colorbar(im, ax=axs, shrink=0.65, pad=0.025, label="BC share (%)")
+                ax.text(j, i, f"{100*mat[i,j]:.1f}", ha="center", va="center",
+                        fontsize=8, color="white" if mat[i,j] > 0.35 else "black")
+    cb = fig.colorbar(im, ax=axs, shrink=0.8, pad=0.03, orientation="horizontal", fraction=0.025, aspect=35,
+                     ticks=[0, 20, 40, 60], label="Share (%)")
+    cb.ax.tick_params(labelsize=7.5)
     for ext in ["pdf", "png"]:
-        fig.savefig(out / ("BC_joint_patterns." + ext), dpi=260)
+        fig.savefig(out/("BC_joint_patterns."+ext), dpi=300)
     plt.close(fig)
 
 

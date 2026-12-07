@@ -203,151 +203,52 @@ def run(data_dir, output, figures=False):
 
 def plot(d, out):
     import matplotlib
-
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    from matplotlib.lines import Line2D
 
-    plt.rcParams.update(
-        {
-            "font.size": 9,
-            "axes.spines.top": False,
-            "axes.spines.right": False,
-            "pdf.fonttype": 42,
-        }
-    )
-    fig, (ax, key) = plt.subplots(
-        1,
-        2,
-        figsize=(7.0, 5.0),
-        gridspec_kw={"width_ratios": [3.5, 2.1]},
-        layout="constrained",
-    )
+    plt.rcParams.update({"font.size": 8.3, "axes.spines.top": False,
+                         "axes.spines.right": False, "pdf.fonttype": 42})
+    fig, (ax, key) = plt.subplots(2, 1, figsize=(3.5, 4.5),
+                    gridspec_kw={"height_ratios": [3.3, 1.15]}, layout="constrained")
     key.axis("off")
-    colors = {
-        "40": "#3B506B",
-        "49": "#55786A",
-        "50": "#A78645",
-        "55": "#9B4D5B",
-        "64": "#55786A",
-        "65": "#55786A",
-        "66": "#72628D",
-    }
-    ax.plot([-3.7, 2.9], [-3.7, 2.9], ls="--", color=".5", lw=0.8)
+    colors = {"40": "#3B506B", "49": "#55786A", "50": "#A78645",
+              "55": "#9B4D5B", "64": "#55786A", "65": "#55786A", "66": "#72628D"}
+    ax.plot([-3.7, 2.9], [-3.7, 2.9], ls="--", color=".5", lw=0.7)
     ax.axvline(0, color=".65", lw=0.6)
     ax.axhline(0, color=".65", lw=0.6)
-    offsets = {
-        1: (5, 5),
-        2: (-13, -2),
-        3: (5, -10),
-        4: (5, 5),
-        5: (5, -6),
-        6: (5, -9),
-        7: (5, 3),
-        8: (5, 3),
-        9: (-18, 10),
-        10: (8, -12),
-        11: (5, 6),
-        12: (5, -9),
-        13: (5, 5),
-    }
+    offsets = {1:(5,5),2:(-13,-2),3:(5,-10),4:(5,5),5:(5,-6),6:(5,-9),
+               7:(5,3),8:(5,3),11:(5,6),12:(5,-9),13:(5,5)}
     for row in d["associations"]:
-        x = row["human_log_OR"]
-        y = row["model_log_OR"]
-        xl, xh = row["human_log_OR95"]
-        yl, yh = row["model_log_OR_span"]
-        shape = (
-            "s"
-            if row["source"] in ["64", "65", "66"]
-            else ("^" if row["source"] == "55" else "o")
-        )
-        ax.errorbar(
-            x,
-            y,
-            xerr=[[x - xl], [xh - x]],
-            yerr=[[y - yl], [yh - y]],
-            fmt=shape,
-            ms=4.5,
-            color=colors[row["source"]],
-            capsize=1.6,
-            lw=0.7,
-        )
-        if row["number"] in [9, 10]:
-            label = "9 Parenting" if row["number"] == 9 else "10 Workplace"
-            shift = (32, 5) if row["number"] == 9 else (-30, -17)
-            ax.annotate(
-                label,
-                (x, y),
-                xytext=shift,
-                textcoords="offset points",
-                ha="left" if row["number"] == 9 else "right",
-                va="center",
-                fontsize=7.2,
-                color="#202020",
-                bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.6},
-                arrowprops={
-                    "arrowstyle": "->",
-                    "color": "#202020",
-                    "lw": 0.9,
-                    "mutation_scale": 7,
-                    "shrinkA": 2,
-                    "shrinkB": 3,
-                },
-                zorder=5,
-            )
+        x,y = row["human_log_OR"], row["model_log_OR"]
+        xl,xh = row["human_log_OR95"]
+        yl,yh = row["model_log_OR_span"]
+        shape = "s" if row["source"] in ["64","65","66"] else ("^" if row["source"] == "55" else "o")
+        ax.errorbar(x,y,xerr=[[x-xl],[xh-x]],yerr=[[y-yl],[yh-y]],
+                    fmt=shape,ms=4.1,color=colors[row["source"]],capsize=1.5,lw=0.7)
+        if row["number"] in [9,10]:
+            parenting = row["number"] == 9
+            ax.annotate("9 Parenting" if parenting else "10 Workplace",(x,y),
+                        xytext=(28,6) if parenting else (-25,-17),
+                        textcoords="offset points",ha="left" if parenting else "right",
+                        va="center",fontsize=7.1,color="#202020",
+                        bbox={"facecolor":"white","edgecolor":"none","pad":0.6},
+                        arrowprops={"arrowstyle":"->","color":"#202020","lw":0.85,
+                                    "mutation_scale":7,"shrinkA":2,"shrinkB":3},zorder=5)
         else:
-            ax.annotate(
-                str(row["number"]),
-                (x, y),
-                xytext=offsets[row["number"]],
-                textcoords="offset points",
-                fontsize=7.5,
-            )
-    ax.set(
-        xlim=(-3.6, 2.8),
-        ylim=(-3.6, 2.8),
-        xlabel="Human association (log odds ratio)",
-        ylabel="Model association (log odds ratio)",
-        aspect="equal",
-    )
+            ax.annotate(str(row["number"]),(x,y),xytext=offsets[row["number"]],
+                        textcoords="offset points",fontsize=7.2,color="#202020")
+    ax.set(xlim=(-3.6,2.8),ylim=(-3.6,2.8),xlabel="Human association (log odds ratio)",
+           ylabel="Model association (log odds ratio)",aspect="equal")
     ax.grid(alpha=0.08)
-    names = [
-        "W92 Corporate profit",
-        "W92 Government size",
-        "W92 Federal health",
-        "W92 Labor unions",
-        "W54 Retirement",
-        "W54 Medical debt",
-        "W41 Public education",
-        "W41 Political division",
-        "W29 Parenting",
-        "W29 Workplace",
-        "W54 Finance1: BC",
-        "W54 Finance2: BC",
-        "W43 Race: BC",
-    ]
-    key.text(
-        0, 0.97, "Question pairs / answer pairs", va="top", weight="bold", fontsize=9
-    )
-    for i, (row, name) in enumerate(zip(d["associations"], names)):
-        key.text(
-            0,
-            0.91 - i * 0.045,
-            f"{i+1}. {name}",
-            fontsize=7.7,
-            color=colors[row["source"]],
-            va="top",
-        )
-    key.text(
-        0,
-        0.29,
-        "Dashed line: equal associations\nZero: no association (OR = 1)\n\nHorizontal bars: human 95% intervals\nVertical bars: collected model ranges\n\nCircles: AB pairs\nTriangles: AB pooled over sex\nSquares: BC pooled over A",
-        fontsize=7.1,
-        va="top",
-        linespacing=1.3,
-    )
-    for ext in ["pdf", "png"]:
-        fig.savefig(out / ("all13_log_OR." + ext), dpi=280)
+    names = ["W92 Corp. profit","W92 Govt. size","W92 Federal health", "W92 Labor unions",
+             "W54 Retirement","W54 Medical debt","W41 Education","W41 Division",
+             "W29 Parenting","W29 Workplace","W54 Finance1: BC","W54 Finance2: BC","W43 Race: BC"]
+    for i,(row,name) in enumerate(zip(d["associations"],names)):
+        column, line = divmod(i, 7)
+        key.text(column*0.53,0.98-line*0.135,f"{i+1}. {name}",fontsize=7,
+                 color=colors[row["source"]],va="top")
+    for ext in ["pdf","png"]:
+        fig.savefig(out/("all13_log_OR."+ext),dpi=300)
     plt.close(fig)
 
 

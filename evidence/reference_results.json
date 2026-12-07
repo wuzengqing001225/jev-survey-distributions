@@ -1340,5 +1340,96 @@
         "at_least_one_path_TV_error_lower_bound": 0.044141453551714886
       }
     ]
+  },
+  "matched_mean_pairs_rebuilt": {
+    "comparison": "K=r(A)m(B) versus J1=r(A)q(B|A), m(B)=sum_A r(A)q(B|A)",
+    "scope": "Post hoc, same fixed cases and probabilities; both predicted margins agree; no human target labels fit a forecast",
+    "respondent_resamples": 5000,
+    "seed": 20261026,
+    "model_calls": 0,
+    "cases": [
+      {
+        "source": "49",
+        "wave": "W54",
+        "summary": {
+          "gain": 0.018485170541675477,
+          "respondent_interval95": [
+            0.014361194146565795,
+            0.022649725002470825
+          ],
+          "collected_output_range": [
+            0.017183076453209045,
+            0.01950826596857208
+          ]
+        },
+        "pairs": [
+          {
+            "target": "FINANCEb_W54",
+            "gain": 0.029929879315044094,
+            "respondent_interval95": [
+              0.02255091200939811,
+              0.03732114198227148
+            ],
+            "collected_output_range": [
+              0.02809245143109973,
+              0.03144798853119435
+            ]
+          },
+          {
+            "target": "DEBTe_W54",
+            "gain": 0.0070404617683068604,
+            "respondent_interval95": [
+              0.0041251133213460025,
+              0.009999678000056383
+            ],
+            "collected_output_range": [
+              0.006273701475318361,
+              0.0075685434059498125
+            ]
+          }
+        ]
+      },
+      {
+        "source": "50",
+        "wave": "W41",
+        "summary": {
+          "gain": 0.03161100993658705,
+          "respondent_interval95": [
+            0.024201377381534425,
+            0.0386888881913546
+          ],
+          "collected_output_range": [
+            0.030375372913755028,
+            0.03232743560984647
+          ]
+        },
+        "pairs": [
+          {
+            "target": "HAPPENf_W41",
+            "gain": 0.03642868326944082,
+            "respondent_interval95": [
+              0.02854841272089525,
+              0.04384757823695265
+            ],
+            "collected_output_range": [
+              0.03481848150278177,
+              0.03720045460588606
+            ]
+          },
+          {
+            "target": "HAPPENj_W41",
+            "gain": 0.026793336603733287,
+            "respondent_interval95": [
+              0.01644797392868447,
+              0.036911997133798884
+            ],
+            "collected_output_range": [
+              0.025932264324728282,
+              0.027454416613806876
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

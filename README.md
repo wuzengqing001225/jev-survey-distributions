@@ -72,6 +72,7 @@ output directory. Completion is reported in reproduction_status.json.
   distribution, identification and descriptive association results.
 - reproduce_sensitivity.py and reproduce_additional_controls.py: the two
   fixed sensitivity batches. The two *_core.py files contain shared algebra.
+- matched_mean_pairs.py: post hoc joint prediction with both modeled margins fixed.
 - order_compatibility.py: order discrepancy without linked target labels.
 - verify_release.py and manifest.json: release integrity and file checks.
 - evidence/: only the model observations, minimal design inputs, aggregate
