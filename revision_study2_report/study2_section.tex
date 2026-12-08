@@ -1,6 +1,6 @@
 \section{Study 2: A Random Sample of Survey Tasks}
 \label{sec:study2}
-The cases analyzed so far were chosen while the work was in progress. They establish that particular failures occur, but not how often. Study~2 estimates how often, for Jev and for two open-weight decision models. The sampling frame, the sample, every request, the call schedule, the estimands, and the analysis code were fixed in a public commit (\texttt{d3570a5}) before any model received a Study~2 request.
+The selected cases (Study~1) were chosen while the work was in progress. They establish that particular failures occur, but not how often. Study~2 estimates how often, for Jev and for two open-weight decision models. The sampling frame, the sample, every request, the call schedule, the estimands, and the analysis code were fixed in a public commit (\texttt{d3570a5}) before any model received a Study~2 request.
 
 \subsection{Sample and Requests}
 The frame is the 15 American Trends Panel waves distributed with OpinionQA. We removed the 92 items that appear anywhere in the earlier requests or analyses of this project. A binary item is eligible when it has two substantive options, at least 1,000 respondents, and a weighted share of at least 10\% for each option. A multi-category item has three to five options, each with at least 5\%. Tasks are sets of items from one wave with at least 1,000 complete cases: triples of binary items, pairs of binary items, and pairs with at least one multi-category item. No item is used in more than one task. A seeded draw that visits the waves in turn produced 36 triples, 79 binary pairs, and 30 multi-category pairs: 145 tasks containing 326 items. Five waves had never been used in this project and are reported as a separate stratum.
@@ -11,15 +11,15 @@ The primary request shows no survey name and no item code. It states the month a
 Jev 1.14.0 is queried through the hosted interface with three responses per request, which we average. Kev-27B and OpenJev~27B expose the same choice interface and are served locally from pinned public weights with the calibration their authors publish. Both returned identical probabilities when 30 requests were repeated, so each request is sent once. We tuned no temperature, calibration constant, or prompt for any model. Jev reports probabilities with two decimals and the other two with four; we clip probabilities to $[0.005,0.995]$ before taking logits for every model and repeat the main summaries after rounding all outputs to two decimals.
 
 \subsection{Readouts}
-Each wave is split by a seeded rule into a reference half and an evaluation half. The reference half supplies $r(a)$. Three completions share it: separate $r(a)u(b)$, conditional $r(a)q(b|a)$, and uniform $r(a)/k$ for $k$ options. Each is compared with the evaluation half by TV and by squared distance. Two references calibrate these errors. The \emph{oracle floor} is the TV obtained when the true conditional distribution of the full cohort replaces the model, so it contains only respondent sampling error. The \emph{linked-respondent equivalent} is the number $n$ of respondents with both answers recorded whose estimated conditional distribution has the same expected TV as the model's conditional completion.
+Each wave is split by a seeded rule into a reference half and an evaluation half. The reference half supplies $r(a)$. Three completions share it: separate $r(a)u(b)$, conditional $r(a)q(b|a)$, and uniform $r(a)/k$ for $k$ options. Each is compared with the evaluation half by TV and by squared distance. Two references calibrate these errors. The \emph{oracle floor} is the TV of a generator that knows the cohort's true conditional distribution when the reference and evaluation samples are redrawn from the cohort; we use its mean and its 95th percentile over draws, and compare it with the first direction of each pair. It contains only respondent sampling error. The \emph{linked-respondent equivalent} is the number $n$ of respondents with both answers recorded whose estimated conditional distribution (Jeffreys smoothing, same A shares) has the same expected TV as the model's conditional completion. It places the model's error on the scale of sampling error. It does not mean that the model behaves like a sample of $n$ respondents: the model's error is largely systematic, and collecting more model output does not reduce it.
 
 Association is the log OR implied by $q(b|a)$ and by $q(a|b)$, compared with the human log OR and its 95\% respondent-bootstrap interval. Randomly paired survey items are often weakly related, so we also report the 43 binary pairs whose human interval excludes zero (``detectable'' pairs), identified from human data before any model request.
 
-Coherence uses model outputs only. A source that describes one joint distribution gives the same table whether a pair is completed as $u(a)q(b|a)$ or as $u(b)q(a|b)$, satisfies $u(b)=\sum_a u(a)q(b|a)$, and never places $u(b)$ outside the range of $q(b|a)$ over $a$. The last condition holds for every possible distribution of A, so a violation does not depend on any human quantity. For triples we compare the six orders. Intervals for cross-task summaries resample tasks (2,000 draws).
+Coherence uses model outputs only. A source that describes one joint distribution gives the same table whether a pair is completed as $u(a)q(b|a)$ or as $u(b)q(a|b)$, satisfies $u(b)=\sum_a u(a)q(b|a)$, and never places $u(b)$ outside the range of $q(b|a)$ over $a$. The last condition holds for every possible distribution of A, so a violation does not depend on any human quantity. For triples we compare the six orders. Intervals for summaries across tasks resample tasks within task type (2,000 draws); a task enters a draw with all of its directions, orders and items.
 
 \subsection{Results}
 \begin{table*}[t]
-\caption{Study 2 results on the pre-specified random sample (145 units from 15 survey waves). Entries are medians or shares across tasks with 95\% task-bootstrap intervals in brackets. TV is total variation distance; pp is percentage points; ``better'' compares squared distance to the evaluation half. The reference column gives the value of a perfectly accurate and coherent source where one exists. $^{\dagger}$Equal probability for every option (computed after the fact). $^{\ddagger}$Oracle floor: the error that remains from respondent sampling when the true conditional distribution is used.}
+\caption{Study 2 results on the pre-specified random sample (145 units from 15 survey waves). Entries are medians or shares with 95\% intervals in brackets, obtained by resampling tasks within task type (2,000 draws). TV is total variation distance; pp is percentage points; ``better'' compares squared distance to the evaluation half. The reference column gives the value of a perfectly accurate and coherent source where one exists. $^{\dagger}$Equal probability for every option (computed after the fact). $^{\ddagger}$Oracle floor: the error that remains from respondent sampling when the true conditional distribution is used.}
 \label{tab:study2}
 \centering\footnotesize
 \begin{tabular}{@{}lllll@{}}
@@ -28,41 +28,41 @@ Readout & Jev 1.14.0 & Kev-27B & OpenJev 27B & Reference\\
 \midrule
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Population-only probabilities (326 items)}}\\
-Error against the answer share, median (pp) & 11.0 [9.3, 12.4] & 12.3 [10.6, 13.8] & 16.3 [14.4, 18.3] & 16.1$^{\dagger}$\\
-Items with error above 10 pp (\%) & 53 [47, 59] & 56 [51, 61] & 71 [65, 75] & 69$^{\dagger}$\\
+Error against the answer share, median (pp) & 11.0 [9.3, 12.3] & 12.3 [10.6, 13.8] & 16.3 [14.9, 18.2] & 16.1$^{\dagger}$\\
+Items with error above 10 pp (\%) & 53 [47, 58] & 56 [51, 62] & 71 [66, 75] & 69$^{\dagger}$\\
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Pairs with the A shares supplied (109 pairs, 218 directions)}}\\
-Joint TV, conditional completion (\%) & 12.7 [11.2, 14.0] & 14.5 [13.7, 16.3] & 19.2 [18.0, 21.2] & 3.3$^{\ddagger}$\\
-Joint TV, separate completion (\%) & 13.6 [12.0, 15.7] & 15.0 [13.4, 16.3] & 19.0 [17.1, 21.2] & \\
-Joint TV, uniform completion (\%) & 20.0 [17.2, 21.5] & same & same & \\
-Conditional better than separate (\% of directions) & 58 [51, 64] & 55 [49, 61] & 53 [46, 60] & \\
-Conditional better than uniform (\% of directions) & 65 [59, 72] & 67 [61, 73] & 48 [41, 54] & \\
-Pairs above the 95th percentile of the oracle floor (\%) & 84 [77, 91] & 81 [73, 88] & 93 [87, 97] & \\
-Linked-respondent equivalent, median $n$ & 19 [10, 42] & 15 [8, 42] & 7 [5, 11] & \\
+Joint TV, conditional completion (\%) & 12.7 [11.1, 13.8] & 14.5 [13.7, 16.3] & 19.2 [18.0, 21.2] & 3.3$^{\ddagger}$\\
+Joint TV, separate completion (\%) & 13.6 [11.9, 15.5] & 15.0 [13.5, 16.3] & 19.0 [17.1, 21.1] & \\
+Joint TV, uniform completion (\%) & 20.0 [17.4, 21.7] & same & same & \\
+Conditional better than separate (\% of directions) & 58 [51, 65] & 55 [49, 61] & 53 [47, 60] & \\
+Conditional better than uniform (\% of directions) & 65 [59, 72] & 67 [61, 73] & 48 [42, 54] & \\
+Pairs above the 95th percentile of the oracle floor (\%) & 84 [77, 91] & 81 [73, 87] & 93 [87, 97] & \\
+Linked-respondent equivalent, median $n$ & 19 [10, 39] & 15 [10, 42] & 7 [5, 11] & \\
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Association (79 binary pairs, 158 directions)}}\\
-Slope of model on human log OR & 0.66 [0.50, 0.87] & 0.95 [0.80, 1.14] & 1.78 [1.49, 2.15] & 1\\
-Absolute log OR error, median & 0.30 [0.25, 0.36] & 0.35 [0.29, 0.40] & 0.76 [0.65, 0.86] & \\
-Inside the human 95\% interval, detectable pairs (\%) & 30 [21, 40] & 29 [20, 38] & 17 [9, 26] & \\
-Same sign as respondents, detectable pairs (\%) & 84 [76, 91] & 85 [77, 92] & 83 [74, 90] & \\
+Slope of model on human log OR & 0.66 [0.47, 0.94] & 0.95 [0.76, 1.21] & 1.78 [1.43, 2.28] & 1\\
+Absolute log OR error, median & 0.30 [0.25, 0.37] & 0.35 [0.28, 0.43] & 0.76 [0.64, 0.92] & \\
+Inside the human 95\% interval, detectable pairs (\%) & 30 [21, 40] & 29 [19, 40] & 17 [9, 28] & \\
+Same sign as respondents, detectable pairs (\%) & 84 [73, 92] & 85 [75, 94] & 83 [73, 92] & \\
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Coherence, from model outputs alone}}\\
 TV between the two completion orders of a pair (\%) & 7.8 [6.7, 9.0] & 9.4 [8.2, 10.1] & 19.0 [15.1, 21.1] & 0\\
-Pairs above 5\% in every response (\%) & 64 [55, 73] & 81 [72, 88] & 94 [90, 98] & 0\\
-Total-probability gap (pp) & 4.4 [3.4, 4.8] & 4.8 [4.1, 5.7] & 9.2 [7.4, 11.3] & 0\\
-Range violations (\% of binary directions) & 50 [42, 58] & 44 [37, 52] & 41 [34, 48] & 0\\
-Largest TV among the six orders of a triple (\%) & 15.7 [13.8, 20.3] & 17.1 [14.2, 20.0] & 31.3 [28.1, 35.3] & 0\\
+Pairs above 5\% in every response (\%) & 64 [55, 72] & 81 [73, 88] & 94 [90, 98] & 0\\
+Total-probability gap (pp) & 4.4 [3.4, 4.8] & 4.8 [4.0, 5.7] & 9.2 [7.3, 11.3] & 0\\
+Range violations (\% of binary directions) & 50 [42, 58] & 44 [35, 53] & 41 [33, 48] & 0\\
+Largest TV among the six orders of a triple (\%) & 15.7 [13.8, 20.1] & 17.1 [14.2, 19.5] & 31.3 [28.1, 35.3] & 0\\
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Triples with the first-item shares supplied (36 triples, 216 orders)}}\\
-Joint TV, sequential completion (\%) & 15.6 [14.5, 17.2] & 19.1 [18.1, 20.4] & 29.5 [26.4, 31.8] & 4.2$^{\ddagger}$\\
-Joint TV, separate completion (\%) & 15.9 [14.8, 17.2] & 20.2 [17.6, 21.7] & 27.8 [25.4, 30.4] & \\
-Joint TV, uniform completion (\%) & 24.0 [22.4, 25.6] & same & same & \\
-Sequential better than separate (\% of orders) & 50 [43, 56] & 48 [41, 55] & 42 [36, 49] & \\
+Joint TV, sequential completion (\%) & 15.6 [13.7, 17.8] & 19.1 [16.7, 22.9] & 29.5 [24.8, 32.5] & 4.2$^{\ddagger}$\\
+Joint TV, separate completion (\%) & 15.9 [14.6, 18.0] & 20.2 [16.3, 22.5] & 27.8 [24.4, 31.7] & \\
+Joint TV, uniform completion (\%) & 24.0 [19.8, 27.2] & same & same & \\
+Sequential better than separate (\% of orders) & 50 [43, 57] & 48 [40, 56] & 42 [34, 50] & \\
 \addlinespace[2pt]
 \multicolumn{5}{l}{\textit{Request wording (24 binary pairs, 144 probabilities)}}\\
-Range across five wordings, median (pp) & 9.0 [7.7, 10.0] & 8.6 [7.8, 9.5] & 17.0 [14.5, 19.2] & \\
+Range across five wordings, median (pp) & 9.0 [7.7, 10.2] & 8.6 [7.5, 9.9] & 17.0 [14.1, 19.8] & \\
 Range across three identical requests, median (pp) & 2.0 & 0.0 & 0.0 & \\
-Change when the options are listed in reverse, median (pp) & 3.8 [3.0, 4.3] & 4.2 [3.5, 5.2] & 6.1 [3.7, 7.3] & \\
+Change when the options are listed in reverse, median (pp) & 3.8 [2.7, 5.0] & 4.2 [3.3, 5.7] & 6.1 [3.7, 8.8] & \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -73,9 +73,9 @@ Table~\ref{tab:study2} gives the pre-specified summaries. All 12,954 planned cal
 
 \textbf{A known answer adds little once the level is wrong.} With the A shares supplied, Jev's conditional completion had a median joint TV of 12.7\%, against 13.6\% for separate completion, 20.0\% for uniform completion, and an oracle floor of 3.3\%. Conditional completion was better than separate completion in 58\% of directions and better than uniform completion in 65\%. In 84\% of pairs it exceeded the 95th percentile of the oracle floor. The pattern for Kev-27B was the same (14.5\% against 15.0\%), and OpenJev's conditional completion (19.2\%) was no closer to respondents than uniform completion. For a typical pair the gain from a known answer is therefore small; Section~\ref{sec:study2refs} shows where it is larger.
 
-\textbf{The models' joint distributions are worth a few dozen linked respondents.} The median linked-respondent equivalent was 19 [10, 42] for Jev, 15 for Kev-27B, and 7 for OpenJev. For Jev it was below 100 in 80\% of pairs and at least 300 in 12\%. Collecting more model responses does not raise it, because the error is not sampling noise: three responses differ from twenty by a median of 0.5 pp.
+\textbf{The models' joint distributions are worth a few dozen linked respondents.} The median linked-respondent equivalent was 19 [10, 39] for Jev, 15 for Kev-27B, and 7 for OpenJev. For Jev it was below 100 in 80\% of pairs and at least 300 in 12\%. Collecting more model responses does not raise it, because the error is not sampling noise: three responses differ from twenty by a median of 0.5 pp.
 
-\textbf{Association strength is wrong in a model-specific direction.} Across binary pairs, the slope of model on human log OR was 0.66 [0.50, 0.87] for Jev, 0.95 [0.80, 1.14] for Kev-27B, and 1.78 [1.49, 2.15] for OpenJev: on average Jev understates associations, Kev-27B is close to proportional, and OpenJev overstates them. The average hides wide variation between tasks. Among detectable pairs, Jev's log OR was inside the human 95\% interval in 30\% of directions (Kev-27B 29\%, OpenJev 17\%); it had the right sign but was too weak in 53\%, the right sign but too strong in 30\%, and the opposite sign in 16\%. A single correction factor per model would not repair this.
+\textbf{Association strength is wrong in a model-specific direction.} Across binary pairs, the slope of model on human log OR was 0.66 [0.47, 0.94] for Jev, 0.95 [0.76, 1.21] for Kev-27B, and 1.78 [1.43, 2.28] for OpenJev: on average Jev understates associations, Kev-27B is close to proportional, and OpenJev overstates them. The average hides wide variation between tasks. Among detectable pairs, Jev's log OR was inside the human 95\% interval in 30\% of directions (Kev-27B 29\%, OpenJev 17\%); it had the right sign but was too weak in 53\%, the right sign but too strong in 30\%, and the opposite sign in 16\%. These three classes divide all directions by the sign and size of the point estimate; whether an estimate lies inside the human interval is a separate classification. A single correction factor per model would not repair this.
 
 \textbf{The conditional probabilities are not mutually consistent.} For Jev the two completion orders of a pair differed by a median TV of 7.8\%, and by more than 5\% in each of the three responses for 64\% of pairs. The population-only probability lay outside the range of the model's own conditional probabilities in 50\% of binary directions, by more than 2 pp in 30\% and by more than 5 pp in 12\%; the median standard deviation of a single Jev response is 1.5 pp. The six orders of a triple differed by more than 5\% in all 36 triples for every model, with a median largest difference of 15.7\% for Jev, 17.1\% for Kev-27B, and 31.3\% for OpenJev. By \eqref{eq:orderbound}, at least one order of a typical Jev triple is therefore at least 7.8\% from any common target.
 
@@ -83,7 +83,7 @@ Table~\ref{tab:study2} gives the pre-specified summaries. All 12,954 planned cal
 
 \textbf{Wording matters more than repetition.} The same requested probability varied by a median of 9.0 pp across five wordings for Jev and by 2.0 pp across identical requests. Listing the options in reverse order alone changed it by a median of 3.8 pp and by up to 39 pp. Showing the survey name and item codes changed the population-only error by $-$0.9 [$-$1.8, $-$0.3] pp, a small improvement that does not identify its cause. Kev-27B (8.6 pp across wordings) and OpenJev (17.0 pp) are deterministic for a fixed request but equally sensitive to its wording.
 
-\textbf{Sensitivity.} Jev's median conditional TV was 13.1\% with equal respondent weights, between 11.9\% and 13.2\% over 20 other reference/evaluation splits, and 13.0\% in the five waves never used before. Rounding the open models' outputs to two decimals left their conditional TV at 14.5\% and 19.2\%.
+\textbf{Sensitivity.} Jev's median conditional TV was 13.1\% with equal respondent weights, between 11.9\% and 13.2\% over 20 other reference/evaluation splits, and 13.0\% in the five waves never used before. Tasks from one wave share respondents; leaving out one wave at a time moved it between 12.5\% and 12.8\%, and the median population-only error between 10.5 and 11.5 pp. Rounding the open models' outputs to two decimals left their conditional TV at 14.5\% and 19.2\%.
 
 \begin{table}[t]
 \caption{Expectations for Jev stated before data collection, and their outcomes.}
@@ -94,10 +94,10 @@ Table~\ref{tab:study2} gives the pre-specified summaries. All 12,954 planned cal
  & Expectation & Result & Outcome\\
 \midrule
 (a) & A non-trivial share of population-only probabilities miss by more than 10 pp & 53\% of items; median error 11.0 pp & Held\\
-(b) & Conditional completion beats separate completion in most pair directions & 58\% of directions [51, 64]; median TV 12.7\% against 13.6\% & Held narrowly; the gain is small\\
-(c) & Most model log ORs lie outside the human interval, with no reliable direction of error & 54\% of all directions and 70\% of detectable ones outside; slope 0.66 [0.50, 0.87] & First part held; second did not (too weak on average)\\
+(b) & Conditional completion beats separate completion in most pair directions & 58\% of directions [51, 65]; median TV 12.7\% against 13.6\% & Held narrowly; the gain is small\\
+(c) & Most model log ORs lie outside the human interval, with no reliable direction of error & 54\% of all directions and 70\% of detectable ones outside; slope 0.66 [0.47, 0.94] & First part held; second did not (too weak on average)\\
 (d) & The two orders of a pair differ by more than 5\% TV in a substantial share of pairs, and the orders of a triple in most triples & 64\% of pairs in every response; all 36 triples & Held\\
-(e) & Median linked-respondent equivalent below 300 & 19 [10, 42] & Held\\
+(e) & Median linked-respondent equivalent below 300 & 19 [10, 39] & Held\\
 (f) & Recalibration parameters differ widely between tasks & association scale 0 in 32\% of directions and at the upper bound in 15\% of detectable ones & Held\\
 \bottomrule
 \end{tabularx}
@@ -116,14 +116,14 @@ The selected cases left one question open. Their conditional probabilities impli
 \toprule
 Case & Requested & Implied & Human\\
 \midrule
-W54 FINANCEb & 76 & 117 & 70\\
-W54 DEBTe & 75 & 82 & 70\\
-W41 HAPPENf & 44 & 16 & 55\\
-W41 HAPPENj & 44 & 21 & 54\\
-W29 DIFF1C sex=0 & 60 & 38 & 74\\
-W29 DIFF1C sex=1 & 46 & 31 & 78\\
-W29 DIFF1E sex=0 & 60 & 37 & 74\\
-W29 DIFF1E sex=1 & 46 & 28 & 78\\
+W54 FINANCEb & 76.3 & 116.5 & 69.6\\
+W54 DEBTe & 75.0 & 81.8 & 69.7\\
+W41 HAPPENf & 44.3 & 15.6 & 55.2\\
+W41 HAPPENj & 43.7 & 20.5 & 53.9\\
+W29 DIFF1C sex=0 & 59.7 & 38.0 & 74.4\\
+W29 DIFF1C sex=1 & 45.7 & 31.2 & 77.8\\
+W29 DIFF1E sex=0 & 59.7 & 36.6 & 74.4\\
+W29 DIFF1E sex=1 & 45.7 & 28.2 & 77.8\\
 \bottomrule
 \end{tabular}
 \end{table}

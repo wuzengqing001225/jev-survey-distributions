@@ -1,64 +1,75 @@
 {
  "_note": "Probability sources added AFTER the Study 2 freeze (2026-12-05). Results from these entries are reported as post hoc additions. Keys are read from the key file named here and are never printed or stored. Probes of 2026-12-06: gpt-6.2-sol rejects a custom temperature and returns no token log probabilities; gpt-6-sol with reasoning effort none returns at most 5 token log probabilities, and on a fair coin put 0.995 on the first option with the second option's letter absent from the list. 'deterministic': true selects the one-response schedule.",
  "jev-1.13": {
-   "backend": "systemone",
-   "base_url": "https://api.typesafe.ai",
-   "model": "jev-1.13.0",
-   "require_model_echo": true,
-   "key_env": "TYPESAFE_API_KEY",
-   "key_file": "~/Downloads/typesafe.key",
-   "criteria_style": "null_dict",
-   "state_style": "json",
-   "deterministic": false,
-   "pause_seconds": 0.0,
-   "revision": "jev-1.13.0 (hosted; earlier release of the same service)"
+  "backend": "systemone",
+  "base_url": "https://api.typesafe.ai",
+  "model": "jev-1.13.0",
+  "require_model_echo": true,
+  "key_env": "TYPESAFE_API_KEY",
+  "key_file": "~/Downloads/typesafe.key",
+  "criteria_style": "null_dict",
+  "state_style": "json",
+  "deterministic": false,
+  "pause_seconds": 0.0,
+  "revision": "jev-1.13.0 (hosted; earlier release of the same service)"
  },
  "gpt-logprob": {
-   "backend": "openai_chat",
-   "base_url": "https://api.openai.com",
-   "model": "gpt-6-sol",
-   "key_file": "~/Downloads/openai.key",
-   "top_logprobs": 5,
-   "temperature": null,
-   "max_tokens_field": "max_completion_tokens",
-   "max_output_tokens": 4,
-   "deterministic": true,
-   "pause_seconds": 0.0,
-   "revision": "OpenAI chat completions, gpt-6-sol with reasoning effort none; first-token log probabilities of the option letters (at most 5 returned); temperature left at the service default; one response per request",
-   "extra_body": {"reasoning_effort": "none"}
+  "backend": "openai_chat",
+  "base_url": "https://api.openai.com",
+  "model": "gpt-6-sol",
+  "key_file": "~/Downloads/openai.key",
+  "top_logprobs": 5,
+  "temperature": null,
+  "max_tokens_field": "max_completion_tokens",
+  "max_output_tokens": 4,
+  "deterministic": true,
+  "pause_seconds": 0.0,
+  "revision": "OpenAI chat completions, gpt-6-sol with reasoning effort none; first-token log probabilities of the option letters (at most 5 returned); temperature left at the service default; one response per request",
+  "extra_body": {
+   "reasoning_effort": "none"
+  }
  },
  "gpt-verbal": {
-   "backend": "openai_verbal",
-   "base_url": "https://api.openai.com",
-   "model": "gpt-6.2-sol",
-   "key_file": "~/Downloads/openai.key",
-   "temperature": null,
-   "max_tokens_field": "max_completion_tokens",
-   "max_output_tokens": 4000,
-   "extra_body": {"reasoning_effort": "low"},
-   "deterministic": false,
-   "pause_seconds": 0.0,
-   "timeout_seconds": 180,
-   "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; three responses per request (raised from one on 2026-12-06 after the repeated requests differed by a median of 3 points on Wave 203 and 1 point on Study 2)"
+  "backend": "openai_verbal",
+  "base_url": "https://api.openai.com",
+  "model": "gpt-6.2-sol",
+  "key_file": "~/Downloads/openai.key",
+  "temperature": null,
+  "max_tokens_field": "max_completion_tokens",
+  "max_output_tokens": 4000,
+  "extra_body": {
+   "reasoning_effort": "low"
+  },
+  "deterministic": false,
+  "pause_seconds": 0.0,
+  "timeout_seconds": 180,
+  "revision": "OpenAI chat completions, gpt-6.2-sol, reasoning effort low; the model states the percentage for each option in JSON; three responses per request (raised from one on 2026-12-06 after the repeated requests differed by a median of 3 points on Wave 203 and 1 point on Study 2)"
  },
  "claude-verbal": {
-   "backend": "anthropic_verbal",
-   "base_url": "https://api.anthropic.com",
-   "model": "claude-sonnet-5-5",
-   "key_env": "CLAUDE_API_KEY",
-   "key_file": "~/Downloads/anthropic.key",
-   "temperature": null,
-   "max_output_tokens": 400,
-   "deterministic": false,
-   "pause_seconds": 0.0,
-   "timeout_seconds": 180,
-   "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request"
+  "backend": "anthropic_verbal",
+  "base_url": "https://api.anthropic.com",
+  "model": "claude-sonnet-5-5",
+  "key_env": "CLAUDE_API_KEY",
+  "key_file": "~/Downloads/anthropic.key",
+  "temperature": null,
+  "max_output_tokens": 400,
+  "deterministic": false,
+  "pause_seconds": 0.0,
+  "timeout_seconds": 180,
+  "revision": "Anthropic Messages API, claude-sonnet-5-5, no extended thinking, service-default temperature; the model states the percentage for each option in JSON; three responses per request"
  },
  "llama-logprob": {
-   "backend": "mlx_logprob",
-   "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
-   "base_url": "local",
-   "deterministic": true,
-   "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit 241a666dad6cb93c8ff213d39a7f34a36bf26db4), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
+  "backend": "mlx_logprob",
+  "model": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "base_url": "local",
+  "deterministic": true,
+  "revision": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit (resolved commit 241a666dad6cb93c8ff213d39a7f34a36bf26db4), run locally with mlx-lm; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
+ },
+ "qwen-logprob": {
+  "backend": "mlx_logprob",
+  "model": "mlx-community/Qwen3.8-27B-8bit",
+  "base_url": "local",
+  "deterministic": true,
+  "revision": "mlx-community/Qwen3.8-27B-8bit (resolved commit 1159008f24a3f97d7afd366fcfee9a79f3bd2b94), 8-bit MLX build of Qwen/Qwen3.8-27B, the base model of Kev-27B and OpenJev; run locally with mlx-lm 0.32.2; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
  }
 }

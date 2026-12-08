@@ -8,6 +8,12 @@ M = [("J", "jev", "Jev 1.14.0"), ("K", "kev-27b", "Kev-27B"), ("O", "openjev-27b
 S = {m: read_json(RESULTS / m / "summary.json") for _, m, _ in M}; PH = read_json(HERE / "posthoc.json"); F = read_json(DESIGN / "FROZEN.json")
 assert {p.name: sha_file(p) for p in sorted(S2.glob("s2_*.py"))} == F["code_sha256"] and sha_file(S2 / "PROTOCOL.md") == F["protocol_sha256"], "files changed after the freeze"
 assert all(S[m]["design_sha256"] == F["sha256"]["sample"] and S[m]["units_analyzed"] == 145 for m in S)
+CI = read_json(HERE / "cluster_ci.json")                      # intervals that resample tasks (cluster_ci.py) replace the element-wise ones of the frozen summary
+for _m in S:
+    for _k, _v in CI[_m]["estimands"].items():
+        _x = S[_m]["estimands"]["all"].get(_k)
+        if _x: _x["median_ci95" if "median" in _x else "ci95"] = _v
+    for _k, _v in CI[_m]["prompt_variants"].items(): S[_m]["substudies"]["prompt_variants"][_k]["median_ci95"] = _v
 E = lambda m: S[m]["estimands"]["all"]
 def med(m, k, scale=100, d=1, ci=True, src=None):
     x = (src or E(m))[k]; s = f"{scale * x['median']:.{d}f}"
@@ -51,7 +57,7 @@ rows = [
  ("Range across three identical requests, median (pp)", lambda m: med(m, "repeat_range", src=pv(m), ci=False), ""),
  ("Change when the options are listed in reverse, median (pp)", lambda m: med(m, "abs_reversed_minus_masked", src=pv(m)), ""),
 ]
-tab = ["\\begin{table*}[t]", "\\caption{Study 2 results on the pre-specified random sample (145 units from 15 survey waves). Entries are medians or shares across tasks with 95\\% task-bootstrap intervals in brackets. "
+tab = ["\\begin{table*}[t]", "\\caption{Study 2 results on the pre-specified random sample (145 units from 15 survey waves). Entries are medians or shares with 95\\% intervals in brackets, obtained by resampling tasks within task type (2,000 draws). "
        "TV is total variation distance; pp is percentage points; ``better'' compares squared distance to the evaluation half. The reference column gives the value of a perfectly accurate and coherent source where one exists. "
        "$^{\\dagger}$Equal probability for every option (computed after the fact). $^{\\ddagger}$Oracle floor: the error that remains from respondent sampling when the true conditional distribution is used.}",
        "\\label{tab:study2}", "\\centering\\footnotesize", "\\begin{tabular}{@{}lllll@{}}", "\\toprule", "Readout & " + " & ".join(n for _, _, n in M) + " & Reference\\\\", "\\midrule"]
@@ -86,7 +92,7 @@ V.update(tvu=med("jev", "E2_tv_uniform", ci=False), floorE2=med("jev", "E2_oracl
          rerrlo=f"{min(v['r_signed_margin_errors'] for v in PH['between_models'].values()):.2f}", rerrhi=f"{max(v['r_signed_margin_errors'] for v in PH['between_models'].values()):.2f}",
          ens=f"{100 * PH['mean_of_three_models_margin']['median_abs_error']:.1f}", Jdet=str(PH["models"]["jev"]["association"]["detectable"]["n"] // 2))
 dev = S["jev"]["dev_followup"]["anchor_comparison"]
-devrows = "\n".join(f"{d['case'].replace('_', chr(92) + '_')} & {100 * d['requested_anchor_share']:.0f} & {100 * d['implied_anchor_share']:.0f} & {100 * d['human_anchor_share']:.0f}\\\\" for d in dev)
+devrows = "\n".join(f"{d['case'].replace('_', chr(92) + '_')} & {100 * d['requested_anchor_share']:.1f} & {100 * d['implied_anchor_share']:.1f} & {100 * d['human_anchor_share']:.1f}\\\\" for d in dev)
 exp = [("(a)", "A non-trivial share of population-only probabilities miss by more than 10 pp", f"{V['Je1s']}\\% of items; median error {V['Je1']} pp", "Held"),
        ("(b)", "Conditional completion beats separate completion in most pair directions", f"{V['Jcbs']}\\% of directions {V['Jcbsci'].split(' ', 1)[1]}; median TV {V['Jtvc']}\\% against {V['Jtvs']}\\%", "Held narrowly; the gain is small"),
        ("(c)", "Most model log ORs lie outside the human interval, with no reliable direction of error", f"{100 - round(100 * E('jev')['E3_share_within_human_ci']['share'])}\\% of all directions and {100 - int(V['Jinci'])}\\% of detectable ones outside; slope {V['Jslopeci']}", "First part held; second did not (too weak on average)"),
@@ -98,7 +104,7 @@ exprows = "\n".join(" & ".join(r) + "\\\\" for r in exp)
 T = r'''
 \section{Study 2: A Random Sample of Survey Tasks}
 \label{sec:study2}
-The cases analyzed so far were chosen while the work was in progress. They establish that particular failures occur, but not how often. Study~2 estimates how often, for Jev and for two open-weight decision models. The sampling frame, the sample, every request, the call schedule, the estimands, and the analysis code were fixed in a public commit (\texttt{@commit@}) before any model received a Study~2 request.
+The selected cases (Study~1) were chosen while the work was in progress. They establish that particular failures occur, but not how often. Study~2 estimates how often, for Jev and for two open-weight decision models. The sampling frame, the sample, every request, the call schedule, the estimands, and the analysis code were fixed in a public commit (\texttt{@commit@}) before any model received a Study~2 request.
 
 \subsection{Sample and Requests}
 The frame is the 15 American Trends Panel waves distributed with OpinionQA. We removed the 92 items that appear anywhere in the earlier requests or analyses of this project. A binary item is eligible when it has two substantive options, at least 1,000 respondents, and a weighted share of at least 10\% for each option. A multi-category item has three to five options, each with at least 5\%. Tasks are sets of items from one wave with at least 1,000 complete cases: triples of binary items, pairs of binary items, and pairs with at least one multi-category item. No item is used in more than one task. A seeded draw that visits the waves in turn produced 36 triples, 79 binary pairs, and 30 multi-category pairs: 145 tasks containing 326 items. Five waves had never been used in this project and are reported as a separate stratum.
@@ -109,11 +115,11 @@ The primary request shows no survey name and no item code. It states the month a
 Jev 1.14.0 is queried through the hosted interface with three responses per request, which we average. Kev-27B and OpenJev~27B expose the same choice interface and are served locally from pinned public weights with the calibration their authors publish. Both returned identical probabilities when 30 requests were repeated, so each request is sent once. We tuned no temperature, calibration constant, or prompt for any model. Jev reports probabilities with two decimals and the other two with four; we clip probabilities to $[0.005,0.995]$ before taking logits for every model and repeat the main summaries after rounding all outputs to two decimals.
 
 \subsection{Readouts}
-Each wave is split by a seeded rule into a reference half and an evaluation half. The reference half supplies $r(a)$. Three completions share it: separate $r(a)u(b)$, conditional $r(a)q(b|a)$, and uniform $r(a)/k$ for $k$ options. Each is compared with the evaluation half by TV and by squared distance. Two references calibrate these errors. The \emph{oracle floor} is the TV obtained when the true conditional distribution of the full cohort replaces the model, so it contains only respondent sampling error. The \emph{linked-respondent equivalent} is the number $n$ of respondents with both answers recorded whose estimated conditional distribution has the same expected TV as the model's conditional completion.
+Each wave is split by a seeded rule into a reference half and an evaluation half. The reference half supplies $r(a)$. Three completions share it: separate $r(a)u(b)$, conditional $r(a)q(b|a)$, and uniform $r(a)/k$ for $k$ options. Each is compared with the evaluation half by TV and by squared distance. Two references calibrate these errors. The \emph{oracle floor} is the TV of a generator that knows the cohort's true conditional distribution when the reference and evaluation samples are redrawn from the cohort; we use its mean and its 95th percentile over draws, and compare it with the first direction of each pair. It contains only respondent sampling error. The \emph{linked-respondent equivalent} is the number $n$ of respondents with both answers recorded whose estimated conditional distribution (Jeffreys smoothing, same A shares) has the same expected TV as the model's conditional completion. It places the model's error on the scale of sampling error. It does not mean that the model behaves like a sample of $n$ respondents: the model's error is largely systematic, and collecting more model output does not reduce it.
 
 Association is the log OR implied by $q(b|a)$ and by $q(a|b)$, compared with the human log OR and its 95\% respondent-bootstrap interval. Randomly paired survey items are often weakly related, so we also report the @Jdet@ binary pairs whose human interval excludes zero (``detectable'' pairs), identified from human data before any model request.
 
-Coherence uses model outputs only. A source that describes one joint distribution gives the same table whether a pair is completed as $u(a)q(b|a)$ or as $u(b)q(a|b)$, satisfies $u(b)=\sum_a u(a)q(b|a)$, and never places $u(b)$ outside the range of $q(b|a)$ over $a$. The last condition holds for every possible distribution of A, so a violation does not depend on any human quantity. For triples we compare the six orders. Intervals for cross-task summaries resample tasks (2,000 draws).
+Coherence uses model outputs only. A source that describes one joint distribution gives the same table whether a pair is completed as $u(a)q(b|a)$ or as $u(b)q(a|b)$, satisfies $u(b)=\sum_a u(a)q(b|a)$, and never places $u(b)$ outside the range of $q(b|a)$ over $a$. The last condition holds for every possible distribution of A, so a violation does not depend on any human quantity. For triples we compare the six orders. Intervals for summaries across tasks resample tasks within task type (2,000 draws); a task enters a draw with all of its directions, orders and items.
 
 \subsection{Results}
 @table@
@@ -126,7 +132,7 @@ Table~\ref{tab:study2} gives the pre-specified summaries. All 12,954 planned cal
 
 \textbf{The models' joint distributions are worth a few dozen linked respondents.} The median linked-respondent equivalent was @Jneqci@ for Jev, @Kneq@ for Kev-27B, and @Oneq@ for OpenJev. For Jev it was below 100 in @Jn100@\% of pairs and at least 300 in @Jn300@\%. Collecting more model responses does not raise it, because the error is not sampling noise: three responses differ from twenty by a median of @m320@ pp.
 
-\textbf{Association strength is wrong in a model-specific direction.} Across binary pairs, the slope of model on human log OR was @Jslopeci@ for Jev, @Kslopeci@ for Kev-27B, and @Oslopeci@ for OpenJev: on average Jev understates associations, Kev-27B is close to proportional, and OpenJev overstates them. The average hides wide variation between tasks. Among detectable pairs, Jev's log OR was inside the human 95\% interval in @Jinci@\% of directions (Kev-27B @Kinci@\%, OpenJev @Oinci@\%); it had the right sign but was too weak in @Jweak@\%, the right sign but too strong in @Jstrong@\%, and the opposite sign in @Jopp@\%. A single correction factor per model would not repair this.
+\textbf{Association strength is wrong in a model-specific direction.} Across binary pairs, the slope of model on human log OR was @Jslopeci@ for Jev, @Kslopeci@ for Kev-27B, and @Oslopeci@ for OpenJev: on average Jev understates associations, Kev-27B is close to proportional, and OpenJev overstates them. The average hides wide variation between tasks. Among detectable pairs, Jev's log OR was inside the human 95\% interval in @Jinci@\% of directions (Kev-27B @Kinci@\%, OpenJev @Oinci@\%); it had the right sign but was too weak in @Jweak@\%, the right sign but too strong in @Jstrong@\%, and the opposite sign in @Jopp@\%. These three classes divide all directions by the sign and size of the point estimate; whether an estimate lies inside the human interval is a separate classification. A single correction factor per model would not repair this.
 
 \textbf{The conditional probabilities are not mutually consistent.} For Jev the two completion orders of a pair differed by a median TV of @Jbtv@\%, and by more than 5\% in each of the three responses for @Jb5@\% of pairs. The population-only probability lay outside the range of the model's own conditional probabilities in @Jrv@\% of binary directions, by more than 2 pp in @Jrv2@\% and by more than 5 pp in @Jrv5@\%; the median standard deviation of a single Jev response is @sd20@ pp. The six orders of a triple differed by more than 5\% in all 36 triples for every model, with a median largest difference of @Jomax@\% for Jev, @Komax@\% for Kev-27B, and @Oomax@\% for OpenJev. By \eqref{eq:orderbound}, at least one order of a typical Jev triple is therefore at least @Jhalf@\% from any common target.
 
@@ -134,7 +140,7 @@ Table~\ref{tab:study2} gives the pre-specified summaries. All 12,954 planned cal
 
 \textbf{Wording matters more than repetition.} The same requested probability varied by a median of @Jvr@ pp across five wordings for Jev and by @Jrr@ pp across identical requests. Listing the options in reverse order alone changed it by a median of @Jrev@ pp and by up to @Jrevmax@ pp. Showing the survey name and item codes changed the population-only error by @Jnm@ pp, a small improvement that does not identify its cause. Kev-27B (@Kvr@ pp across wordings) and OpenJev (@Ovr@ pp) are deterministic for a fixed request but equally sensitive to its wording.
 
-\textbf{Sensitivity.} Jev's median conditional TV was @Jeq@\% with equal respondent weights, between @Jsplo@\% and @Jsphi@\% over 20 other reference/evaluation splits, and @Jnewc@\% in the five waves never used before. Rounding the open models' outputs to two decimals left their conditional TV at @Krd@\% and @Ord@\%.
+\textbf{Sensitivity.} Jev's median conditional TV was @Jeq@\% with equal respondent weights, between @Jsplo@\% and @Jsphi@\% over 20 other reference/evaluation splits, and @Jnewc@\% in the five waves never used before. Tasks from one wave share respondents; leaving out one wave at a time moved it between @Jloolo@\% and @Jloohi@\%, and the median population-only error between @Jlo1lo@ and @Jlo1hi@ pp. Rounding the open models' outputs to two decimals left their conditional TV at @Krd@\% and @Ord@\%.
 
 \begin{table}[t]
 \caption{Expectations for Jev stated before data collection, and their outcomes.}
@@ -173,6 +179,7 @@ Two further checks were not in the protocol. First, @nfilt@ of the 326 sampled i
 \subsection{Scope of Study 2}
 The eligibility rule excludes items on which one answer has less than 10\% of the weight. Equal probabilities are a weaker reference on such items, so the comparisons with uniform completion describe items without a lopsided distribution. All tasks come from one panel and from surveys fielded between 2017 and 2021, which may be present in the training material of all three models; none of the three states a training cutoff. Tasks from the same wave share respondents. Kev-27B and OpenJev are both fine-tuned from the same base model (Qwen3.8-27B, according to the Kev server and the OpenJev licence notice); the base of Jev is not public.
 '''
+_l = CI["jev"]["leave_one_wave_out"]["min_max"]; V.update(Jloolo=f"{100 * _l['E2_tv_conditional'][0]:.1f}", Jloohi=f"{100 * _l['E2_tv_conditional'][1]:.1f}", Jlo1lo=f"{100 * _l['E1_marginal_error'][0]:.1f}", Jlo1hi=f"{100 * _l['E1_marginal_error'][1]:.1f}")
 V["Jhalf"] = f"{float(V['Jomax']) / 2:.1f}"; V["table"] = "\n".join(tab); V["exprows"] = exprows; V["devrows"] = devrows
 body = re.sub(r"@([A-Za-z0-9]+)@", lambda mo: V[mo.group(1)], T).strip() + "\n"
 assert "@" not in body.replace("{@{}", "").replace("@{}}", ""), "unresolved placeholder"

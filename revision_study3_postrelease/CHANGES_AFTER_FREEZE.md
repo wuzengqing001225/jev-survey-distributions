@@ -27,3 +27,14 @@ Design files (`design/`, `items_w203.json`) are unchanged; `x_run.py s3 run` ver
 - 2026-12-07, `revision_study2_report/`: text of the generated sections revised (release and cutoff dates of the added models,
   comparison within multi-category questions, joint TV at known margins added to the table of added sources). No stored response
   and no pre-specified readout changed.
+- 2026-12-08, `revision_study2_report/cluster_ci.py`: the intervals reported for the Study 2 summaries now resample whole tasks within
+  task type. The frozen `s2_analyze.py` resamples the listed values one by one (the two directions of a pair, the six orders of a
+  triple, the items of a task), which does not allow for their dependence. Point estimates are those of the frozen code and are
+  checked to agree; the element-wise intervals remain in `revision_study2/results/*/summary.json`. The script also writes the range
+  of each summary when one survey wave is left out.
+- 2026-12-08, `revision_study2_report/study1_absolute.py`: absolute Brier scores and joint TV of the 13 selected comparisons in their
+  original comparison (the table of absolute losses previously used one fixed split for W92).
+- 2026-12-08, Study 3 table: order TV added for the pairs completed by every source (GPT-6.2 declined at least one of three
+  responses in 13 conditional requests, which leaves it 7 of 14 pairs).
+- 2026-12-08, `models_extra.json`: source `qwen-logprob` added (Qwen3.8-27B, the base model of the two open decision models, read
+  through next-token probabilities with the `mlx_logprob` backend exactly as `llama-logprob`). Added after all other results were known.

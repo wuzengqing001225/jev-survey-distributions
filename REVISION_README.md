@@ -28,11 +28,12 @@ freeze is listed in `revision_study3_postrelease/CHANGES_AFTER_FREEZE.md` and is
 | `gpt-verbal` | gpt-6.2-sol, hosted | the model states a percentage for each option (reasoning effort low) | no, added afterwards | 3 |
 | `claude-verbal` | claude-sonnet-5-5, hosted | the model states a percentage for each option (reasoning not requested; the service returned a reasoning block in 7% of Study 2 and 32% of Study 3 responses) | no, added afterwards | 3 |
 | `llama-logprob` | Meta-Llama-3.1-8B-Instruct, 4-bit MLX build (commit 241a666d), run locally | next-token probabilities of the option letters | no, added afterwards | 1 (deterministic) |
+| `qwen-logprob` | Qwen3.8-27B, 8-bit MLX build (commit 1159008f), the base model of Kev-27B and OpenJev, run locally | next-token probabilities of the option letters | no, added afterwards | 1 (deterministic) |
 
 Exact settings are in `revision_study2/models.json` and `revision_study3_postrelease/models_extra.json`; the version
 string and settings recorded with each response are in `revision_responses/`. `run_records/study2/gpt/probe.json` is a
 four-request example of first-token probabilities from gpt-6-sol; no study was run with it. Responses were collected on
-5 and 6 December 2026 (UTC). Requests that a model declined are stored as NaN (Python's `json` reads this) and are
+5 and 6 December 2026 (UTC); those of `qwen-logprob` on 8 December. Requests that a model declined are stored as NaN (Python's `json` reads this) and are
 never imputed.
 
 ## Reproducing the reported numbers without calling a model
@@ -48,13 +49,15 @@ cd revision_offline_A_20261204
 for s in a0_verify a1_a4_splits a1b_floor_check a2_baselines a3_recalibration a5_a6_existing a5b_weights a5c_implied_anchor; do python3 $s.py; done
 
 cd ../revision_study3_postrelease
-for m in jev kev-27b openjev-27b jev-1.13 gpt-verbal claude-verbal llama-logprob; do python3 x_analyze.py $m; done
-python3 s3_analyze.py jev kev-27b openjev-27b jev-1.13 gpt-verbal claude-verbal llama-logprob
+for m in jev kev-27b openjev-27b jev-1.13 gpt-verbal claude-verbal llama-logprob qwen-logprob; do python3 x_analyze.py $m; done
+python3 s3_analyze.py jev kev-27b openjev-27b jev-1.13 gpt-verbal claude-verbal llama-logprob qwen-logprob
 
 cd ../revision_study2_report
 python3 posthoc.py
-python3 posthoc_r1.py;      for m in jev-1.13 gpt-verbal claude-verbal llama-logprob; do python3 posthoc_r1.py $m; done
-python3 posthoc_margins.py; for m in jev-1.13 gpt-verbal claude-verbal llama-logprob; do python3 posthoc_margins.py $m; done
+python3 posthoc_r1.py;      for m in jev-1.13 gpt-verbal claude-verbal llama-logprob qwen-logprob; do python3 posthoc_r1.py $m; done
+python3 posthoc_margins.py; for m in jev-1.13 gpt-verbal claude-verbal llama-logprob qwen-logprob; do python3 posthoc_margins.py $m; done
+python3 cluster_ci.py jev kev-27b openjev-27b jev-1.13 gpt-verbal claude-verbal llama-logprob qwen-logprob   # intervals that resample tasks; a few minutes
+python3 study1_absolute.py
 python3 make_section.py && python3 make_addenda.py && python3 make_contingency.py
 ```
 
@@ -97,7 +100,8 @@ the survey materials remain with their holders (see `THIRD_PARTY_NOTICES.md`). M
 ## Scope of what is pre-specified
 
 Pre-specified: the Study 2 sample, requests, estimands E1-E7 and the three models `jev`, `kev-27b`, `openjev-27b`; the
-Study 3 questions, pairs, requests and readouts. Not pre-specified: the four sources added afterwards, the analyses in
+Study 3 questions, pairs, requests and readouts. Not pre-specified: the five sources added afterwards, the intervals that resample tasks (`cluster_ci.py`; the frozen code
+resampled directions, items and orders one by one), the analyses in
 `revision_offline_A_20261204/` and `revision_study2_report/posthoc*.py`, and the changes listed in
 `CHANGES_AFTER_FREEZE.md`. The protocols were committed to this public repository before the first request
 of each study.

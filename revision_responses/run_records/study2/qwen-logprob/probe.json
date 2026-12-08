@@ -1,0 +1,43 @@
+{
+ "utc": "2026-12-08T06:50:41.824330+00:00",
+ "model_config": "qwen-logprob",
+ "revision": "mlx-community/Qwen3.8-27B-8bit (resolved commit 1159008f24a3f97d7afd366fcfee9a79f3bd2b94), 8-bit MLX build of Qwen/Qwen3.8-27B, the base model of Kev-27B and OpenJev; run locally with mlx-lm 0.32.2; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template",
+ "runtime": null,
+ "coin": [
+  [
+   0.8519313872753137,
+   0.14806861272468633
+  ],
+  [
+   0.8519313872753137,
+   0.14806861272468633
+  ],
+  [
+   0.8519313872753137,
+   0.14806861272468633
+  ]
+ ],
+ "coin_as_returned": null,
+ "max_abs_difference": 0.0,
+ "seconds": [
+  275.39,
+  0.42,
+  0.28
+ ],
+ "card": {
+  "Hearts": 0.7553073350696925,
+  "Diamonds": 0.16854645554774572,
+  "Clubs": 0.05471571194141543,
+  "Spades": 0.021430497441146352
+ },
+ "first_response": {
+  "model": "mlx-community/Qwen3.8-27B-8bit",
+  "option_letter_probabilities": [
+   0.7864362406171495,
+   0.13668533039617614
+  ],
+  "top_token": "A",
+  "top_token_probability": 0.7861530780792236
+ },
+ "server_info": {}
+}

@@ -15,3 +15,6 @@ To refresh after a new source finishes (for example claude-verbal on Study 2):
     python3 ../revision_study3_postrelease/x_analyze.py claude-verbal
     python3 posthoc_margins.py claude-verbal && python3 posthoc_r1.py claude-verbal
     python3 make_section.py && python3 make_addenda.py && pdflatex revision_results_preview && pdflatex revision_results_preview
+
+Added on 8 December 2026: `cluster_ci.py` (intervals that resample tasks, leave-one-wave-out ranges; `cluster_ci.json`) and
+`study1_absolute.py` (absolute losses of the 13 selected comparisons; `study1_absolute.json`). Both generators read these files.

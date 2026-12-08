@@ -48,6 +48,13 @@
   "sha256": "b6d46944fff26eccbe662924dae7b71be9a413542b63830ead81a5ca7e47b9b2",
   "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)"
  },
+ "study2_qwen-logprob.jsonl.gz": {
+  "study": "study2",
+  "source": "qwen-logprob",
+  "responses": 2364,
+  "sha256": "08ef8bc1585bde2ccfc6cfa697d33933e614205df2c443455f03616254684dad",
+  "revision": "mlx-community/Qwen3.8-27B-8bit (resolved commit 1159008f24a3f97d7afd366fcfee9a79f3bd2b94), 8-bit MLX build of Qwen/Qwen3.8-27B, the base model of Kev-27B and OpenJev; run locally with mlx-lm 0.32.2; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
+ },
  "study3_claude-verbal.jsonl.gz": {
   "study": "study3",
   "source": "claude-verbal",
@@ -96,5 +103,12 @@
   "responses": 158,
   "sha256": "bf93532f2764fcfa88a9792dfd56688f8867a9250910276c597fed06fcb1e276",
   "revision": "openjev/openjev-MLX@ddbabafe9fbf296d767a91ad99717752530a3927 (8-bit MLX build, text only)"
+ },
+ "study3_qwen-logprob.jsonl.gz": {
+  "study": "study3",
+  "source": "qwen-logprob",
+  "responses": 158,
+  "sha256": "bf96964322847c0e1957cef18776bbf776b4b6591a7c892e55def4ad50830301",
+  "revision": "mlx-community/Qwen3.8-27B-8bit (resolved commit 1159008f24a3f97d7afd366fcfee9a79f3bd2b94), 8-bit MLX build of Qwen/Qwen3.8-27B, the base model of Kev-27B and OpenJev; run locally with mlx-lm 0.32.2; next-token probabilities of the option letters after the completion prompt 'Answer: ('; no chat template"
  }
 }
